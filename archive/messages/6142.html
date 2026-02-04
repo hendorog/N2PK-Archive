@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RL Bridge Inside or Outside - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/09/index.html">September</a> <span>/</span> Message #6142
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RL Bridge Inside or Outside</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> R Wall</div>
+                            <div><strong>Date:</strong> September 29, 2010 at 16:42</div>
+                            <div><strong>Message:</strong> #6142</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Brett,   I personally think outside is best as it also allows you<br>
+to connect the RF-IV Head and anything else that Paul dreams up for<br>
+us.   I&#x27;ve never found the need for a S-parameter test<br>
+set as it&#x27;s not a problem to just turn the DUT around and then to do<br>
+the S12 and S22 S-parameters. myVNA and VNWA software allow you to do this.<br>
+   I also made the bridge connector spacing to the<br>
+specified 2 inch (2 inch if I remember correctly). Also made it so that by<br>
+swinging the bridge on the DDS RF connector, it will plug into detector 1 or<br>
+Detector 2. If you have a look at my (vk3yc) front panel in Paul&#x27;s photo page<br>
+you will see how I did this. Others have also done this with a 180 deg<br>
+swing.   Yes I have now used my N2PK VNA at home to build two<br>
+sets of Ed Wetherhold W3NQN 200 watt BPFs. And it looks as if others will<br>
+also be using my N2PK VNA to build their BPFs. I&#x27;ve also checked a few<br>
+roofing filters for others for their PicaStar.   Roderick Wall, vk3yc.<br>
+<br>
+From: Brett Howard<br>
+Sent: Thursday, September 30, 2010 4:42 AM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] RL Bridge Inside or<br>
+Outside  <br>
+ Well looks like the machine shop already cut the holes in the front panel for<br>
+3 ports and already cut the small box for the RL bridge so I&#x27;m going to have it<br>
+outside.  Sounds like there are flexibilities that are afforded to one who<br>
+keeps it outside.~Brett (N7MG) On Wed, Sep 29, 2010 at 11:30 AM, Brett Howard <br>
+wrote:<br>
+<br>
+ Technically what is supposed to happen is when the system asks a<br>
+<br>
+USB device to enter into standby mode its supposed to comply by entering a<br>
+<br>
+mode in which it draws no more than 2.5mA.  Then there are requirements<br>
+<br>
+on how fast you get there and how fast you can come back.  USB is a BITCH<br>
+<br>
+of a spec.  Oh and then the really dirty part is that these are just the<br>
+<br>
+published specs.  There are hidden values that they won&#x27;t tell you. <br>
+<br>
+But if you get very close to these values and go to the test they can sign off<br>
+<br>
+and let you release your product anyway even if you don&#x27;t comply.  They<br>
+<br>
+have a set of relaxed more realistic specifications but they won&#x27;t let you<br>
+<br>
+know what they are.  You simply have to go to the oracle and do your<br>
+<br>
+testing and see if they&#x27;ll sign off on it or not.  I know it sounds like<br>
+<br>
+I&#x27;m being a smart ass here but this really is how USB certification really<br>
+<br>
+works. ;)~Brett (N7MG)<br>
+<br>
+On Wed, Sep 29, 2010 at 7:19 AM, <br>
+<br>
+wrote:<br>
+<br>
+ <br>
+<br>
+ My 2 cents is whatever the USB PS is, one should understand his VNA will<br>
+<br>
+only be powered on when the PC is powered on, so there always be warm-up<br>
+<br>
+time - not like with an externally powered VNA which can be left powered on<br>
+<br>
+and ready to be used right when it is needed.Also, the system<br>
+<br>
+behaviour should be tested when the PC goes in/out of StanBy or Hibernate.<br>
+<br>
+This may involve changes to the USB driver as well.Be especially<br>
+<br>
+carefull with note/netbooks running on battery and test how long it can<br>
+<br>
+support the extended power consumed by the VNA. With smaller netbooks it may<br>
+<br>
+be a problem. I would also check USB spec what they say about USB power in<br>
+<br>
+standby mode - it may not be turned off or it may be reduced - understanding<br>
+<br>
+would prevent me from leaving the VNA connected and letting the notebook<br>
+<br>
+StandBy and draining the battery.Ivan--- On Wed, 9/29/10,<br>
+<br>
+Brett Howard  wrote:&gt; From: Brett<br>
+<br>
+Howard &gt; Subject: Re:<br>
+<br>
+[N2PK-VNA] RL Bridge Inside or Outside&gt; To: N2PK-VNA@yahoogroups.com&gt; Date: Wednesday,<br>
+<br>
+September 29, 2010, 8:33 AM<br>
+<br>
+<div class="quote"><br>
+ &gt; Read the datasheet closer on the&gt; 3471.  Its a<br>
+</div><br>
+<br>
+dual boost but you can&gt; run it in a SEPIC topology...  With this<br>
+<br>
+part running&gt; as a dual sepic&gt; even if the USB VBus line sags<br>
+<br>
+to 4.5V you&#x27;ll still have a&gt; clean 5V to&gt; the DDS&#x27;s.  The<br>
+<br>
+plan for my current design (as well as&gt; the one based&gt; on the<br>
+<br>
+new part) is that you can diode OR the USB input and&gt; an&gt;<br>
+<br>
+external power source and it can ride anywhere from 4.5 to&gt; I think<br>
+<br>
+19V&gt; if I recall correctly and everyone will get what it is<br>
+<br>
+that&gt; they&gt; require.  The new part will be a buck<br>
+<br>
+boost.&gt; &gt; ~Brett (N7MG)&gt; &gt; On Wed, Sep 29, 2010<br>
+<br>
+at 1:26 AM, Paul Kiciak <br>
+<br>
+<div class="quote"><br>
+&gt; wrote:&gt; &gt; Hi<br>
+</div><br>
+<br>
+Brett,&gt; &gt;&gt; &gt; True enough, the RF DDS level is about<br>
+<br>
+halved going&gt; thru the&gt; &gt; T1-6T bridge. So it&#x27;s still<br>
+<br>
+usable and actually will&gt; be&gt; &gt; better matched to an LO DDS<br>
+<br>
+output for things like&gt; IP3&gt; &gt; measurements.&gt;<br>
+<br>
+<div class="quote"><br>
+&gt;&gt; &gt; Re the USB compatible regs, I was looking at the&gt;<br>
+</div><br>
+<br>
+LT3534&gt; &gt; buck-boost regulator for the VNA +5V and the<br>
+<br>
+LT1316&gt; boost&gt; &gt; reg to take the USB 5V in and generate VNA<br>
+<br>
++12V at +9V&gt; actually.&gt; &gt; I may wait tho to see the new<br>
+<br>
+part that you&#x27;re talking&gt; about.&gt; &gt;&gt; &gt; Please<br>
+<br>
+explain how you&#x27;ll use the LT3471 boost reg to&gt; generate&gt; &gt;<br>
+<br>
+VNA +5V using USB +5V as an input. Seems to me that&gt;<br>
+<br>
+buck-boost&gt; &gt; will be needed since the USB +5V can be either<br>
+<br>
+higher&gt; or lower&gt; &gt; than the VNA +5V considering<br>
+<br>
+tolerances.&gt; &gt;&gt; &gt; If you can say, will the new part be<br>
+<br>
+buck-boost or&gt; boost only?&gt; &gt;&gt; &gt; Re the inrush<br>
+<br>
+problem, I replaced my usual series&gt; resistors&gt; &gt; with an<br>
+<br>
+active soft-start circuit in my SVNA for&gt; reduced power&gt; &gt;<br>
+<br>
+dissipation, reduced voltage drop which can be&gt; important<br>
+<br>
+when&gt; &gt; running on batteries, and also controllability by<br>
+<br>
+the&gt; SVNA built-in&gt; &gt; controller. It works fine but I<br>
+<br>
+haven&#x27;t checked it vs.&gt; the USB&gt; &gt; spec. I&#x27;ll probably use<br>
+<br>
+something similar when I&gt; convert my&gt; &gt; USB VNA over to USB<br>
+<br>
+powering as an option. You can see&gt; the soft&gt; &gt; start<br>
+<br>
+circuit in my SVNA here:&gt; &gt;&gt; &gt; &gt;<br>
+<br>
+<div class="quote"><br>
+&gt;&gt; &gt; 73,&gt; &gt; Paul&gt; &gt;&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;&gt; &gt; ------------------------------------&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; Yahoo! Groups Links&gt; &gt;&gt; &gt;&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+------------------------------------&gt; &gt; Yahoo! Groups Links<br>
+<br>
+<div class="quote"><br>
+&gt; &gt; &gt;     N2PK-VNA-fullfeatured@yahoogroups.com&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ No virus found in this incoming message.Checked by AVG -<br>
+www.avg.com Version: 9.0.856 / Virus Database: 271.1.1/3165 - Release Date:<br>
+09/29/10 03:41:00</div>
+                    <div class="thread-nav"><a href="6141.html">&larr; Previous: Re: MyVna reporting VNA is powered off.</a><a href="6143.html">Next: Re: RL Bridge Inside or Outside &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6100.html">
+                    <div class="message-subject">RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6101.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6103.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6105.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6106.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6107.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6110.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6111.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6124.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6125.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">n2pk2001</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6126.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6127.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6129.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6131.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6132.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6133.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6134.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6135.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6136.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6137.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6138.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6139.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6142.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6143.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6144.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 30, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6145.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 30, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6146.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 30, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6147.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 30, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6151.html">
+                    <div class="message-subject">Re: RL Bridge Inside or Outside</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 30, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Rippled trace - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2017/index.html">2017</a> <span>/</span> <a href="../2017/09/index.html">September</a> <span>/</span> Message #9309
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Rippled trace</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Richard Bown</div>
+                            <div><strong>Date:</strong> September 17, 2017 at 14:26</div>
+                            <div><strong>Message:</strong> #9309</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi you should always , if you can, measure a filter as it is used. that way you can allow for stray inductance/capacitance that will effect it.<br>
+Many years ago while working for a major cell phone maker, we had a problem that we were a db short on spec on sensitivity on a phone that had diversity receive an the base of the phone could be plugged in to an external antenna, Japan market.<br>
+I provided a fix by removing a pairs of pin diodes, and used resonant lines to switch automatically when a antenna was used externally.<br>
+I goofed badly as I had mixed open and shorted line impedances, but my solution worked, and worked well. But in theory it couldn&#x27;t , it had already been tried and rejected as non functional. After several weeks of plotting with a VNA the reason my solution worked was found, and it was all the stray reactances on the multi layer pcb, and connectors had added a 90 degree shift so it all worked when included in the theoretical design. Personally when measuring filter response I prefer to include to stage before and after it. Much easier to match to 50 ohms<br>
+just my two cents worth Richard<br>
+ On Sun, 17 Sep 2017 21:39:33 +0200 &quot;Emanuele Gian emastyle@... [N2PK-VNA]&quot;  wrote:<br>
+<div class="quote"><br>
+ &gt; Hello, &gt; thank you to all for comments/suggestions. &gt; Maybe yes, it could be the wrong impedance adaption as I cannot (I don&#x27;t &gt; wont) remove the filter from the pcb, so I tried to attach the VNA directly.. &gt;<br>
+&gt; Thank you again. &gt;<br>
+&gt; 73 &gt; IZ3OXP &gt; Emanuele &gt;<br>
+&gt; 2017-09-16 7:44 GMT+02:00 &#x27;RodWall1234@...&#x27; rodwall1234@... &gt; [N2PK-VNA] : &gt;<br>
+&gt; &gt; &gt; &gt; &gt; &gt; Hi Emanuele, &gt; &gt; &gt; &gt; The following YouTube video may help to design a matching circuit for your &gt; &gt; filter. &gt; &gt; &gt; &gt; 1st use myVNA to make a s2p file of the filter. Then use RFsim99 to &gt; &gt; calculate matching components. &gt; &gt; &gt; &gt; A internet search for RFsim99 normally finds it. &gt; &gt; &gt; &gt; <a href="https://m.youtube.com/watch?v=C8wUUngmxew" target="_blank" rel="noopener">https://m.youtube.com/watch?v=C8wUUngmxew</a> &gt; &gt; &gt; &gt; Have fun, &gt; &gt; &gt; &gt; Roderick Wall, vk3yc. &gt; &gt; &gt; &gt; ----- Reply message ----- &gt; &gt; From: &quot;emastyle@... [N2PK-VNA]&quot;  &gt; &gt; To:  &gt; &gt; Subject: [N2PK-VNA] Rippled trace [1 Attachment] &gt; &gt; Date: Sat, Sep 16, 2017 2:05 AM &gt; &gt; &gt; &gt; Hello, &gt; &gt; I&#x27;m starting to use N2PK VNA with myVna software. &gt; &gt; &gt; &gt; I&#x27;m trying to trace the frequency responce of a 10.7Mhz filter: the resulting trace have a lot &gt; &gt; of ripple (see the attachement). &gt; &gt; &gt; &gt; I don&#x27;t know if this is a symphtom of ripple in the power supply or something wrong in the &gt; &gt; config. &gt; &gt; &gt; &gt; How to visualize something like this <a href="http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png" target="_blank" rel="noopener">http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png</a> &gt; &gt; <a href="http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png" target="_blank" rel="noopener">http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png</a> &gt; &gt; &gt; &gt;<br>
+</div><br>
+<a href="http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png" target="_blank" rel="noopener">http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png</a> &gt; &gt; &gt; &gt;<br>
+<a href="http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png" target="_blank" rel="noopener">http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter.png</a> &gt; &gt; <a href="http://www.m0wwa.co..uk/mmedia/vna/plots/xtfilter.png" target="_blank" rel="noopener">http://www.m0wwa.co..uk/mmedia/vna/plots/xtfilter.png</a> &gt; &gt; &gt; &gt; &gt; &gt;<br>
+View on www.m0wwa.co.uk <a href="http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter..png" target="_blank" rel="noopener">http://www.m0wwa.co.uk/mmedia/vna/plots/xtfilter..png</a> &gt; &gt;<br>
+Preview by Yahoo &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+? &gt; &gt; &gt; &gt; Could someone have any suggestions? &gt; &gt; &gt; &gt; Thank you &gt; &gt; Emanuele &gt; &gt; IZ3OXP &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+<div class="quote"><br>
+&gt; &gt;<br>
+</div><br>
+<br>
+ --<br>
+ Best wishes /73<br>
+ Richard Bown<br>
+<br>
+Email : richard@...<br>
+ HTTP<br>
+:<br>
+<a href="http://www.g8jvm.com" target="_blank" rel="noopener">http://www.g8jvm.com</a><br>
+<br>
+####################################################################################<br>
+Ham Call: G8JVM . QRV: 50-432 MHz + Microwave<br>
+ Maidenhead QRA: IO82SP38, LAT. 52 39.720&#x27; N LONG. 2 28.171 W<br>
+QRV 6mtrs 200W, 4mtrs 150W, 2mtrs 300W, 70cms 200W, 23cms 140W, 13cms 100W &amp; 3cms 5W<br>
+OS: Linux Mint 18.1 x86_64 on a Dell Inspiron N5030 laptop<br>
+####################################################################################<br>
+<br>
+nil carborundum a illegitemis</div>
+                    <div class="thread-nav"><a href="9308.html">&larr; Previous: Re: Rippled trace</a><a href="9310.html">Next: myVna 0.91 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9307.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Rippled trace [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">RodWall1234@Gmail.com</span> - Sep 15, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9308.html">
+                    <div class="message-subject">Re: Rippled trace</div>
+                    <div class="message-meta">
+                        <span class="author">Emanuele Gian</span> - Sep 17, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9309.html">
+                    <div class="message-subject">Re: Rippled trace</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Bown</span> - Sep 17, 2017
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

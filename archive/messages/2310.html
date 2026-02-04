@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Impedance Bridge - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/12/index.html">December</a> <span>/</span> Message #2310
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>High Impedance Bridge</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 19, 2006 at 12:56</div>
+                            <div><strong>Message:</strong> #2310</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Rudy,<br>
+Re your comment on another thread:<br>
+<div class="quote"><br>
+ &gt; These are not every day measurements but common enough that having a bridge<br>
+&gt; with Zo of 1k or so would be handy.<br>
+</div><br>
+<br>
+The following &#x27;bridge&#x27; can be used for high impedance measurements with better accuracy and only requires a 1:1 turns ratio T1-6T transformer (no resistors):<br>
+<br>
+(RF DDS) &gt;---primary---gnd<br>
+<br>
+ (Det RF In)&gt;---secondary--&gt;gnd<br>
+Basically this &#x27;bridge&#x27; converts DUT current into a voltage at the Detector RF Input. So it &#x27;balances&#x27; with an open as the DUT rather than some load such as 50 ohms. As a result, it uses the detector dynamic range for high impedances rather than a null around say 50 ohms.<br>
+For LF, you can add a 10 ohm resistor from RF DDS to gnd but it&#x27;s probably not needed at HF.<br>
+One could still calibrate using the usual OSL calibration standards.<br>
+To maximize the effectiveness of this bridge, the transformer should be connected to the DUT connector using the shortest lead length possible.<br>
+This Hi-Z bridge then should provide better accuracy for high impedance unbalanced loads, in general, and bobtail and half-square antennas, in specific.<br>
+Anyway, you might give this bridge a try with your hi-Z load resistors and let us know how it goes.<br>
+If you don&#x27;t have a T1-6T handy, you could try a T1-1T instead temporarily. Actually a T1-1T should be fine above 1 MHz.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2309.html">&larr; Previous: Re: accuracy and load impedance</a><a href="2311.html">Next: Re: Active Balun/Op Amp Bridges/Circulators &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2309.html">
+                    <div class="message-subject">Re: accuracy and load impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Rudy Severns</span> - Dec 19, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2310.html">
+                    <div class="message-subject">High Impedance Bridge</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

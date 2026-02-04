@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measurements - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/01/index.html">January</a> <span>/</span> Message #124
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measurements</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> MR. DAVID M M HIRD</div>
+                            <div><strong>Date:</strong> January 18, 2005 at 04:40</div>
+                            <div><strong>Message:</strong> #124</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :OK Paul<br>
+ONE THING I MEANT TO MENTION WAS THAT I NOTICE YOUR DOS PROGRAMS AUTOMATICALLY GO AHEAD WITH THE OSL<br>
+TESTS SO YOU HAVE TO BE QUICK TO FIT THE SHORT CONNECTOR AND THE 50 OHM PRECISION LOAD AS THE PROGRAM DOES NOT STOP IN WINDOWS XP,, NOT A PROBLEM IF YOU ARE QUICK First and foremost ,, many thanks for taking the time out to try and solve my problem.<br>
+ATTACHED ARE THE FILES YOU REQUESED I have copied and pasted your comment below and will insert the answers between your questions for your ease<br>
+YES I AM USING WINDOWS XP-PRO AND MAYBE THAT IS A PROBLEM WITH THE DOS FILES AS YOU SUGGEST PAUL.<br>
+Took a look at your files and info, here are some comments:<br>
+ 1. If you are having problems with my DOS programs and not the Windows<br>
+<br>
+CIALOG with your PCB adapter, then perhaps it is XP related. If so,<br>
+<br>
+try a PC with another MS OS or review your XP setup.<br>
+ YES OK I WILL TRY TO DO THE TESTS TODAY IN WINDOWS 98 ON ANOTHER HARD DRIVE AS I JUST NEED TO PLUG THE DRIVE INTO A SLIDING TRAY.<br>
+2. Your VNA.CFG file looks OK.<br>
+ 3. Your PCB, while not providing the utmost in precision since I expect<br>
+<br>
+ there is excess capacitance beyond the N calibration plane, did not<br>
+<br>
+appear to me to have anything that would account for the extent of<br>
+<br>
+ C and L errors you are seeing with frequency.<br>
+ JUST TO CLEAR UP THIS CONNECTOR IN YOUR MIND, I AM DOING MY OPEN SHORT AND LOAD ON THE END OF MY DETECTOR BRIDGE AND THEN CONNECTED THE PCB WITH THE &quot;N&quot; CONNECTOR AND TOROID,, THE OTHER END OF THE CONNECTOR FURTHEST AWAY FRON THE TOROID END HAS A SMALL PIECE OF WIRE GOING DOWN TO THE EARTH PLANE ON THE COPPER PCB AND THAT IS ALSO CONNECTED TO THE BRAID OF THE BACK OF THE &quot;N&quot; PLUG THE OTHER WIRE COMMING OUT OF THE CONNECTOR BLOCK OBVIUOSLY GOING TO THE CENTRE OF THE BACK OF THE &quot;N&quot; CONNECTOR,, AS I CANNOT SEE ANY OTHER WAY OF TESTING<br>
+&quot;L`s<br>
+and<br>
+&quot;Cs<br>
+ quickly.<br>
+<br>
+ It could however contribute the equivalent of maybe 5 pF of error,<br>
+<br>
+ but you should be able to see a relatively constant capacitance<br>
+<br>
+ value with frequency when you attach this PCB without a DUT. Do you?<br>
+ YES THAT IS WHAT I THOUGHT PAUL BUT I WILL GO FURTHER DOWN YOUR LIST OF QUESTIONS<br>
+<br>
+While not obvious to me in the JPG you sent, I am assuming that the<br>
+<br>
+N connector shield and center conductor each connect to its own<br>
+<br>
+ copper area on your PCB - is that correct? However, I do see any<br>
+<br>
+ isolated copper regions on the top side of the PCB. Are there any<br>
+<br>
+ on this side?<br>
+ NO<br>
+THAT IS NOT CORRECT AS EXPLAINED ABOVE. SO DO I NEED TO CUT A TRACK IN THE MIDDLE OF THE PCB AND DO AWAY WITH THE CONNECTOR BLOCK ALTOGTHER AND SOLDER THE COMPONTENTS ONTO THE PCB FOR TESTING AND OBVIOUSLY SOLDER 2 SMALL WIRES FROM THE OTHER END OF THE PCB TO THE BACK OF THE &quot;N&quot; PLUG TO THEN BE CONNECTED TO THE LOW IMPEDANCE DETECTOR<br>
+ &quot;DUT&quot; SORRY TO BE LONG WINDED BUT ITS THE ONLY WAY TO GET TO THE BOTTOM OF A PROBLEM<br>
+ 4. Something is obviously grossly wrong with the data in the T3712.DAT<br>
+<br>
+file as evidenced by the following return loss snippet, but I have<br>
+<br>
+ no idea what.<br>
+<br>
+ Freq.MHz<br>
+<br>
+RL.dB<br>
+<br>
+ ---------<br>
+ -------<br>
+<br>
+ 03.666000<br>
+ -01.173<br>
+<br>
+ 07.058000<br>
+ +03.206<br>
+<br>
+ 14.138000<br>
+ +11.734<br>
+<br>
+Negative RL this large would signify a DUT with gain which an<br>
+<br>
+ inductor clearly does not have.<br>
+<br>
+This range of return loss is impossible, I&#x27;d say, for virtually any<br>
+<br>
+number of turns you could manage to insert thru a T37-12 core.<br>
+<br>
+Are these data repeatable on re-measures of that part?<br>
+<br>
+Please send a DAT file with just your PCB connected as the DUT<br>
+<br>
+ multiple times over these same frequencies.<br>
+ YES I HAVE JUST COMPLETED 2 FILES FOR YOU,,, ONE WITH A PRECISION 50 OHM LOAD MANY TIMES AND ANOTHER WITH JUST THE PCB BOARD WITHOUT TOROID THE BOARD NOW HAS NO CONNECTOR AND THE COPPER IS CUT IN THE MIDDLE THE INNER OF THE &quot;N&quot;<br>
+SOLDERED TO ONE SIDE OF COPPER AND BRAID THE SHIED TO THE OTHER SIDE OF THE PCB COPPER SO THAT I CAN THEN SOLDER THE COPONENTS DIRECTLY TO THE BOARD FOR MEASURMENTS.<br>
+ 5. Your MEANSDEV and ALLDEV files appear to be collected with the<br>
+<br>
+ bridge attached to the VNA and the bridge DUT open - is that the<br>
+<br>
+ case? Assuming so, they look OK.<br>
+ YES THAT IS CORRECT 6. Re:<br>
+ In the DEBUG Program ADC.EXE<br>
+These are the results I get on a 10 AVG<br>
+0.01444976<br>
+<br>
+1.06uv<br>
+<br>
+81ppm<br>
+0.01444982<br>
+<br>
+1.06uv<br>
+<br>
+96ppm<br>
+0.01445052<br>
+<br>
+0.89uv<br>
+<br>
+67ppm<br>
+<br>
+ What was connected to both Detector inputs when these data were<br>
+<br>
+ collected?<br>
+ALL I HAD CONNECTED TO THE VNA WITH THIS TEST WAS THE DETECTOR BRIDGE<br>
+ 7. When you connect the LO DDS to the Detector LO In and the RF DDS to<br>
+<br>
+Detector RF In and run a program like TRANS at 1 MHz, do you see about<br>
+<br>
+ 1.0 V indicated for &quot;Mag&quot; and Phase&quot; about 0 degrees at it THRU<br>
+<br>
+ calibration proompt? \<br>
+<br>
+And then does &quot;Mag&quot; go down to a few mV when you remove the connection<br>
+<br>
+ to Detector RF In?<br>
+ AT 1MHZ<br>
+WITH THE BRIDGE CONNECTED<br>
+ MAG = + 0.254 					DEG =<br>
+- 1.04<br>
+ A MINUS FIGURE<br>
+AT 1 MHZ WITH THE BRIDGE DISCONNED<br>
+<br>
+ MAG =<br>
+0.0029 					DEG =<br>
+- 135<br>
+ A MINUS FIGURE<br>
+Regards for now Paul and today I will test out the VNA in the Windows 98 environment<br>
+ 73,<br>
+David<br>
+<br>
+G4RVH<br>
+ Email Address g4rvhh@... Radioham callsign<br>
+ G4RVH</div>
+                    <div class="thread-nav"><a href="123.html">&larr; Previous: Re: Measurements</a><a href="125.html">Next: Re: Measurements &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="103.html">
+                    <div class="message-subject">Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">S59X</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="104.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Leon Heller</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="105.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="106.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">g0mrf@aol.com</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="107.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="108.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="109.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="110.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">brainerd@bmi.net</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="111.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Lars Norell</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="112.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 13, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="113.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Lars Norell</span> - Jan 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="114.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="115.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Jan 16, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="116.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 16, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="117.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="118.html">
+                    <div class="message-subject">Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="119.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="120.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="121.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="122.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="123.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="124.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Jan 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="125.html">
+                    <div class="message-subject">Re: Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="126.html">
+                    <div class="message-subject">Re: PCB Kit</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="127.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="128.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Lars Norell</span> - Jan 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="129.html">
+                    <div class="message-subject">Re: Looking for parts</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="130.html">
+                    <div class="message-subject">Re: PCB Kit</div>
+                    <div class="message-meta">
+                        <span class="author">Tim O&#x27;Rourke</span> - Jan 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="131.html">
+                    <div class="message-subject">Re: PCB Kit</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="132.html">
+                    <div class="message-subject">Re: PCB Kit</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Fanfant</span> - Jan 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="133.html">
+                    <div class="message-subject">Re: PCB Kit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="134.html">
+                    <div class="message-subject">Re: PCB Kit</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="142.html">
+                    <div class="message-subject">N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="143.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">g0mrf@aol.com</span> - Jan 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="144.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="145.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">g0mrf@aol.com</span> - Jan 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="146.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="147.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Fanfant</span> - Jan 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="148.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="149.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 23, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="150.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Lars Norell</span> - Jan 23, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="151.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 23, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="152.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">S59X</span> - Jan 23, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="153.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">n6jp</span> - Jan 24, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="154.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 24, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="155.html">
+                    <div class="message-subject">Re: N2PK-VNA PCB Kit +++ GOOD NEWS !!!!!</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 24, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="156.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">hi_aono</span> - Jan 24, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="157.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo Moda</span> - Jan 24, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="158.html">
+                    <div class="message-subject">Re: N2PK-VNA  Valpey  Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">groundplane1</span> - Jan 24, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

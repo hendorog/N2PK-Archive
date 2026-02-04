@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Measuring amplifier transducer gain with N2PK and myVNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2016/index.html">2016</a> <span>/</span> <a href="../2016/06/index.html">June</a> <span>/</span> Message #9054
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Measuring amplifier transducer gain with N2PK and myVNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> andyn1ksn</div>
+                            <div><strong>Date:</strong> June 04, 2016 at 15:32</div>
+                            <div><strong>Message:</strong> #9054</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Greetings, all.  I&#x27;ve been trying to use my N2PK VNA and myVNA software to measure S21 for a small RF amplifier, but the answer does not seem to be what it should.I&#x27;ve measured the nominal transducer gain of the amp as about 15.5 dB from 1 to 20 MHz using an RF generator and scope (using the 50 ohm scope inputs).  I also got the same result using an HP communications test set&#x27;s spectrum analyzer with a built-in tracking RF generator.  The 15.5 dB value is also within 1 dB of S21 from an LTSpice simulation.  So I&#x27;m pretty sure S21 = transducer gain = 15.5 dB.Now I&#x27;ve done 6 term (open, short, load, through) calibration of the VNA with a return loss bridge (a 3 dB hybrid), and the S21 results for a through connection are near 0 dB and when a 30 dB attenuator is inserted I get an S21 of -30 dB, as expected.  However, when I insert the amp between the RLB DUT output and the 30 dB attenuator and scan for S21 (or G) I get -17.5 dB, which when added to 30 to compensate for the attenuator gives 12.5 dB, a full 3 dB lower than the other measurements.So my VNA/myVNA reading for the amp gain disagrees with two other measurements and my expectations from the simulation.  Am I doing something wrong here?  All my previous measurments using the VNA with passives (single components, filters, attenuators, etc.) have all been what they should be, so I&#x27;m puzzled.Any insight or help would be most appreciated.Cheers,Andy N1KSN</div>
+                    <div class="thread-nav"><a href="9053.html">&larr; Previous: Re: Band Pass Filter alignment help</a><a href="9055.html">Next: Re: Measuring amplifier transducer gain with N2PK  &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9054.html">
+                    <div class="message-subject">Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Jun 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9055.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9056.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Jun 05, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9057.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 05, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9058.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Jun 06, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9059.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Jun 06, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9060.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Jim Leslie</span> - Jun 06, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9061.html">
+                    <div class="message-subject">Re: Measuring amplifier transducer gain with N2PK and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Jun 07, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9063.html">
+                    <div class="message-subject">Measuring amplifier transducer gain with N2PK and myVNA -- ** CORREC</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Jun 08, 2016
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

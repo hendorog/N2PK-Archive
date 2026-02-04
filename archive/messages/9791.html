@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Amplifier input impedance - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2019/index.html">2019</a> <span>/</span> <a href="../2019/07/index.html">July</a> <span>/</span> Message #9791
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Amplifier input impedance</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> M0ORE</div>
+                            <div><strong>Date:</strong> July 30, 2019 at 07:00</div>
+                            <div><strong>Message:</strong> #9791</div>
+                        </div>
+                    </div>
+                    <div class="message-body">version 63 is very old.  I am using ver 95 I that may well have<br>
+<br>
+ been superseded. You do need a separate code for each machine and<br>
+<br>
+ sometimes a hardware change on a working machine will need a new<br>
+<br>
+ code. Dave always supplies a code. I think the the extra<br>
+<br>
+ verification is due to un-licenced use by professionals.<br>
+<br>
+ ver 63 will not be available to new users.<br>
+<br>
+On 30/07/2019 10:45, Roger D Johnson<br>
+<br>
+ n1rj@... [N2PK-VNA] wrote:<br>
+<br>
+I use version 1.0.0.63. It does everything I need and doesn&#x27;t require a product key or activation.<br>
+73, Roger<br>
+ On 7/29/2019 10:55 PM, Steve65 steve65@... [N2PK-VNA] wrote:<br>
+<br>
+ Hi Gary,<br>
+Earlier this year I activated myVNA on a laptop computer. The following<br>
+paragraph was part of the response I received from Dave, G8KBB:<br>
+&quot;If you need to install it on another machine use the same product key again and send me the activation data from the other pc. Same also if you need to reactivate on the same pc.&quot;<br>
+It appears that the Activation Key is specific to one computer and will not work<br>
+on other computers.<br>
+Steve, K8JQ<br>
+ On 7/29/2019 5:30 PM, Gary Lins kb4j_2000@... [N2PK-VNA] wrote:<br>
+<br>
+ Bought a new laptop with windows 10, loaded up fine and installed key, upon<br>
+trying to calibrate all I get is adc timeout.  Help!!<br>
+Gary Lins<br>
+ On Friday, July 26, 2019, 12:34:24 PM EDT, Chuck Hutton charlesh3@...<br>
+[N2PK-VNA]  wrote:<br>
+ You hit the nail on the head, Paul. A short discussion with the owner of the<br>
+anonymous VNA uncovered that he was testing with high output (around 0 dBm). At reasonable levels, his input impedance values were close to 100 Ohms.<br>
+Chuck<br>
+-------------------------------------------------------------------------------- *From:* N2PK-VNA@yahoogroups.com  on behalf of Paul<br>
+Kiciak pkiciak@... [N2PK-VNA]  *Sent:* Thursday, July 25, 2019 11:59 AM *To:* N2PK-VNA@yahoogroups.com  *Subject:* Re: [N2PK-VNA] Amplifier input impedance<br>
+Chuck,<br>
+On a quick look, low input impedance looks correct to me based on high device currents and negative feedback.<br>
+My guess would be the unspecified VNA used a large signal input and that didn&#x27;t spend much time in the small linear input range of this circuit. So all it<br>
+mainly saw was the resistors and not the transistors. -30 dBm should be OK.<br>
+73, Paul N2PK<br>
+On 7/25/2019 1:33 PM, Chuck Hutton charlesh3@...<br>
+ [N2PK-VNA] wrote:<br>
+<br>
+ Guys:<br>
+There has been a discussion on other lists about this loop amplifier;s input<br>
+impedance:<br>
+<a href="https://www.qsl.net/m0ayf/active-loop-receiving-antenna.html" target="_blank" rel="noopener">https://www.qsl.net/m0ayf/active-loop-receiving-antenna.html</a><br>
+VNA scans have been done with an unspecified VNA and an Array Solutions VNA<br>
+using Port A. The results for the unspecified VNA input Z were around 1K. The Array Solutions VNA reported around 80 Ohms. Input: -30 dBm<br>
+So the question is: what methodology difference could cause such a huge<br>
+difference?<br>
+And I&#x27;d like to make sure my expectation of about 1K is correct. There are<br>
+two 4.7K resistors on the base. There&#x27;s also the path from the base to the<br>
+emitter and then to RF ground. Those 3 in parallel should be in the 1K to 2K range, right?<br>
+I know this is not an N2PK VNA question (until I run my own tests) but I<br>
+thought this group would be the best place to ask my question.<br>
+Chuck<br>
+<br>
+------------------------------------<br>
+------------------------------------<br>
+ ------------------------------------<br>
+Yahoo Groups Links<br>
+ To visit your group on the web, go to:<br>
+<br>
+ <a href="http://groups.yahoo.com/group/N2PK-VNA/" target="_blank" rel="noopener">http://groups.yahoo.com/group/N2PK-VNA/</a><br>
+ Your email settings:<br>
+<br>
+ Individual Email | Traditional<br>
+ To change settings online go to:<br>
+<br>
+ <a href="http://groups.yahoo.com/group/N2PK-VNA/join" target="_blank" rel="noopener">http://groups.yahoo.com/group/N2PK-VNA/join</a><br>
+<br>
+ (Yahoo! ID required)<br>
+ To change settings via email:<br>
+<br>
+ N2PK-VNA-digest@yahoogroups.com<br>
+<br>
+N2PK-VNA-fullfeatured@yahoogroups.com<br>
+ To unsubscribe from this group, send an email to:<br>
+<br>
+ N2PK-VNA-unsubscribe@yahoogroups.com<br>
+ Your use of Yahoo Groups is subject to:<br>
+<br>
+ <a href="https://info.yahoo.com/legal/us/yahoo/utos/terms/" target="_blank" rel="noopener">https://info.yahoo.com/legal/us/yahoo/utos/terms/</a></div>
+                    <div class="thread-nav"><a href="9790.html">&larr; Previous: Re: Amplifier input impedance</a><a href="9792.html">Next: Re: Amplifier input impedance &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9785.html">
+                    <div class="message-subject">Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Chuck Hutton</span> - Jul 25, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9786.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 25, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9787.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Chuck Hutton</span> - Jul 26, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9788.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jul 29, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9789.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Steve65</span> - Jul 29, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9790.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jul 30, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9791.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">M0ORE</span> - Jul 30, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9792.html">
+                    <div class="message-subject">Re: Amplifier input impedance</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jul 30, 2019
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

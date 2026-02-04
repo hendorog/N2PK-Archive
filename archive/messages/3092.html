@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correlated Double Sampling Update - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/01/index.html">January</a> <span>/</span> Message #3092
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Correlated Double Sampling Update</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 09, 2008 at 07:43</div>
+                            <div><strong>Message:</strong> #3092</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+Just a quick update on what&#x27;s been happening with &quot;correlated double sampling&quot; (CDS).<br>
+I did a partial modification of one of my transmission programs to implement CDS and 28 bit ADC reads. The ADC is nominally 24 bits but there are also 5 &quot;sub-bits&quot;. I found that 1/(2^24) wasn&#x27;t enough resolution with CDS!<br>
+The N2PK album in the photos area shows the CDS test results for a 10 MHz bandpass crystal filter. With CDS, it is easy to see the ultimate attenuation of 130 dB for this filter in stopband and 10.4 dB attenuation at the peak in its passband.<br>
+The VNA noise floor was -140 dB for the test. Since the RF DDS is about +4 dBm, that means the VNA dynamic range with CDS is 144 dB at the slowest ADC rate and averaging 10 CDS readings!<br>
+OK, so the sweep takes 20 minutes for 201 test frequencies. Since there is virtually NO noise floor drift with CDS and the PC is collecting the data, there is little concern about loss of accuracy during the long test. The PC collects the data and you do something else.<br>
+Even greater dynamic ranges are possible with more averaging and longer test times.<br>
+Roger Blackwell and Ian White have been evaluating some CDS modifications as well in their VNA4win program. Roger sent me some interesting data yesterday where he swept a similar filter using CDS but he calibrated his VNA shortly after power on when the detector offset is changing the most and very quickly.<br>
+Nevertheless, there was very little change in the noise floor from a minute after calibration to two hours later.<br>
+Greg Ordy has also expressed interest in implementing CDS in Exeter.<br>
+As has been mentioned before, CDS isn&#x27;t needed or even desirable all the time, but when it is, the improvements that CDS offers for dynamic range and calibration stability are outstanding!<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3091.html">&larr; Previous: parts to buy</a><a href="3093.html">Next: Assembly drawings files in searchable form &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

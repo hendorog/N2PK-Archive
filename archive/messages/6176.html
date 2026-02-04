@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Power Supply Tests - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/10/index.html">October</a> <span>/</span> Message #6176
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Power Supply Tests</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Brett Howard</div>
+                            <div><strong>Date:</strong> October 05, 2010 at 02:35</div>
+                            <div><strong>Message:</strong> #6176</div>
+                        </div>
+                    </div>
+                    <div class="message-body">So where does the .25Oe come from?  Is it just that you&#x27;re trying to stay before the knee of the B/H curve?~Brett (N7MG) On Tue, Oct 5, 2010 at 1:21 AM, Paul Kiciak <br>
+<br>
+ wrote:<br>
+<br>
+  <br>
+<br>
+Hi Brett,<br>
+So lets see (I&#x27;m trying to learn here)...<br>
+<br>
+I found and read this article...<br>
+ <a href="http://lists.contesting.com/_topband/2004-01/msg00104.html" target="_blank" rel="noopener">http://lists.contesting.com/_topband/2004-01/msg00104.html</a> ....and I&#x27;m trying to apply it.<br>
+<br>
+Based on the article it says that 73 material is 10e for Hmax. ... I then take that I put 18T on and end up with 844mA remaining.  Being that I should be around 250mA shouldn&#x27;t I be ok?  ...or am I way out in left field?<br>
+<br>
+Out of the ballpark actually ;&gt;)<br>
+1 Oe is rather high but ballpark OK as I mentioned in my last email. &#x27;Saturation&#x27; here isn&#x27;t a step function. See this for a B-H curve for 73 material:<br>
+<br>
+The engineer in me wouldn&#x27;t let me use this core above about 0.25 Oe.<br>
+The calc for H in Oe is:<br>
+H = 0.4*pi*N*I/Le where Le is the effective magnetic path length in cm.<br>
+For a toroid, I usually use<br>
+Le = pi*(OD+ID)/2 where OD and ID are in cm.<br>
+For the 2402 size core OD=0.965cm and ID=0.50cm, I get Le=2.3 cm.<br>
+This link:<br>
+<br>
+which has<br>
+Le = pi*(OD-ID)/ln(OD/ID)<br>
+which works out to Le=2.2 cm.<br>
+My approximation for Le is usually close enough. Keep in mind that it&#x27;s an average and that means that parts of the core see higher than average B-field and other parts see lower than average B-field.<br>
+Combining Le=2.2 cm with N=18 and I=0.25A,  I get H=2.6 Oe which is 10x my 0.25 Oe criterion and 2.6x your link author&#x27;s criterion of 1 Oe.<br>
+ Paul N2PK</div>
+                    <div class="thread-nav"><a href="6175.html">&larr; Previous: Re: Power Supply Tests</a><a href="6177.html">Next: Re: Power Supply Tests &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6164.html">
+                    <div class="message-subject">Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 03, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6165.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 03, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6166.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 03, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6167.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6168.html">
+                    <div class="message-subject">Re: Power Supply Tests [3 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6169.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6170.html">
+                    <div class="message-subject">Re: Power Supply Tests [3 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6171.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6172.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6173.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6174.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6175.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6176.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6177.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6178.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6179.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6180.html">
+                    <div class="message-subject">Re: Power Supply Tests</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 05, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

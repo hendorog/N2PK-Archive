@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux on Pi VNA code - controlling the attenuator - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2019/index.html">2019</a> <span>/</span> <a href="../2019/06/index.html">June</a> <span>/</span> Message #9764
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Linux on Pi VNA code - controlling the attenuator</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Shabaz Yousaf</div>
+                            <div><strong>Date:</strong> June 20, 2019 at 15:31</div>
+                            <div><strong>Message:</strong> #9764</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I had some time today, and tidied up the code. Now I have a command in linux, called atten_ctrl.<br>
+<br>
+ To run it from the command line, to set all attenuator bits high, I just use:<br>
+./atten_ctrl --verbose --bits 7<br>
+<br>
+ and the output is:<br>
+VNA hardware found<br>
+writing bit value 0x07<br>
+write success<br>
+<br>
+and it can be used from scripts, or a Python program.<br>
+For example, to toggle the attenuator bits five times using Python, this code would be saved in a file (say called mytest.py) and executed:<br>
+<br>
+ import subprocess<br>
+import time<br>
+<br>
+# definitions<br>
+atten_ctrl = &quot;/usr/local/bin/atten_ctrl&quot; verbose = &quot;--verbose&quot;<br>
+bits = &quot;-b&quot;<br>
+<br>
+for x in range(5):<br>
+  subprocess.call([ atten_ctrl, verbose, bits, &quot;7&quot; ])<br>
+  time.sleep(1) # one second delay<br>
+  subprocess.call([ atten_ctrl, verbose, bits, &quot;0&quot; ])<br>
+  time.sleep(1) # one second delay</div>
+                    <div class="thread-nav"><a href="9763.html">&larr; Previous: Re: Calibration mode stuck on S-Param calibration</a><a href="9765.html">Next: S-parameter test set -- how to solder the PE4251 R &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9760.html">
+                    <div class="message-subject">Linux on Pi VNA code - initial experiment</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Jun 19, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9764.html">
+                    <div class="message-subject">Linux on Pi VNA code - controlling the attenuator</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Jun 20, 2019
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

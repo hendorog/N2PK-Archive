@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: AD9951 currents? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/07/index.html">July</a> <span>/</span> Message #7496
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: AD9951 currents?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> July 17, 2012 at 16:09</div>
+                            <div><strong>Message:</strong> #7496</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Tom, I think some info can be inferred from the total power consumption numbers and the ones for the rapid power-down mode. From information on page 16 it appears the most power<br>
+is consumed by the analog section.<br>
+Regards, Ivan VE3iVM<br>
+ -----Original Message----- From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] On Behalf Of Thomas Bruhns Sent: Tuesday, July 17, 2012 4:18 PM To: N2PK-VNA@yahoogroups.com Subject: [N2PK-VNA] AD9951 currents?<br>
+Anyone here know the individual supply currents for AVDD and DVDD (and for that matter, the I/O supply) for the AD9951?<br>
+The data sheet from Analog Devices seems strangely silent on the subject, even though they recommend running AVDD and DVDD through separate regulators.<br>
+All I can find is the total power consumption.<br>
+I&#x27;ve sent Analog Devices a request for information, but they aren&#x27;t always very speedy with their replies.<br>
+This group seems to be awfully quiet recently.<br>
+Perhaps a short report on my current work will spice things up a bit...<br>
+After a bit of &quot;mental vacation&quot; from the fairly intense work on my first N2PK VNA proto, I&#x27;ve been back at work.<br>
+I&#x27;ve breadboarded the 200MHz reference oscillator and frequency doubler, all the way to LVDS outputs that will drive the AD9951 clock inputs and provide feedback to the reference-lock PLL, and that all seems to work fine.<br>
+I&#x27;ve also breadboarded a simulated DDS output stage (diff pair with very high ft transistors), and the following reconstruction filter and a three-way switch to test direct-coupled differential output (to drive the detector LO inputs), transformer-coupled output (to 50 ohm RF load) and direct-coupled op amp output (that works from DC to 150MHz).<br>
+That&#x27;s working well, and I&#x27;m especially pleased that the reconstruction filter worked as designed, without any tweaking of capacitor values.<br>
+(I do have some experience with these things, and usually do OK estimating the parasitic inductances and capacitances...)<br>
+I could ask for a bit better isolation for the &quot;off-state&quot; switches, but decided that it doesn&#x27;t matter all that much. The transfer function from input to output for both the transformer coupled and the op amp outputs is flat to better than +/-1dB to 150MHz...probably acceptable without further tweaking.<br>
+In addition, the AD9951 has 14-bit control of the amplitude available, so it should be possible to calibrate the source output amplitude and make it really &quot;flat.&quot;<br>
+I&#x27;m now into schematic capture and layout for the AD9951-version prototype...<br>
+Cheers, Tom<br>
+<br>
+ ------------------------------------<br>
+Yahoo! Groups Links</div>
+                    <div class="thread-nav"><a href="7495.html">&larr; Previous: AD9951 currents?</a><a href="7497.html">Next: Re: AD9951 currents? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7495.html">
+                    <div class="message-subject">AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Thomas Bruhns</span> - Jul 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7496.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jul 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7497.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Thomas Bruhns</span> - Jul 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7498.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Jul 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7510.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7511.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7512.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7513.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7514.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Carver</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7515.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7517.html">
+                    <div class="message-subject">Re: AD9951 currents?</div>
+                    <div class="message-meta">
+                        <span class="author">Evgeny</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

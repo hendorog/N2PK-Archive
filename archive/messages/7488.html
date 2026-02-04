@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just completed my N2PK VNA - how to (correctly) test the noise floor - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/06/index.html">June</a> <span>/</span> Message #7488
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Just completed my N2PK VNA - how to (correctly) test the noise floor</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> hecker_e</div>
+                            <div><strong>Date:</strong> June 27, 2012 at 08:26</div>
+                            <div><strong>Message:</strong> #7488</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul,<br>
+many thanks for your comprehensive analysis. Obviously doing tests and measuring at a -120dB level is &quot;an extra world&quot; :&gt;) I never knew that<br>
+&quot;a ramping upwards noise floor which also shows diminishing<br>
+ripple or excursions up the ramp is indicative of a real stray<br>
+signal being present.&quot;<br>
+The test-plots which you analyzed were made with the freshly completed board with no shielding whatsoever. But what I did though is all inputs were terminated by a shielded 50 ohms, where needed.<br>
+As this new N2PK-VNA is not boxed yet, I now have to investigate where the stray signal comes from, e.g. power supply coupling or other.<br>
+I will ask Dietmar if he could share his noise test of his separated and shielded 2 detectors with us in the photos area.<br>
+Again many thanks for sharing your expertise with us.<br>
+Regards, Eric<br>
+ --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Eric et al, &gt;<br>
+<div class="quote"><br>
+&gt; On 06/20/12 0630, hecker_e wrote: &gt; &gt; You will find that the flat -120dB ++ Line was achieved with CDS and isolation (in addition to settings as per Ivan`s documentation), this hint came from Ivan as I was initially puzzled why the CDS-only test ramped up a little. &gt;<br>
+&gt; It&#x27;s good to hear from you. &gt;<br>
+&gt; As I noted earlier, with CDS cal but without the isolation cal &gt; step, a ramping upwards noise floor which also shows diminishing &gt; ripple or excursions up the ramp is indicative of a real stray &gt; signal being present. &gt;<br>
+&gt; Your first plot shows that. &gt;<br>
+&gt; As a side point, if the diminishing ripple or excursions are not &gt; present, then the likely cause is roll-off of the DDS output, most &gt; likely the RF DDS. &gt;<br>
+&gt; Your second plot also nicely illustrates another of my points: if &gt; one adds the isolation step to the cal, the result is that the &gt; stray signal is hidden. Note in your second plot how the &#x27;noise &gt; floor&#x27; is not only flat but also diminishing ripple or excursions &gt; have disappeared as well. &gt;<br>
+&gt; The stray signal is there but you just can&#x27;t see it. &gt;<br>
+&gt; Since the detector input doesn&#x27;t see the open generally used during &gt; the isolation step, the correction being made for the stray signal &gt; may not be valid when a DUT is present. It might be more accurate &gt; if the detector input were terminated by a shielded 50 ohms during &gt; the isolation cal step. But even then, DUTs don&#x27;t always present &gt; 50 ohms to the detector input so again the correction may not be &gt; valid. &gt;<br>
+&gt; I have found, and I believe others have as well, that careful shielding &gt; of the detectors can result in nearly flat &#x27;noisy&#x27; noise floors. For &gt; example, see Dietmar&#x27;s (DL2BZE) results in message #3273 and his &gt; photos. Also see my post in message #3275. I thought I had Dietmar&#x27;s &gt; noise floor results but I haven&#x27;t found them. Perhaps Dietmar could &gt; post his noise floors (without the isolation cal step) in his photos &gt; area. &gt;<br>
+&gt; I personally seldom use the isolation cal step. In fact, I can&#x27;t think &gt; of when I&#x27;ve used it last unless it was for software verification. &gt;<br>
+&gt; For reference, when I build my &#x27;USB VNA&#x27; at first without shielding, &gt; I also saw the ramping up diminishing noise floor ending at -102 dB at &gt; 60 MHz. This VNA uses Detector #2 for transmission and also has an &gt; S-parameter test set which reduces dynamic range. The noise floor for &gt; detector #1 was about -93 dB in a rather special test. &gt;<br>
+&gt; One significant advantage of using CDS cal without the isolation step &gt; is that the cal can be much more stable over time - plus the fact that &gt; you see what&#x27;s really there ;&gt;) &gt;<br>
+&gt; Thomas, you are actually pretty close assuming you don&#x27;t have any shielding. &gt; As is. you will have few problems if you use detector #1 for reflection and &gt; detector #2 for transmission. You may try adding shielding to see what happens. &gt; First, one question for you: Did you make any changes to the parts in Ivan&#x27;s &gt; bill of materials? Of particular interest would be the transformers. &gt;<br>
+&gt; Regards, &gt; Paul N2PK &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7487.html">&larr; Previous: Re: Just completed my N2PK VNA - how to (correctly</a><a href="7489.html">Next: sine wave osc &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7474.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7475.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7476.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">Tsvetelin Velkov</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7477.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7481.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jun 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7482.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly)  test the noise </div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Jun 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7483.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly)  test the noise floo</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7484.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7485.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7486.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7487.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jun 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7488.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 27, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

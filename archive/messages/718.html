@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W2K parallel port access - help needed - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/10/index.html">October</a> <span>/</span> Message #718
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>W2K parallel port access - help needed</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> sm6pxj</div>
+                            <div><strong>Date:</strong> October 01, 2005 at 15:57</div>
+                            <div><strong>Message:</strong> #718</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Yesterday we powered up one of our newly finished VNAs for the first time, and it turned out that everything worked just fine! With Exeter and an old Win98 Laptop.<br>
+Exeter is certainly a very convenient companion to the N2PK VNA. We got unexpected problems though when trying to make it work on a Compaq Armada M700 Laptop, running Windows 2000 Professional. It has an ECP-type parallel port, which is also used for interfacing its separate floppy drive.<br>
+All efforts to install UserPort 1.0 have failed. Any attempt to boot up W2000 after install fails very early with a STOP-message:<br>
+ STOP: 0x01E (addresses.....)<br>
+KMODE_EXCEPTION_NOT_HANDLED<br>
+After removal of UserPort, using Safe Mode, it is possible to boot as usual.<br>
+The M700 Device manager reports an ECP-port using the following addresses: 0x378 - 0x37F 0x778 - 0c77A We have tried installs with the recommended range 0x378 - 0x37B, as well as 0x378 - 0x37F, with the same result.<br>
+The other alternative with the Direct IO 4.4 software was then tried. The installation and rebooting with Direct IO was no problem. However it turned out that Exeter couldn&#x27;t access the VNA throught the parallel port. The full path to exeter.exe was inserted in the security &quot;allowance&quot; field, and trials with and without IRQ were made. Both the above address ranges were inserted.<br>
+Has anybody experienced similar problems and found a suitable solution? Is there an easy way to tell if Direct IO is active or not? The Task Manager doesn&#x27;t seem to provide a good answer.<br>
+Hans, SM0CFO<br>
+--- posted by SM6PXJ ---</div>
+                    <div class="thread-nav"><a href="717.html">&larr; Previous: Re: Parallel Port Cable</a><a href="719.html">Next: Re: W2K parallel port access - help needed &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="718.html">
+                    <div class="message-subject">W2K parallel port access - help needed</div>
+                    <div class="message-meta">
+                        <span class="author">sm6pxj</span> - Oct 01, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="719.html">
+                    <div class="message-subject">Re: W2K parallel port access - help needed</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 02, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="720.html">
+                    <div class="message-subject">Re: W2K parallel port access - help needed</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 02, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="724.html">
+                    <div class="message-subject">Re: W2K parallel port access - help needed</div>
+                    <div class="message-meta">
+                        <span class="author">sm6pxj</span> - Oct 02, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/09/index.html">September</a> <span>/</span> Message #7596
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> ebdesroches</div>
+                            <div><strong>Date:</strong> September 12, 2012 at 16:38</div>
+                            <div><strong>Message:</strong> #7596</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thanks. I am one of those with &#x27;great interest&#x27; and some theoretical understanding of the measurement theory (but not likely as much as you have!)<br>
+Wow! a lot of theory to understand! This will take some time.<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Kerry, Ed, et al, &gt;<br>
+<div class="quote"><br>
+&gt; Yes, Roderick got it right - you can leave the RFIV &gt; test head in place, at the expense of some loss in source &gt; match, to do transmission measurements as long as you &gt; don&#x27;t enable RFIV for the transmission measurements. &gt;<br>
+&gt; The issue of enabling RFIV during transmission was based &gt; on the assumption that the voltage from the I (or V) sensor &gt; in the RFIV test head would be used as a reference for the &gt; transmission measurements as well. &gt;<br>
+&gt; Assuming ADC1 is used for reflection and ADC2 is used for &gt; transmission, then it was assumed that Vadc2/Visen or &gt; Vadc2/Vvsen would be used as the measured transmission &gt; parameter similar to the Vvsen/Visen being used as the &gt; RFIV reflection measured parameter. &gt;<br>
+&gt; I did some quick simulations way back and demonstrated &gt; to myself at the time that these transmission ratios &gt; would not yield accurate results for S21 or S12. &gt;<br>
+&gt; That said, I recently checked myVNA for what IS measured in &gt; transmission when RFIV is enabled. I think this can be done &gt; by using unguided cal prompt to view the measured parameter &gt; which is continuously being updated on screen. (I always use &gt; the unguided cal as I frequently use that cal display value to &gt; check my setup.) &gt;<br>
+&gt; What I saw in this case was that there was no change in the &gt; displayed cal prompt value whether RFIV was enabled or not when &gt; &quot;Response&quot; is selected as the calibration model. &gt;<br>
+&gt; That seems to suggest that Dave is not using the RFIV sensed &gt; values from ADC1 for transmission anyway - not conclusive since &gt; I don&#x27;t know what&#x27;s going on internal to myVNA. &gt;<br>
+&gt; I asked Dave about this but he is generally VERY busy otherwise &gt; and hasn&#x27;t answered yet. &gt;<br>
+&gt; For now, assuming that volts/volts is the measured parameter &gt; for reflection and just volts is the measured parameter for &gt; transmission, then it would seem that transmission is OK for &gt; &quot;Response&quot; transmission calibration where reflection and &gt; transmission don&#x27;t interact mathematically anyway. &gt;<br>
+&gt; However there is still the issue of the source match degradation &gt; with the RFIV test head in place during transmission. I have not &gt; attempted to measure that but &quot;Response&quot; calibration DEPENDS on &gt; the source and load on the DUT being 50 ohms. I quantified that &gt; degradation in the equation for Gm on page 15 of my Part 1 PDF &gt; so very many years ago now: &gt;<br>
+&gt;  &gt;<br>
+&gt; As a footnote, with respect to the source match degradation with &gt; the RFIV Test Head in place for transmission, one can always follow &gt; the test head with a 10 dB pad. Using pads at both ends of a two-port &gt; DUT always can improve passband transmission accuracy but at the &gt; expense of dynamic range, ie degraded stopband measurement accuracy. &gt;<br>
+&gt; So, while the RFIV &#x27;seems&#x27; to be OK in mYVNA using &quot;Response&quot; &gt; calibration,<br>
+</div><br>
+reflection and transmission measured parameters DO &gt; interact in 5, 6, 10, and 12 term calibrations. &gt;<br>
+<div class="quote"><br>
+&gt; If you study those calibration equations, you can see that it does &gt; not make sense to mix volts/volts with volts in those equations. &gt;<br>
+&gt; For example, see 12-term model starting on page 16 here: &gt;<br>
+&gt;  &gt;<br>
+&gt; Note in those equations that all of the terms are unit-less. &gt; My VNA generally measures only the &quot;b&quot; terms in that flowgraph &gt; and the &quot;a&quot; incident or reference terms are not measured. &gt;<br>
+&gt; In the simple case with the N2PK VNA, the 12-term measured &gt; parameters are volts since the incident values is not measured. &gt; That is not a problem in the 12-term equations since ALL &gt; measured parameters are volts. &gt;<br>
+&gt; However, it would not be sensible to mix volts for transmission &gt; measured terms and volts/volts for the reflection measured terms &gt; in those equations!! &gt;<br>
+&gt; In summary: hence the warning in myVNA about transmission when RFIV &gt; is enabled. &gt;<br>
+&gt; As a footnote, the &quot;a&quot; terms are in effect measured if the RFIV &gt; test head is suitably modified and &quot;Reference Mode&quot; is enabled in &gt; myVNA. To use &quot;Reference Mode&quot;, an RFIV test head is modified to &gt; make a &quot;Reference Mode Test Head&quot; by replacing the V-sensor with a &gt; two resistor power splitter and an attenuator. The two resistors &gt; are each nominally 50 ohms. &gt;<br>
+&gt; Reference mode and 10 or 12-term calibration, along with Harmonic &gt; Suppression, provides the most accurate measurement option for two &gt; port DUT S-parameters or even simply<br>
+</div><br>
+transmission if that is all &gt; one is interested in. &gt;<br>
+<div class="quote"><br>
+&gt; I personally prefer 10-term when I want maximum accuracy as I don&#x27;t &gt; trust the isolation calibration steps whose limitations are also &gt; documented on the web. One can see the limitation in the 12-term &gt; model in the Rytting PDF where the isolation term is assumed to be &gt; independent of port terminations. That is frequently not the case. &gt;<br>
+&gt; That&#x27;s why some other VNAs also do<br>
+</div><br>
+&quot;15-term&quot; or &quot;16-term&quot; calibration! &gt;<br>
+<div class="quote"><br>
+&gt; Tom, DG8SAQ, and I discussed implementing 15-term for our respective &gt; VNAs some time ago but that never went anywhere. The math is difficult &gt; and the utility is marginal or nonexistent in most cases. &gt;<br>
+&gt; In effect, the Reference Mode Test Head does for two-port DUTs what the &gt; RFIV Test Head does for one-port DUTs. &gt;<br>
+&gt; I&#x27;ve not said much about Reference Mode on the group as there has &gt; been little interest expressed off group. But I can, if there is &gt; interest now. &gt;<br>
+&gt; For those with a GREAT deal of interest in this topic, study of &gt; the two-resistor power splitter as a measure of incident or the &gt; Reference channel on most commercial VNAs might be useful. &gt;<br>
+&gt; I first saw this discussed in a book &quot;Fundamentals of Vector Network &gt; Analysis&quot; by Michael Hiebel. Hiebel doesn&#x27;t derive it but Tom did in &gt; a private email. &gt;<br>
+&gt; For me, it was truly ASTOUNDING to learn of this property and that &gt; it was also invariant with the source and load match presented to it. &gt;<br>
+&gt; For Tom, the seemingly staid mathematician who generally deals with &gt; much more esoteric stuff, it just rated an &quot;interesting&quot; ;&gt;) &gt;<br>
+&gt; My apologies if I rambled... &gt;<br>
+&gt; 73, &gt; Paul N2PK &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7595.html">&larr; Previous: Re: Using N2PK RFIV Reflection S11/S22 and S21/S12</a><a href="7597.html">Next: Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7581.html">
+                    <div class="message-subject">Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one single ou</div>
+                    <div class="message-meta">
+                        <span class="author">ebdesroches</span> - Sep 09, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7582.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Sep 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7583.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">ebdesroches</span> - Sep 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7584.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7585.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Sep 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7586.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7587.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7588.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7589.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7590.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7591.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">ebdesroches</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7592.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">ebdesroches</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7593.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">ebdesroches</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7594.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7595.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7596.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">ebdesroches</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7597.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7598.html">
+                    <div class="message-subject">Re: Using N2PK RFIV Reflection S11/S22 and S21/S12 meas in one singl</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 12, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

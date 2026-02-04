@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Homebrew VNAs:  a proposal - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/02/index.html">February</a> <span>/</span> Message #7254
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Homebrew VNAs:  a proposal</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> EA4DEC</div>
+                            <div><strong>Date:</strong> February 26, 2012 at 05:33</div>
+                            <div><strong>Message:</strong> #7254</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all:<br>
+<br>
+ <br>
+ For those of you who are looking for a VNA autonomous system and low cost investment, maybe this link could help: <a href="http://www.raspberrypi.org/faqs" target="_blank" rel="noopener">http://www.raspberrypi.org/faqs</a><br>
+<br>
+ <br>
+ Main disadvantage it runs only Linux and will needs lots of coding to get it running properly. But I think is difficult find something cheaper with that size/power inside.<br>
+<br>
+ <br>
+ Regards:<br>
+<br>
+ <br>
+ EA4DEC – Miguel Angel<br>
+<br>
+ <br>
+<br>
+ De: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] En nombre de Dave Hills Enviado el: sábado, 25 de febrero de 2012 22:51 Para: N2PK-VNA@yahoogroups.com Asunto: Re: [N2PK-VNA] Homebrew VNAs: a proposal<br>
+<br>
+ <br>
+  <br>
+<br>
+I&#x27;ve been pondering a similar idea as well.  I vote &quot;Yes&quot;.  Actually, it wouldn&#x27;t be that much of a stretch in the future to add a control panel and LCD display, making the instrument self-contained without the need of a PC!<br>
+ Dave<br>
+<br>
+On 2/25/2012 1:22 PM, Tom Bruhns wrote:<br>
+<br>
+Hi all,  As I&#x27;ve gotten into the project of making some modifications to the existing N2PK VNA design, I find that some things go easily, and some things are frustrating to me.  The most frustrating thing is that, for pretty much any significant hardware change I make that involves an interface to the software, I find that the software has to change to accommodate it.  That&#x27;s because the software has to control things in the VNA at a very low level; it has to write to DDS registers, for example, so it has to know about the particular DDS chips you are using.  That leads me to a proposal for future homebrew VNA development work.  I&#x27;d like to see a standard set of registers defined that can control all the things that need to go on in a full-featued VNA.  Those registers would be accessed by the host software in a uniform way, so that the host software wouldn&#x27;t have to know what hardware it was talking to.  There could be a need for the software to know what features the VNA actually implemented, out of the full set, but that can be through a query to the VNA:  what do you support?  As cheap as modern microprocessors are, it wouldn&#x27;t cost much at all to put that sort of functionality into the VNA hardware, and it would mean that you could use any compatible VNA with any software package that followed the standard.  I&#x27;m envisioning a set of registers like start frequency, stop frequency, number of points, settling time per point, detector bandwidth, a &quot;start scan now,&quot; trigger source, ...  I could see the VNA responding to things like &quot;max frequency?&quot;, &quot;min frequency?&quot; and things like that so the software knows what the VNA&#x27;s capabilities are.  I&#x27;m also envisioning that the VNA would save the data for a scan in a file that the software could then read, and the software would have a way to know when new data was available.  Some VNAs might have the capability to apply a calibration, and others might only be able to supply &quot;raw&quot; data.  By hiding the details of the VNA hardware from the software, it becomes much easier to make modifications to both the software and the hardware, to improve performance or achieve other goals.  The main cost is the added software effort for the VNA itself, with the small cost of a more capable processor (though I have to say that I can get a processor with plenty of capability to handle something like this for actually less than the USB interface processor in the current N2PK/USB design costs).  Comments and discussion welcome, of course.  Cheers,Tom      ------------------------------------  Yahoo! Groups Links   To visit your group on the web, go to:    <a href="http://groups.yahoo.com/group/N2PK-VNA/" target="_blank" rel="noopener">http://groups.yahoo.com/group/N2PK-VNA/</a>   Your email settings:    Individual Email | Traditional   To change settings online go to:    <a href="http://groups.yahoo.com/group/N2PK-VNA/join" target="_blank" rel="noopener">http://groups.yahoo.com/group/N2PK-VNA/join</a>    (Yahoo! ID required)   To change settings via email:    N2PK-VNA-digest@yahoogroups.com     N2PK-VNA-fullfeatured@yahoogroups.com   To unsubscribe from this group, send an email to:    N2PK-VNA-unsubscribe@yahoogroups.com   Your use of Yahoo! Groups is subject to:    <a href="http://docs.yahoo.com/info/terms/" target="_blank" rel="noopener">http://docs.yahoo.com/info/terms/</a></div>
+                    <div class="thread-nav"><a href="7253.html">&larr; Previous: Re: Homebrew VNAs:  a proposal</a><a href="7255.html">Next: Re: Homebrew VNAs:  a proposal &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7246.html">
+                    <div class="message-subject">Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7248.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7251.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Dave Hills</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7252.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7253.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Evgeny</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7254.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">EA4DEC</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7255.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7257.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7258.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

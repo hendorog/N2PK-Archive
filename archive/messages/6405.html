@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some other VNA applications - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/12/index.html">December</a> <span>/</span> Message #6405
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Some other VNA applications</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Gary, WB9JPS</div>
+                            <div><strong>Date:</strong> December 09, 2010 at 13:25</div>
+                            <div><strong>Message:</strong> #6405</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Here&#x27;s a couple of non-RF applications for the VNA. I&#x27;m working on a MOSFET audio power amp design, and one of the challenges is testing the frequency compensation. You need to evaluate stability margin with reactive loads, while maximizing gain-bandwidth product to obtain minimum distortion. Using the VNA in S21 mode, I can directly compare gain/phase with simulations and directly see the effect of component changes. Paul&#x27;s VNA works great down to 50 kHz (below that, distortion becomes excessive), but that is low enough for compensation work. Also, these designs have gain and may oscillate up to 50 MHz, so the full range of the VNA is very useful. Like any power amp, you do need an input attenuator and/or output attenuator.<br>
+Another useful test is high-frequency power supply performance. Ever wonder when your supply bypassing is &quot;good enough?&quot;<br>
+I typically connect the VNA reflection bridge directly to the power supply bus under test (power off and all capacitors discharged). In S11 mode using the standard 50-ohm reflection bridge, I can see tens of milliohm impedances. You can also do power-on testing. Couple the VNA port via a capacitor to the power supply bus. Apply a temporary short to the VNA side while turning the supply on or off to prevent large transient voltages from reaching the VNA input, especially for voltages above about 5 V. Remember to calibrate S11 with the capacitor in the loop. I have not experimented with low-Z bridges; they should improve resolution in this application.<br>
+RF or audio, the N2PK VNA definitely is a most versatile tool.<br>
+73, Gary, WB9JPS</div>
+                    <div class="thread-nav"><a href="6404.html">&larr; Previous: Re: ADC timeout messages</a><a href="6406.html">Next: N2PK VNA for sale? &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

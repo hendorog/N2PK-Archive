@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Intentional Harmonic Mixing - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3540
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Intentional Harmonic Mixing</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Rob Frohne</div>
+                            <div><strong>Date:</strong> May 29, 2008 at 08:44</div>
+                            <div><strong>Message:</strong> #3540</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Brilliant Paul, Eric &amp; Tom!<br>
+Absolutely brilliant!<br>
+73,<br>
+Rob, KL7NA<br>
+ On Thu, 2008-05-29 at 14:14 +0000, Paul Kiciak wrote: &gt; Hi All, &gt;<br>
+<div class="quote"><br>
+&gt; This is to update you on yet another extension of Harmonic &gt; Suppression that effectively triples the N2PK VNA&#x27;s &gt; frequency range to an upper limit of 180 MHz. &gt;<br>
+&gt; A couple of days ago, I was using a nearly square wave &gt; RF DDS source to really push harmonic suppression to the &gt; limit, on a suggestion from Eric Hecker. The test &gt; results showed that the 3rd harmonic &#x27;ghost&#x27; passband &gt; of my 80m BPF, which was now only about 25 dB below the &gt; desired passband with normal 0/90 degree sampling, was &gt; attenuated by about 80 dB into the noise floor with &gt; harmonic suppression! &gt;<br>
+&gt; Tom Baier, DG8SAQ, saw that test result and asked if &gt; if it couldn&#x27;t be used in reverse. In other words, instead &gt; of extracting the fundamental using harmonic suppression, &gt; extract the 3rd harmonic to extend the VNA frequency range &gt; by 3x the fundamental limit of 60 MHz, or 180 MHz. &gt;<br>
+&gt; I thought about that, figured it would work, modified &gt; my transmission program which already had a harmonic &gt; mixing mode (most do), and tested it. &gt;<br>
+&gt; Some initial test results are shown in the N2PK folder of &gt; the photos areas here. See: &gt;<br>
+&gt; 1. 2m_BPF_VNA.JPG (100-200 MHz) &gt; 2. 2m_BPF-SA_vs_VNA.jpg (110-190 MHz) &gt;<br>
+&gt; To be on the safe side, 32 phase samples were collected for &gt; harmonic suppression of all but the 3rd harmonic here. I &gt; estimated that the 29th harmonic of the RF source, which &gt; aliases to the 3rd with 32 samples, would be much lower &gt; than the 13th harmonic which aliases to the 3rd with 16 &gt; samples. 8 samples could be used but, since the 5th harmonic &gt; aliases to the 3rd with 8 samples, a very good bandpass &gt; filter would be needed to reject the 5th harmonic. &gt;<br>
+&gt; These two images show dynamic range on the order of 100 dB &gt; and very good correlation between spectrum analyzer and VNA &gt; data for the DUT tested over a VERY wide frequency range. &gt;<br>
+&gt; All of the testing here was done with the re-designed anti- &gt; alias filters. &gt;<br>
+&gt; As I said, my VNA programs always had the ability to do &gt; harmonic mixing. But, like transverter mode, they would &gt; previously required a bandpass filter to select the desired &gt; harmonic and minimize undesired harmonic mixing from other &gt; harmonics. &gt;<br>
+&gt; The presence of the bandpass filter in both test setups &gt; means that only sweeps within the filter&#x27;s passband can &gt; be done. For 2m ham band testing, that&#x27;s not really a &gt; problem. But wider range sweeps require multiple bandpass &gt; filters. &gt;<br>
+&gt; What makes any of this harmonic mixing (desired or undesired) &gt; work is the over-driven LO input on the detectors that results &gt; in relatively efficient mixing at the 3rd and higher harmonics. &gt;<br>
+&gt; The approx. 170 MHz RF BW of the VNA detectors also helps. The &gt; detector RF In return loss degrades above 60 MHz tho, so a 10 dB &gt; pad is used to improve the load for the DUT. &gt;<br>
+&gt; The beauty of the approach here with harmonic suppression of &gt; all but the 3rd harmonic is that no external bandpass filter &gt; is required as part of the test set-up. This also means that &gt; wideband single sweeps from even 50 kHz to 180 MHz are possible &gt; with this new INTENTIONAL harmonic mixing capability! &gt;<br>
+&gt; BTW, I expect this can also be done for reflection measurements. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3539.html">&larr; Previous: Intentional Harmonic Mixing</a><a href="3541.html">Next: Re: Group Buy #1 order cancelled, VNA kit  availab &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3539.html">
+                    <div class="message-subject">Intentional Harmonic Mixing</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3540.html">
+                    <div class="message-subject">Re: Intentional Harmonic Mixing</div>
+                    <div class="message-meta">
+                        <span class="author">Rob Frohne</span> - May 29, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

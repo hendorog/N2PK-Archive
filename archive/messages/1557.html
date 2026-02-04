@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNA as a Spectrum Analyzer (SA) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/03/index.html">March</a> <span>/</span> Message #1557
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VNA as a Spectrum Analyzer (SA)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 18, 2006 at 05:00</div>
+                            <div><strong>Message:</strong> #1557</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I found my earlier note on this and I&#x27;ll summarize the concept here for anyone that might want to develop software to try it out:<br>
+1.<br>
+Start with a two fast detector VNA.<br>
+2.<br>
+Apply the LO DDS at 90° to Detector #1&#x27;s LO input and the<br>
+<br>
+ RF DDS at 0° to Detector #2&#x27;s LO input with both DDSs set<br>
+<br>
+ to the same frequency. These will likely need to be<br>
+<br>
+ attenuated to minimize the effects of harmonic mixing.<br>
+3.<br>
+Connect the external (generally non-synchronous to DDSs) signal<br>
+<br>
+ to be analyzed to both detector RF inputs via a power splitter.<br>
+<br>
+ The idea here is that with (nearly) simultaneous ADC conversions,<br>
+<br>
+ the (offset corrected) vector sum of the two ADC inputs would<br>
+<br>
+ provide an estimate<br>
+of the magnitude of the common RF input ON<br>
+<br>
+ EACH dual conversion.<br>
+4.<br>
+If the common RF input is synchronous with the DDSs, then each<br>
+<br>
+ vector component, ie ADC rdg, will be constant.<br>
+5.<br>
+If the common input is asynchronous to the DDSs but within the<br>
+<br>
+ bandwidth of each ADC, then, while each ADC rdg will vary, if the<br>
+<br>
+ ADC readings are collected essentially simultaneously, which is<br>
+<br>
+ possible with my hardware design, then the the vector sum, i.e.<br>
+<br>
+ the magnitude, should remain fairly constant.<br>
+<br>
+If that is true then, then dual detectors should reduce the number<br>
+<br>
+ of ADC readings<br>
+required to generate a &#x27;reasonably&#x27; accurate magnitude<br>
+<br>
+ estimate to one pair of ADC readings at each frequency.<br>
+6.<br>
+If the ADCs were both running at the fastest 2440 rate, then it<br>
+<br>
+ might be possible to do each SA frequency bin in about 0.5 ms.<br>
+7.<br>
+To ballpark a sweep time based on this, let&#x27;s say that we want a<br>
+<br>
+ sweep from<br>
+1 to 50 MHz. Let&#x27;s also assume that 3 bins/RBW is<br>
+<br>
+ sufficient. RBW is 3.4 kHz in this<br>
+case, so the freq step is about<br>
+<br>
+ 1 kHz.<br>
+<br>
+ So a sweep has 49,000 freqs, each of which taking about 0.5 ms, for<br>
+<br>
+ a total sweep time of 24.5 seconds - kinda long, but let&#x27;s further<br>
+<br>
+ compare this to a conventional SA.<br>
+<br>
+The Tektonix SA Measurements book says that for CW inputs, the sweeptime<br>
+<br>
+ for a conventional analog SA would be on the order of<br>
+(delta(f))/(RBW^2)<br>
+<br>
+ or about 4.2 sec.<br>
+<br>
+So, the dual detector VNA as SA would be about 6x slower than a<br>
+<br>
+ conventional analog<br>
+SA. Not great, but maybe better than nothing.<br>
+<br>
+But, if one ran both at about 0.5 kHz RBW, then the dual detector<br>
+VNA as SA<br>
+<br>
+ sweeptime would be about 147 sec. vs 196 sec for a conventional SA.<br>
+So there&#x27;s<br>
+<br>
+ an apparent crossover there. Don&#x27;t know for sure yet if the VNA/SA<br>
+would<br>
+<br>
+ have to be slowed down to the 196 sec time or not.<br>
+8.<br>
+The max RBW of 3.4 kHz here would likely be too narrow for some<br>
+<br>
+ measurements where a faster sweep rate would be desirable, but not<br>
+available<br>
+<br>
+ with the VNA as SA.<br>
+9.<br>
+Effects of DDS spurs on the measured spectrum would have to be<br>
+analyzed to<br>
+<br>
+ determine an SA mode dynamic range.<br>
+10. Measure signals with known amplitudes and harmonic content like a<br>
+sinusoid,<br>
+<br>
+ a square wave, and perhaps some time varying waveform to evaluate<br>
+the validity<br>
+<br>
+ and range of applicability of this technique.<br>
+Hope this helps a potential Windows software developer or two decide if they want to dig further into this.<br>
+As noted earlier, I&#x27;d still expect that a conventional analog HB SA,<br>
+like Wes&#x27; or Scotty&#x27;s, or possibly an offshoot of SDR would perform better than the<br>
+VNA as SA. But the VNA as SA may still be interesting to some. I&#x27;ve included Wes<br>
+and Scotty on copy here in case they care to comment.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="1556.html">&larr; Previous: Re: New board layout - dual detector</a><a href="1558.html">Next: Re: VNA as a Spectrum Analyzer (SA) &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1557.html">
+                    <div class="message-subject">VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1558.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1559.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1560.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 19, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1563.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 20, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1921.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1923.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1924.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1925.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

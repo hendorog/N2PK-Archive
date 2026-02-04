@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA Osc Noise-Crystek - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/05/index.html">May</a> <span>/</span> Message #508
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA Osc Noise-Crystek</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 04, 2005 at 01:41</div>
+                            <div><strong>Message:</strong> #508</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I took a quick look at the Crystek specs at<br>
+<a href="http://www.crystek.com/spec-sheets/CS33xx.pdf" target="_blank" rel="noopener">http://www.crystek.com/spec-sheets/CS33xx.pdf</a><br>
+vs the Valpey-Fisher oscillator. Here&#x27;s what I see:<br>
+1. The Crystek spec of 1 ps max is from 12 kHz to<br>
+<br>
+80 MHz vs the VF&#x27;s 1 ps max above 1 kHz. So, the<br>
+<br>
+Crystek near-in phase noise will be worse, but<br>
+<br>
+can&#x27;t tell how much. I&#x27;d expect 1 kHz and nearer-in<br>
+<br>
+to be of interest in VNA performance, particularly with<br>
+<br>
+the fast detector. 2. The Crystek 3.3V CMOS output levels are incompatible<br>
+<br>
+with the DDSs - didn&#x27;t check the 74AC74 specs. 3. The Crystek 3.3V +/-0.3V input level would require a<br>
+<br>
+separate regulator as only 5V is currently available<br>
+<br>
+for the oscillator. 4. The Crystek footprint is different than what&#x27;s on the PCB.<br>
+#1 would require a test, but the shop-stopper in my estimation is #2.<br>
+But keep searching - there may be a pony out there somewhere!<br>
+-- 73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="507.html">&larr; Previous: Re: VNA Osc Noise-Crystek</a><a href="509.html">Next: Re: Question about Past Posts &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="507.html">
+                    <div class="message-subject">Re: VNA Osc Noise-Crystek</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - May 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="508.html">
+                    <div class="message-subject">Re: VNA Osc Noise-Crystek</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 04, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

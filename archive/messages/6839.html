@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNA Component Probe - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/09/index.html">September</a> <span>/</span> Message #6839
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VNA Component Probe</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam</div>
+                            <div><strong>Date:</strong> September 14, 2011 at 09:43</div>
+                            <div><strong>Message:</strong> #6839</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Here is a &quot;Kelvin-like&quot; probe for measuring components with the VNA. Start with two pieces of coax. One end of each will need connectors to attach to the VNA. Strip about 1&quot; of insulation off the other end, and also expose about 1/4&quot; of center conductor. Place the exposed shields side-by-side and solder them together. Bend the center conductors toward each other and solder them together. Attach silver spacer bar probes in a tweezer configuration to (1) the connected conductors and (2) the shield. The component being tested thus ends up in a shunt position between the center conductors and the shield.<br>
+With this arrangement, the probe also serves as the bridge (effectively a Low-Z bridge), so you simply connect one lead to Tx and the other to Rx.<br>
+If instead of soldering the center conductors together, you solder a probe tip to each one (and not to the shield), the component will end up being in series with the coax and you effectively have a Hi-Z bridge.<br>
+You need to construct a short and a load for calibration (for open just attach nothing). I used a fat silver wire as a short and a 49.9 ohm resistor soldered edge-wise on a tiny PCB as a load.<br>
+This should perform very well to 60 MHz. You do need to provide some insulation for your fingers, or a way to clamp the component without your fingers.<br>
+I have posted a file describing a similar concept for leaded components:<br>
+<br>
+I built that one just to see how crude the fixture could be and still work well. The document includes some test results, which were surprisingly good. It performs very well for determining the dominant component value (such as resistance of a resistor), but likely does not do as well if you are looking for secondary values (such as inductance of a resistor or resistance of an inductor.)<br>
+Sam W.</div>
+                    <div class="thread-nav"><a href="6838.html">&larr; Previous: Re: SV: [N2PK-VNA] Component Measurements During A</a><a href="6840.html">Next: Re: SV: [N2PK-VNA] Component Measurements During A &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

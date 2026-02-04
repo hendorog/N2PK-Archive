@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: And yet another comes alive - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/04/index.html">April</a> <span>/</span> Message #7375
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: And yet another comes alive</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Tom Bruhns</div>
+                            <div><strong>Date:</strong> April 04, 2012 at 10:11</div>
+                            <div><strong>Message:</strong> #7375</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thanks, Brett.  I&#x27;ll play around with various settings to see what I<br>
+<br>
+ can do.  I&#x27;m finding that there&#x27;s a lot to learn in the myVNA<br>
+<br>
+ program.  This proto hardware is the first I&#x27;ve used an N2PK VNA,<br>
+<br>
+ and the first time I&#x27;ve used the software, so there&#x27;s quite a bit to<br>
+<br>
+ learn.  I thought about trying to get my hands on some existing<br>
+<br>
+ hardware as I started this project, but decided to just jump into it<br>
+<br>
+ with my new board design.  No regrets so far.<br>
+<br>
+Note that the 85dB notch depth is from the -10dB notch passband,<br>
+<br>
+ caused by my putting a 10dB pad in front of the notch filter.  I was<br>
+<br>
+ seeing VNA detector overloading as the scan started down into the<br>
+<br>
+ notch, without the pad.  I&#x27;m not sure why that was happening, but<br>
+<br>
+ will find out.  I used 10dB instead of 1dB because it was handy. <br>
+<br>
+ The bottom of the notch is a bit above the VNA&#x27;s noise floor, as<br>
+<br>
+ observed in that setup, so it&#x27;s probably the depth of the notch<br>
+<br>
+ itself.  There are things that limit the depth; it&#x27;s an active notch<br>
+<br>
+ (with programmable center frequency and width), and it actually<br>
+<br>
+ doesn&#x27;t much matter if it goes 200dB deep or only 50dB deep, so long<br>
+<br>
+ as the sides are reasonably steep.  That is, it&#x27;s used to get rid of<br>
+<br>
+ big signals that otherwise would cause intermod and/or overload in<br>
+<br>
+ your receiver, so even a few tens of dB is a huge help.<br>
+<br>
+The screen shot I posted was actually the very first non-trivial<br>
+<br>
+ measurement I made on the new hardware--and indeed the first one<br>
+<br>
+ I&#x27;ve personally made on any N2PK VNA.  It&#x27;s always nice when things<br>
+<br>
+ work that well that soon!<br>
+<br>
+Cheers,<br>
+<br>
+ Tom<br>
+<br>
+On 4/3/2012 11:23 PM, Brett Howard wrote:<br>
+<br>
+ <br>
+<br>
+ If you turn on averaging, slow down the sample rate a bit<br>
+<br>
+ and go to CDS or more harmonic samples you should be able<br>
+<br>
+ to get that noise floor down to -110 to -120dB.<br>
+<br>
+~Brett (N7MG)<br>
+<br>
+ On Tue, Apr 3, 2012 at 10:09 PM,<br>
+<br>
+ Thomas Bruhns <br>
+<br>
+ wrote:<br>
+<br>
+  <br>
+<br>
+My first proto for our &quot;group build&quot; project<br>
+<br>
+ has opened its eyes (or is that &quot;mouth&quot; and<br>
+<br>
+ &quot;ears&quot;?) and is able to generate signals and<br>
+<br>
+ make measurements. I&#x27;ve posted a couple new<br>
+<br>
+ pix in the &quot;K7ITM&quot; picture folder that show<br>
+<br>
+ the assemblage of source board with USB<br>
+<br>
+ interface plugged onto it, and two detector<br>
+<br>
+ boards, all mounted on a hacked &quot;front panel&quot;<br>
+<br>
+ for stability. There&#x27;s also a screen shot<br>
+<br>
+ showing the trace of a 4th order notch filter<br>
+<br>
+ with about 92Hz -3dB bandwidth and 85dB depth<br>
+<br>
+ (to the noise floor), at 12.345MHz center.<br>
+<br>
+Cheers,<br>
+<br>
+ Tom</div>
+                    <div class="thread-nav"><a href="7374.html">&larr; Previous: Re: And yet another comes alive</a><a href="7376.html">Next: Re: And yet another comes alive &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7373.html">
+                    <div class="message-subject">And yet another comes alive</div>
+                    <div class="message-meta">
+                        <span class="author">Thomas Bruhns</span> - Apr 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7374.html">
+                    <div class="message-subject">Re: And yet another comes alive</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7375.html">
+                    <div class="message-subject">Re: And yet another comes alive</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Apr 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7376.html">
+                    <div class="message-subject">Re: And yet another comes alive</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 04, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

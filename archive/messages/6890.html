@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VP VFAC570BL - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/12/index.html">December</a> <span>/</span> Message #6890
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VP VFAC570BL</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam</div>
+                            <div><strong>Date:</strong> December 01, 2011 at 21:09</div>
+                            <div><strong>Message:</strong> #6890</div>
+                        </div>
+                    </div>
+                    <div class="message-body">To those who happen across one of these oscillators:<br>
+After a few long drawn out years, I finally finished my dual detector 4.1 VNA. Not wanting to kludge in the 3.3V regulator on the 4.1 board, I found on Ebay as per someone&#x27;s posting a VFAC570BL, for only a five-spot. Gee! what a deal! It looked exactly like the regular oscillator, so I bought a couple!<br>
+I slapped it in, even though it&#x27;s only 125 MHz, and it worked. After awhile, though, I noticed that the thing was way noisy. Gee, I thought these Valpeies were supposed to be quiet on the phase noise.<br>
+So, after several futile noisy cal attempts, and a bunch of thought, I hunted the data sheet.<br>
+Guess what I found:<br>
+ The L on the end of the VFAC570BL part number means it&#x27;s designed for a 3.3V power supply, not 5V, although it will work at 5V. But then it&#x27;s way noisy with massive jitter. Consequentially, the DDS puts out lots of noise, rendering the VNA almost useless.<br>
+So if you happen across one of these Valpey oscillators, figure that you will need to build the 3.3V regulator section.<br>
+That&#x27;s my only major glitch so far,<br>
+73&#x27;s Sam W3IHM</div>
+                    <div class="thread-nav"><a href="6889.html">&larr; Previous: Re: Interesting application notes for a 1MHz to 40</a><a href="6891.html">Next: Re: VP VFAC570BL &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6890.html">
+                    <div class="message-subject">VP VFAC570BL</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Dec 01, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6891.html">
+                    <div class="message-subject">Re: VP VFAC570BL</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Dec 01, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

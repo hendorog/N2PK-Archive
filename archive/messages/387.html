@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: calculating Zx from TRANS.EXE Data - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/04/index.html">April</a> <span>/</span> Message #387
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: calculating Zx from TRANS.EXE Data</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 05, 2005 at 09:49</div>
+                            <div><strong>Message:</strong> #387</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Jack, &gt;It&#x27;s sometimes useful to calculate Zx = R+jX information &gt;from an insertion loss measurement, where Zx is the &gt;impedance of the device under test, as measured in the &gt;transmission method, i.e., using the program TRANS.EXE.... Yes, that can be a useful technique - however you don&#x27;t stipulate whether the DUT is series or shunt. I was not able to see any graphics in either XLS file - seems to be some problem there. Related to this is a useful EDN article, written by Alan Victor, for measurement of high-Q DUTs that can be found in this PDF: <a href="http://www.edn.com/contents/images/22102di.pdf" target="_blank" rel="noopener">http://www.edn.com/contents/images/22102di.pdf</a> Alan&#x27;s technique for high-Q DUTs places the DUT Zx as a shunting impedance, i.e. across, a continuous transmission line. There are also two other options to indirectly measure shunt Zx or series Zx in essentially an insertion loss type set-up that doesn&#x27;t require any external spreadsheet processing. One works very nicely for low-Z DUTs and or resonated high-Q DUTs as Alan describes. The other works nicely for high-Z DUTs. The first option is to use the low-Z &#x27;bridge&#x27; as described in my Part 2 PDF at my website in conjunction with the a normal reflection program, such as REFLR. The low-Z &#x27;bridge&#x27; puts the DUT Zx shunting a continuous tranmsission line and constitutes one form of insertion loss. By using the REFLR program and 3-cal standards, one also reduces other sources of error that aren&#x27;t accounted for using the direct transmission technique, such as source and load mis-match. The second option is to use the high-Z &#x27;bridge&#x27; as also described in Part 2 and again in conjunction with a normal reflection program, such as REFLR. This &#x27;bridge&#x27; puts the DUT Zx in series in a transmission environment and works nicely for high-Z DUTs, again without external post-processing. I put &#x27;bridge&#x27; in quotes here and in Part 2 as both the low and high Z circuits are not bridges in the conventional sense unless you consider that the low-Z bridge is &#x27;nulled&#x27; if Zx=0 and similarly the high-Z bridge is &#x27;nulled&#x27; with Zx being an open. The eseential feature of all of this, regardless of the means used to do the calculations, is that the VNA&#x27;s dynamic range is used to maximize the sensitivity in either case to changes in Zx, and hence measurement accuracy, for particular classes of DUTs. So, for example, the difference in reflection coefficient for a Zx=0.1 ohms vs Zx=0.01 ohms is very slight indeed in a conventional Wheatstone type bridge - 0.035 dB return loss vs 0.0035 dB. But, when the same pair of DUTs are placed in a low-Z &#x27;bridge&#x27; the difference in measured magnitude is about 20 dB - clearly a significant improvement in sensitivity. Similar sensitivity improvements occur with high-Z DUTs when tested in a high-Z bridge. -- 73, Paul, N2PK See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="386.html">&larr; Previous: calculating Zx from TRANS.EXE Data</a><a href="388.html">Next: VNA PCB &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="379.html">
+                    <div class="message-subject">Log Freq Display</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Apr 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="380.html">
+                    <div class="message-subject">Re: Log Freq Display</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="384.html">
+                    <div class="message-subject">Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">David Hird</span> - Apr 05, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="386.html">
+                    <div class="message-subject">calculating Zx from TRANS.EXE Data</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Apr 05, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="387.html">
+                    <div class="message-subject">Re: calculating Zx from TRANS.EXE Data</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 05, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="390.html">
+                    <div class="message-subject">Re: calculating Zx from TRANS.EXE Data</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Apr 05, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="392.html">
+                    <div class="message-subject">Re: calculating Zx from TRANS.EXE Data</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Apr 05, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="393.html">
+                    <div class="message-subject">Re: calculating Zx from TRANS.EXE Data</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 05, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="510.html">
+                    <div class="message-subject">Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - May 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="511.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - May 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="512.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">ut4fj</span> - May 07, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="513.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">g4iuz2000</span> - May 08, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="671.html">
+                    <div class="message-subject">Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Sep 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="672.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Song Kang</span> - Sep 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="673.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Duncan Munro</span> - Sep 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="675.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Moir</span> - Sep 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="676.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Sep 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="950.html">
+                    <div class="message-subject">Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Eric Scace K3NA</span> - Nov 15, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="954.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Charlie Mazoch Jr.</span> - Nov 15, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1795.html">
+                    <div class="message-subject">Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Ramakrishnan Muthukrishnan</span> - May 10, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1796.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Eugene Skopal</span> - May 10, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1797.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Michael Rubitschka</span> - May 10, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1798.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Ramakrishnan Muthukrishnan</span> - May 10, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1799.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Ramakrishnan Muthukrishnan</span> - May 10, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1807.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">brian_ve7jkz</span> - May 10, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1878.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">jmo_gva</span> - May 23, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1882.html">
+                    <div class="message-subject">Re: Valpey Fisher Oscillators</div>
+                    <div class="message-meta">
+                        <span class="author">Walter Johnson</span> - May 23, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

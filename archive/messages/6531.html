@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: First measurements with MyVNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/02/index.html">February</a> <span>/</span> Message #6531
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: First measurements with MyVNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> R Wall</div>
+                            <div><strong>Date:</strong> February 10, 2011 at 23:09</div>
+                            <div><strong>Message:</strong> #6531</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Frank,   Don’t know where you have your N2PK VNA connected when you are measuring<br>
+your antenna. If you want to measure just the performance of your antenna and<br>
+not the antenna and coax cable. You can do a SOL (Short, Open and Load)<br>
+calibration at the end of the coax cable at the base of your antenna. Your VNA<br>
+plots will then be just for the antenna as the coax cable will be calibrated<br>
+out.   Roderick Wall, vk3yc.<br>
+  <br>
+From: R Wall<br>
+Sent: Friday, February 11, 2011 10:02 AM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] First measurements with<br>
+MyVNA    <br>
+<br>
+Hi Franck,   You need to (if you haven’t already) read mYVNA Help file (Quick Start<br>
+Guide) from start to finish. If you also have a look at the section called<br>
+“Network Simulation” you will see an example for a 10.7MHz BPF.<br>
+  For the 10.7MHz BPF example in the Help file. The DUT 10.7MHz BPF was<br>
+connected between the bridge RF out and VNA Detector 2. The bridge was connected<br>
+between the VNA DDS RF out and VNA Detector 1.   Instead of using s-parameters S11 and S21 as in the Help file example you<br>
+could use G(dB) for Display left and RL or VSWR for Display Right. You will need<br>
+to also set the instrument mode to “Dual Detector Trans/Refl” (note: set<br>
+instrument mode 1st before setting Display Left/Right). Note also: because you<br>
+are using a 50ohm system to measure your BPF (DUT) that may not be 50ohm, the<br>
+insertion loss will be high. That is when you use ‘Network Simulation” to<br>
+determine what the Insertion Loss will be if the BPF was match correctly.   Your spiky BPF plot, how many steps did you use to generate this plot?<br>
+Looks to me as if the number of steps needs to be increased.   For your antenna plot, you may want to place a marker on each of the RL<br>
+spikes (the high RL peaks) and see if they are within the amateur bands<br>
+(frequency). You may also want to set VSWR for Display Right.   For antennas I like to use the Smith Chart. You can display a Smith Chart<br>
+by going to “Display Options” and selecting “Smith / Polar View” then go to<br>
+“Display Sets” and select “Rho (Smith Chart)”.   Have fun, let us see what your BPF band pass plot is like,   Roderick Wall,vk3yc.      <br>
+  <br>
+From: franck<br>
+Sent: Friday, February 11, 2011 8:50 AM To: N2PK-VNA@yahoogroups.com<br>
+Subject: [N2PK-VNA] First measurements with MyVNA    <br>
+<br>
+ Hi alls, I&#x27;am not an expert HF in line feeder, I &#x27;ve built VNA only (at this time ) to adjust band pass filters in my personnal electronics systems, and<br>
+experimental antennas. All menus in MyVNA  (display set) are very difficult for me. Can someone<br>
+explain to me across an example the ajustements method in Myvna to trace<br>
+correctly the band pass for filters and antenna. Also you can see my measurements for one filter 10.66Mhz and my antenna HF<br>
+vertical multibande DX88. Filter     <br>
+and     Antenna  how<br>
+to display<br>
+the bandwidth correctly on the screen<br>
+?, with function to use in MyVNA ? (I use dual<br>
+detector mode with bridge for filter, only bridge for antenna) Best 73 from<br>
+Franck F1SSF<br>
+ No virus found in this<br>
+message.Checked by AVG - www.avg.comVersion: 10.0.1204 / Virus<br>
+Database: 1435/3433 - Release Date:<br>
+02/09/11<br>
+ No virus found in this<br>
+message.Checked by AVG - www.avg.comVersion: 10.0.1204 / Virus<br>
+Database: 1435/3434 - Release Date:<br>
+02/10/11</div>
+                    <div class="thread-nav"><a href="6530.html">&larr; Previous: Re: First measurements with MyVNA</a><a href="6532.html">Next: Re: First measurements with MyVNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6529.html">
+                    <div class="message-subject">First measurements with MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">franck</span> - Feb 10, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6530.html">
+                    <div class="message-subject">Re: First measurements with MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 10, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6531.html">
+                    <div class="message-subject">Re: First measurements with MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 10, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6532.html">
+                    <div class="message-subject">Re: First measurements with MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 10, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6533.html">
+                    <div class="message-subject">Re: First measurements with MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 12, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6534.html">
+                    <div class="message-subject">Re: First measurements with MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 12, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

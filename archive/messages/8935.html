@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: SV: [N2PK-VNA] RF-IV questions / thoughts. - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2015/index.html">2015</a> <span>/</span> <a href="../2015/12/index.html">December</a> <span>/</span> Message #8935
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: SV: [N2PK-VNA] RF-IV questions / thoughts.</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Dr. David Kirkby (Kirkby Microwave Ltd)</div>
+                            <div><strong>Date:</strong> December 14, 2015 at 04:49</div>
+                            <div><strong>Message:</strong> #8935</div>
+                        </div>
+                    </div>
+                    <div class="message-body">On 13 Dec 2015 10:47, &quot;&#x27;Kurt Poulsen&#x27; kurt@... [N2PK-VNA]&quot;  wrote:<br>
+<div class="quote"><br>
+&gt; &gt; Hi David and others<br>
+</div><br>
+Hi Kurt<br>
+<div class="quote"><br>
+&gt; To add active components such as amplifiers might be a bad idea and I will explain a bit later why. &gt; &gt; First to let you know I have been spending a lot of time analyzing the RF-IV board and have the following comment.<br>
+</div><br>
+That is useful. Someone who has played with it a lot.<br>
+<div class="quote"><br>
+&gt; 1.       Apart from the basic concept for RF-IV where you have the same accuracy (or lag of same .) ) based on the RF-IV comcept which Tom Baier explained briefly in the video I have uploaded <a href="https://www.youtube.com/watch?v=C94J4AutCRc&amp;feature=youtu.be" target="_blank" rel="noopener">https://www.youtube.com/watch?v=C94J4AutCRc&amp;feature=youtu.be</a> in an aduio dubbed English version. Spool around 17 minute into the video.<br>
+</div><br>
+I see that. <br>
+<div class="quote"><br>
+&gt; 2.       The great benefit of the RF-IV is the calibration stability as only relying on the few passive component, the two transformers and the analog switching IC where the on resistor temperature drift is legible in the total concept.<br>
+</div><br>
+ Yes,  though there are other parts in the VNA which will drift. That&#x27;s why one lets an instrument warm up. If the drift in the amplifier dominated the overall drift, I can see a problem. But it might contribute a small amount to to the overall drift.<br>
+<div class="quote"><br>
+ &gt; 3.       I have seen some note from Paul the the voltage sensor being substituted by a resistive tap.<br>
+</div><br>
+I would be interested to see that.<br>
+<div class="quote"><br>
+&gt; 4.       The output I and V output into 50 ohm to the VNA (VNWA) receiver is with a level of -19dB alternative -21dB below a S21 calibration through the RF-IV board from input to DUT loaded with 50 ohm.<br>
+</div><br>
+I am not following you there.  I think the VNWA output is about -17 dBm. Are you saying that the reflected signal reaching the VNWA is about -17 -20 = -37 dBm?<br>
+<div class="quote"><br>
+&gt; 5.       An amplifier inserted in the TX signal path is a possibility in theory and we now have an active device with temperature drift to consider<br>
+</div><br>
+Yes I accept that,  but there are  things to consider 1) If the impedance is too low or too high to otherwise make a measurement, some loss of stability might be acceptable. 2) Any VNA will have a number of active devices which drift.  There&#x27;s no reason to believe that an amplifier in an RF-IV head would be any worse than all the other devices.  The manual for my VNA  says that the VNA should be re-calibrated if the temperature change exceeds 1 deg C. In practice I rarely follow that, although my lab is air-conditioned, so temperature changes are quite modest.<br>
+<div class="quote"><br>
+ &gt; and enven we have to investigate how it load the TX out put as if you measure the S11 of the amplifier and sweep the fulle range for the RF-IV board e.g. 1 to 100MHz and observe the Smith Chart trace with the amplifier load with 60 ohm and then exchange the 50 ohm load with a 2 m long open coax cable and run a new sweep. If you get exactly the same trace on the smith chart then you have forgotten to switch on the power to the amplifier J. The point I am trying to make is that the input impedance of the amplifier changes with the load impedance and subsequently the output on the TX port and pending where the VNA in question measured the TX reference voltage you might loose control. The SOL calibration procedure fixed this in the three points on the Smith chart 50 ohm, open and short but only there.<br>
+</div><br>
+I am not following you here. I was talking about having an amplifier on the output of a detector.  The input impedance of the VNA is not going to be changing. The output impedance (S22) of the amplifier will change with a change of the input impedance,  due to S12 of the amplifier,  but I doubt that it would be significant unless one was looking for the utmost in accuracy.  Remember I am NOT suggesting having an amplifier for every measurement made with the RF-IV head, but ONLY when the signal level is too low to otherwise make a measurement.<br>
+<div class="quote"><br>
+&gt; 6.       Next the RF-IV adaptor when used with the VNWA software is measuring the I in one sweep and then the V in the next sweep controlled by the control voltage output for both the VNWA hardware as well the N2PK VNA hardware whereas the MyVNA software measures the I and V for each point alternating so the sweep time is much slower than using the VNWA software with the N2PK VNA. One can argues that the toggling I and V for each point is a more accurate method but my many many experiments has never proven that is the case in real life.<br>
+</div><br>
+I notice one of the Agilent application notes says the Agilent product does it point by point.  I think it said it was to reduce drift. It really makes no sense to me. I can&#x27;t see why doing one sweep for V and another for I should be any worse. Yes, maybe the drift from I and V at any particular frequency is lower, but if it takes longer to take the measurement, the the overall drift will be higher. I fail to see why drift that occurs in a fraction of a second is worth worrying about. When I read the Agilent application note, my first reaction was &quot;why do they do that? So what you observe doesn&#x27;t surprise me at all.<br>
+<div class="quote"><br>
+ &gt; 7.       I method which may be possible to add amplification is to use an active isolator ensuring stable 50 ohm output impedance and I have two designs of the same circuit found on the Wentzler homepage.<br>
+</div><br>
+Another simple technique is to cascade two amplifiers with an attenuator between them. But I am not convinced that this would be a major source of error.<br>
+<div class="quote"><br>
+ &gt; 8.       The RF-IV board is designed for the N2PK VNA going to 60 MHz so there is no idea to change the design as such as it goes to more than 100MHz. A new design going further up in frequency need to find a market amongst commercial VNA owner and that is probably way outside what Ivan want to serve J   <br>
+</div><br>
+Yes, I realise that.  But I would like to know what mechanism does limit the upper frequency.  If I were to build my own,  I would like to get the widest bandwidth possible,  and so would like to know what are the limiting factors which mean. How can Keysight&#x27;s E4991B cover 1MHz to 3 GHz? Why can&#x27;t they go to 20 GHz? At this point I am trying to understand the mechanisms which limit performance. Once one understands them, one can think about how one might address them, even though not needed for the N2PK. Thinking about the sources of error can be of benefit to everyone, whether using a 60 MHz VNA or a 100 GHz VNA.<br>
+Given I have a pretty decent LCR meter which works up to 1 MHz, I am not so interested in the low frequency end, although as you know, there are some annoying limitations about the frequency steps in my LCR meter, with too many steps at low frequencies, and two few at high frequencies.<br>
+<div class="quote"><br>
+ &gt; 9.       I found it important when used with the N2PK VNA to add a 6dB attenuator in the TX output as the harmonics from the DDS when the RF out load with very low impedances (small coils) create strange Q traces and a complex filter setting required making sweep very slow<br>
+</div><br>
+So that means that the return loss is at the very least 12 dB.<br>
+<div class="quote"><br>
+&gt; 10.   If you want I can send you my tests for high and low Z by direct mail<br>
+</div><br>
+Sure. I believe that the Agilent instruments that use the auto balancing bridge have a lower uncertainty than those using RF-IV. I just checked the specs on the current Keysight  E4991B and note that the performance is much poorer than my old  4284A precision LCR meters in many ways * The uncertainty of the Keysight  E4991B is 0.5% or higher, whereas my old 4284A LCR meters is at least an order of magnitude better. * Much lower impedances can be measured with the LCR meters - below 1 milli Ohm * Much higher impedances (many  G Ohm) can be measured with the LCR meters. So 4 terminal LCR meters based on an auto balancing bridge  seem to much better than RF IV in the limited frequency range that they can operate at. So the two techniques (RF-IV and auto-balancing bridge) complement each other, rather than one be a replacement for the other.<br>
+I would be interested in comparing some DUTs measured on my LCR meter, which I believe will be more accurate than the RF-IV method at the much more limited frequency range of the LCR meter (i.e. 1 MHz maximum). One would need care in thinking about the fixtures, as otherwise the one a device is measured may have a major impact on the results.<br>
+<div class="quote"><br>
+&gt; Kurt        <br>
+</div><br>
+Dr David Kirkby Managing Director Kirkby Microwave Ltd Registered office: Stokes Hall Lodge, Burnham Rd, Chelmsford, Essex, CM3 6DT, United Kingdom Registered in England and Wales as company number 08914892 <a href="http://www.kirkbymicrowave.co.uk/" target="_blank" rel="noopener">http://www.kirkbymicrowave.co.uk/</a> Tel 07910 441670 / +44 7910 441670 (0900-2100 GMT)</div>
+                    <div class="thread-nav"><a href="8934.html">&larr; Previous: Re: RF-IV questions / thoughts.</a><a href="8936.html">Next: Re: RF-IV questions / thoughts. &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8925.html">
+                    <div class="message-subject">RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 12, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8928.html">
+                    <div class="message-subject">SV: [N2PK-VNA] RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8929.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8930.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8934.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby - Kirkby Microwave Ltd</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8935.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 14, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8936.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 14, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8937.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 14, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8940.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Dec 14, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8943.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 14, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8944.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8945.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8946.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8947.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8948.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8950.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8953.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 15, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8954.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Dec 16, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8955.html">
+                    <div class="message-subject">Re: RF-IV questions / thoughts.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 16, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

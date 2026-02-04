@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Use of 32-Sample Harmonic Reduction - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2019/index.html">2019</a> <span>/</span> <a href="../2019/04/index.html">April</a> <span>/</span> Message #9674
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Use of 32-Sample Harmonic Reduction</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 18, 2019 at 20:29</div>
+                            <div><strong>Message:</strong> #9674</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob,<br>
+<br>
+<div class="quote"><br>
+ &gt;What do others do?<br>
+</div><br>
+<br>
+ I typically set the ADC speed at some low value, the number of<br>
+<br>
+ samples at 8 as that usually<br>
+<br>
+ suffices for harmonic suppression over the base 0.05-60 MHz range,<br>
+<br>
+ and then averaging<br>
+<br>
+ as needed to get the dynamic range I need for any given test.<br>
+<br>
+73,<br>
+<br>
+ Paul N2PK<br>
+<br>
+On 4/18/2019 5:24 PM, bob@...<br>
+<br>
+ [N2PK-VNA] wrote:<br>
+<br>
+ <br>
+<br>
+Paul and others have pointed out the advantages of 48, 16 or<br>
+<br>
+ 32 phase samples as far as removing offset voltage and harmonic<br>
+<br>
+ reduction in the mixers.  This works, and is most effective at<br>
+<br>
+ 32-samples.<br>
+<br>
+While playing with this, I observed that the process of<br>
+<br>
+ multiple samples involves phase shifting and adding, Since the<br>
+<br>
+ samples are taken at different times, the noise is uncorrelated<br>
+<br>
+ from sample-to-sample.  This is the same noise addition that<br>
+<br>
+ happens with increasing the number of averages, or also, in<br>
+<br>
+ effect, by narrowing the bandwidth of the ADC converter through<br>
+<br>
+ &quot;ADC Speed.&quot;  In all three cases, the result is the same.<br>
+<br>
+ The problem that people sense is that going from 4 to 32<br>
+<br>
+ samples slows down the measurement.  But wait!  If the purpose<br>
+<br>
+ of the sweep is to measure something, you may well be using<br>
+<br>
+ increases in averaging or slowing of the ADC Speed to reduce<br>
+<br>
+ noise. It looks to me like one should always go to 32-sample<br>
+<br>
+ harmonic reduction first.  In other word, always run the sample<br>
+<br>
+ number as high as time will allow, which very often is 32.<br>
+<br>
+ As an example, two settings that take similar amounts of<br>
+<br>
+ sweep time are:<br>
+<br>
+ADC Speed=5 and Samples=4<br>
+<br>
+ ADC Speed=8 and Samples=32<br>
+<br>
+ The plot <a href="http://www.janbob.com/electron/RFIV/H2244_7MHz.gif" target="_blank" rel="noopener">http://www.janbob.com/electron/RFIV/H2244_7MHz.gif</a><br>
+<br>
+ shows the transmission through a 7 MHz BP filter, similar in<br>
+<br>
+ demonstrating the benefit of higher sampling, just as the 80-m<br>
+<br>
+ BPF plots Paul put together some while back.  But note the noise<br>
+<br>
+ on the left, where the 4 and 32 sample noise is the same because<br>
+<br>
+ the ADC speed was increased for the 32-sample case.  You can see<br>
+<br>
+ the noise effect better if there is no  through path, as seen in<br>
+<br>
+ the next plot<br>
+<br>
+ <a href="http://www.janbob.com/electron/RFIV/H2023_Noise.gif" target="_blank" rel="noopener">http://www.janbob.com/electron/RFIV/H2023_Noise.gif</a><br>
+<br>
+ Sweep time is a tad slower with the 32-samples at 12 vs 9<br>
+<br>
+ seconds, but basically similar.<br>
+<br>
+Is there subtlety I am missing, or should the samples left at<br>
+<br>
+ 32 for most measurements??<br>
+<br>
+ Of, course, if you are trying to tune something up, you put<br>
+<br>
+ up with compromised performance and go for sweep speed. <br>
+<br>
+ Settings like 4-samples (CDS), Sweep Speed=9, Averages=1 and<br>
+<br>
+ Points=50 make for really fast response.<br>
+<br>
+ What do others do?<br>
+<br>
+ 73, Bob  W7PUA</div>
+                    <div class="thread-nav"><a href="9673.html">&larr; Previous: Re: Use of 32-Sample Harmonic Reduction</a><a href="9675.html">Next: Open/Short stray reactances &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9672.html">
+                    <div class="message-subject">Use of 32-Sample Harmonic Reduction</div>
+                    <div class="message-meta">
+                        <span class="author">boblarkin02</span> - Apr 18, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9673.html">
+                    <div class="message-subject">Re: Use of 32-Sample Harmonic Reduction</div>
+                    <div class="message-meta">
+                        <span class="author">boblarkin02</span> - Apr 18, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9674.html">
+                    <div class="message-subject">Re: Use of 32-Sample Harmonic Reduction</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 18, 2019
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

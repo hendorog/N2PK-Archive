@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA Input limiter - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/07/index.html">July</a> <span>/</span> Message #3740
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA Input limiter</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> July 12, 2008 at 03:39</div>
+                            <div><strong>Message:</strong> #3740</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Rob,<br>
+<div class="quote"><br>
+ &gt; I was also having some confusion about the maximum voltage it will<br>
+&gt; safely accept but I&#x27;m guessing that a couple of high speed transient<br>
+&gt; suppressors would do the job - ( any suggestions ? )<br>
+</div><br>
+My Part 2 PDF recommends +10 dBm max and 0 VDC - best to adhere to these. +10 dBm is about 1.8 Vpp into a 50 ohm load.<br>
+I don&#x27;t have any suggestions about limiters other than be careful of their non-linearities affecting the desired test results.<br>
+You might want to verify the output level of your active filter on a scope before connecting it to the VNA detector.<br>
+You may also want to attenuate the RF DDS (+4 dBm or 1 Vpp into 50 ohms) to the active filter input to some level that avoids overdriving your filter.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3739.html">&larr; Previous: Trip Return</a><a href="3741.html">Next: Re: VNA connector blocks &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3737.html">
+                    <div class="message-subject">VNA Input limiter</div>
+                    <div class="message-meta">
+                        <span class="author">rowifi</span> - Jul 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3740.html">
+                    <div class="message-subject">Re: VNA Input limiter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3743.html">
+                    <div class="message-subject">Re: VNA Input limiter</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Jul 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3745.html">
+                    <div class="message-subject">Re: VNA Input limiter</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Jul 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3747.html">
+                    <div class="message-subject">Re: VNA Input limiter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 12, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

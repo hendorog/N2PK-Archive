@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Master oscillatorHi list, - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/12/index.html">December</a> <span>/</span> Message #6423
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Master oscillatorHi list,</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 26, 2010 at 01:49</div>
+                            <div><strong>Message:</strong> #6423</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Giuseppe,<br>
+<div class="quote"><br>
+ &gt; &gt; Built VNA , and need information about<br>
+</div><br>
+master oscillator. &gt; Use a home brew one, xtal is low phase noise 148,344 form International &gt; Crystal<br>
+Manufg. &gt; &gt; how is important the stability ? &gt; my oscillator runs fron 148,343377 to 148,342396 after one hour. &gt; Using myVNA software is better change clock parameter following &gt; oscillator frequency ? &gt; I saw some different measurement of<br>
+R+_X<br>
+with different clock frequencies &gt; from 0,6 to 2 Mhz scan.<br>
+<br>
+As noted on pg 12 of my Part 1 PDF:<br>
+<br>
+my measured power-on drift with my homebrew master oscillator was better than -3 ppm.<br>
+Your data shows -6.6 ppm, so it&#x27;s higher than mine but probably not worth improving if short term stability is good.<br>
+Short term stability is normally dependent on changes in room ambient temperature. My homebrew master oscillator shows a -0.1 ppm/deg F sensitivity as also noted on pg 12.<br>
+Master oscillator stability is mainly important for measurement of narrow band band filters and crystals where the measured data parameters are changing significantly with frequency.<br>
+For example, a 10 MHz, Q=100,000, crystal will have its +/-45 degree impedance phase points about 100 Hz apart. That delta(f) is equivalent to 10 ppm which is comparable to master oscillator power on drift. So, measured results will be drastically affected by this drift if not accounted for.<br>
+The best way to account for it when measuring crystals and similar components is to power on the VNA and let it stabilize for some time prior to collecting any data. Then measure the DDS output frequency vs expected and adjust the software clock parameter, as needed, to match expected or programmed to measured as closely as possible given effects of short term drift. The proceed with data collection.<br>
+You may want to also measure your short term drift of the DDS output frequency as well during data collection to ensure that short term drift isn&#x27;t significantly affecting your test results.<br>
+I wouldn&#x27;t expect much dependency of measured results on master oscillator calibration for networks comprised of typical RLC components where phase and amplitude changes occur much more slowly with frequency changes. In these cases, it should make little difference whether the VNA is stabilized prior to data collection - i.e. it should make little difference if the data is collected at 1,000,000 Hz, 1,000,007 Hz, or 999,993 Hz. Generally tho, short term drift should be good enough, after initial warm-up, so that actual parameter sensitivities to frequency can be measured.<br>
+73, Paul N2PK</div>
+                    <div class="thread-nav"><a href="6422.html">&larr; Previous: Re: Calibration-Best Practices</a><a href="6424.html">Next: Re: Calibration-Best Practices &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6418.html">
+                    <div class="message-subject">Master oscillatorHi list,</div>
+                    <div class="message-meta">
+                        <span class="author">bepi</span> - Dec 22, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6423.html">
+                    <div class="message-subject">Re: Master oscillatorHi list,</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6442.html">
+                    <div class="message-subject">Re: Master oscillatorHi list,</div>
+                    <div class="message-meta">
+                        <span class="author">bepi_p@tiscali.it</span> - Dec 30, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6443.html">
+                    <div class="message-subject">Another VNA lives!</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Dec 31, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6444.html">
+                    <div class="message-subject">Re: Another VNA lives!</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 01, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

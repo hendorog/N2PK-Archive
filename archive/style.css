@@ -1,0 +1,351 @@
+
+:root {
+    --primary-color: #1a73e8;
+    --primary-dark: #1557b0;
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #202124;
+    --text-secondary: #5f6368;
+    --border-color: #dadce0;
+    --hover-bg: #f1f3f4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+header h1 a {
+    color: white;
+    text-decoration: none;
+}
+
+header p {
+    margin: 5px 0 0;
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+nav.breadcrumb {
+    background: var(--card-bg);
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
+}
+
+nav.breadcrumb a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+nav.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+nav.breadcrumb span {
+    color: var(--text-secondary);
+    margin: 0 8px;
+}
+
+main {
+    padding: 20px 0;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+    background: var(--bg-color);
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Archive navigation */
+.archive-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.year-section {
+    margin-bottom: 24px;
+}
+
+.year-section h3 {
+    font-size: 16px;
+    color: var(--text-secondary);
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.month-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.month-link {
+    display: block;
+    padding: 8px 12px;
+    background: var(--bg-color);
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.month-link:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+.month-link .count {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.month-link:hover .count {
+    color: rgba(255,255,255,0.8);
+}
+
+/* Message list */
+.message-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.message-item {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.message-item:last-child {
+    border-bottom: none;
+}
+
+.message-item:hover {
+    background: var(--hover-bg);
+}
+
+.message-item a {
+    text-decoration: none;
+}
+
+.message-subject {
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 4px;
+}
+
+.message-subject:hover {
+    color: var(--primary-color);
+}
+
+.message-meta {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.message-meta .author {
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+/* Single message view */
+.message-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.message-header h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.message-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.message-info strong {
+    color: var(--text-color);
+}
+
+.message-body {
+    padding: 20px;
+    font-family: 'SF Mono', Monaco, 'Cascadia Code', monospace;
+    font-size: 14px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    line-height: 1.7;
+}
+
+.message-body .quote {
+    border-left: 3px solid var(--border-color);
+    padding-left: 12px;
+    margin: 8px 0;
+    color: var(--text-secondary);
+}
+
+.message-body a {
+    color: var(--primary-color);
+    word-break: break-all;
+}
+
+/* Thread navigation */
+.thread-nav {
+    padding: 16px 20px;
+    background: var(--bg-color);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.thread-nav a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.thread-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Search */
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-box input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+}
+
+.search-results {
+    display: none;
+}
+
+.search-results.active {
+    display: block;
+}
+
+/* Stats */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.stat-card .number {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.stat-card .label {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .month-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .message-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .thread-nav {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .month-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    border-top: 1px solid var(--border-color);
+    margin-top: 40px;
+}

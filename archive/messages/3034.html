@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connor Winfield CWX823-156.25 MHz XO Phase Noise Test - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/12/index.html">December</a> <span>/</span> Message #3034
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 22, 2007 at 10:51</div>
+                            <div><strong>Message:</strong> #3034</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I have completed a phase noise test on the Connor Winfield CWX823-156.25 crystal oscillator.<br>
+ While the test results for the Connor are about 3-7 dB worse than the Valpey-Fisher oscillator that is currently being used in most N2PK VNAs, it appears to me that the higher phase<br>
+noise for the Connor will make little difference in actual VNA measurements.<br>
+ This appears to be borne out in VNA tests with the Connor XO of<br>
+the 4.431 MHz crystal filter used in the earlier Valpey Fisher<br>
+and Fox Jito-2 XO tests where it is hard to tell that the difference<br>
+between the Connor and Valpey might not be due to different ADCs.<br>
+Here are the details.<br>
+Test Configuration:<br>
+1.  CWX823-156.25 XO is mounted on a header which is mounted on a     original N2PK VNA single detector PCB. 2.  The VNA PCB, DC power supply, RF DDS SMA, power connector,     and DB25 are mounted in a shielded box. (My original prototype     VNA enclosure) 3.  6&quot; of 50 ohm semi-rigid coax w/ SMAs 4.  Kay 0-135 dB attenuator w/ SMAs 5.  10 MHz crystal filter, 180 Hz wide, SMAs (borrowed from W4ZCB) 6.  SMA-&gt;BNC adapters 7.  double shielded 50 ohm coax<br>
+8.  FT-1000 MP tuned to crystal filter center frequency, AGC off,     coax connected to RX ant port and selected 9.  MP fixed audio out to an Audigy 2 ZS soundcard Line In 10. Analyzer2000 audio specptrum analyzer program<br>
+Test Method:<br>
+1.  Functionality was first verified with the DDSs and a couple<br>
+    DOS VNA programs. 2.  The attenuator is set to 0 dB. 3.  The SA program parameters are set. The frequency resolution<br>
+    is set to a low number like 2.15 Hz. In this case, the<br>
+    correction to measured noise amplitude to normalize to 1 Hz<br>
+    noise BW is to subtract 3.3 dB from the measured amplitude. 4.  The VNA RF DDS is set to the desired offset frequency from<br>
+    the crystal filter center frequency. This results in low<br>
+    level phase. SA averaging is used and the peak dB amplitude<br>
+    in the filter passband is recorded. DDS spurs are ignored. 5.  Then the frequency offset is reduced to zero to put the DDS<br>
+    carrier at the center of the filter passband. 6.  The attenuation is adjusted until the peak amplitude either<br>
+    matches the noise amplitude or until it no longer drops dB<br>
+    for dB due to blow-by. If the latter occurs, then the<br>
+    difference between the peak amplitude and the noise amplitude<br>
+    is added to the attenuation to get an overall attenuation<br>
+    value for the carrier.<br>
+    (All data are well below MP gain compression with AGC off.) 7.  Finally, the dBc/Hz value is obtained by adding the BW<br>
+    correction (here 3.3 dB) to the overall attenuation value. 8.  The above process is repeated for other offset frequencies.<br>
+    It can be shortened by simply comparing the noise amplitude<br>
+    to the first noise value and adjusting for the difference.<br>
+Test Results (with previous Valpey-Fisher results for comparison):<br>
+Offset  Phase Noise, dBc/Hz   Hz      Valpey  Connor ------    ------  ------   400      -134    -118  <br>
+  700      -136    -127  1000      -136    -130<br>
+ 2000      -142    -137  4000      -144    -141  7000      -148    -143 10000      -151    -144<br>
+-144 dBc/Hz is also about the ultimate phase noise for the Connor Winfield.<br>
+While the Connor is 16 dB worse than the Valpey Fisher at 400 Hz offset, how many filters can be 80+ dB down 400 Hz away from a peak response?<br>
+ --<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3033.html">&larr; Previous: Re: Correlated double sampling</a><a href="3035.html">Next: Re: Connor Winfield CWX823-156.25 MHz XO Phase Noi &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3034.html">
+                    <div class="message-subject">Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3035.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3061.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 28, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3066.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 31, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3067.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 31, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3068.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 31, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3088.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">kurt.poulsen</span> - Jan 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3089.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823-156.25 MHz XO Phase Noise Test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

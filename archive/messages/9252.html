@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transverter design questions - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2017/index.html">2017</a> <span>/</span> <a href="../2017/07/index.html">July</a> <span>/</span> Message #9252
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>transverter design questions</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Richard Bown</div>
+                            <div><strong>Date:</strong> July 04, 2017 at 15:24</div>
+                            <div><strong>Message:</strong> #9252</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi<br>
+ I was going to use a LMX2541 PLL as an LO source , but I found Crysteks new very low phase noise<br>
+oscillator, CCHD-575 which for a 125MHz LO<br>
+has much lower phase noise and jitter than a LMX2541 PLL. So here are the questions:-<br>
+1.<br>
+post mixer I intend to use a HPF, probably 12 pole Butterworth as low ripple and low phase<br>
+<br>
+ distortion, I could use a lower order Chebyshev 0.1 db ripple which has a better response. but<br>
+<br>
+ the trade off is phase error in the pass band, opinions please<br>
+??<br>
+, I&#x27;m aware the amplitude<br>
+<br>
+ variation can be calibrated out, but not sure about phase with the N2PK VNA<br>
+2. with the use of a 125 MHz LO I can get full coverage of the 2mtr band plus the IF I use for<br>
+<br>
+70cms (164 MHz )<br>
+<br>
+as in the UK we also have 70 MHz band , it would useful to cover that, I&#x27;ll be using Myvna s/w<br>
+<br>
+Does it allow for the difference product of the mix ????,<br>
+<br>
+As the mixer has to be well terminated at both sum and difference , it just a case of selecting<br>
+<br>
+ one side or other of a<br>
+diplexer<br>
+ie. 125 -60 = 65, not quite that simple, as 125 -42.25 = 82.75 for example, the tuning range gets<br>
+<br>
+ reversed, so by sweeping from 10 MHz to 50 MHz , on the difference mixing that would sweep from<br>
+<br>
+ 115 MHz to 75 MHz<br>
+If that capability is not already in MyVNA, could it be included in the next release please, I know its a pain in the bum to add as I&#x27;ve had to to do similar with the tuning words on the AD9912 I use in my HB transceivers.<br>
+Thanks<br>
+--<br>
+--<br>
+Best wishes /73<br>
+Richard Bown<br>
+Email : richard@... HTTP<br>
+:<br>
+<a href="http://www.g8jvm.com" target="_blank" rel="noopener">http://www.g8jvm.com</a> nil carborundum a illegitemis ################################################################################## Ham Call: G8JVM . QRV: 50-432 MHz + Microwave 23 cms 140W, 13 cms 100W &amp; 3cms 5W Maidenhead QRA: IO82SP38, LAT. 52 39.720&#x27; N LONG. 2 28.171 W QRV VHF 6mtrs 200W, 4 mtrs 150W, 2mtrs 400W, 70cms 200W OS: Linux Mint 18.1<br>
+x86_64 on a Dell Inspiron N5030 laptop ##################################################################################</div>
+                    <div class="thread-nav"><a href="9251.html">&larr; Previous: email address of ken VK5KEN</a><a href="9253.html">Next: Minicircuits X-formers &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9252.html">
+                    <div class="message-subject">transverter design questions</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Bown</span> - Jul 04, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9254.html">
+                    <div class="message-subject">Re: transverter design questions</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 05, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9255.html">
+                    <div class="message-subject">Re: transverter design questions</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Bown</span> - Jul 05, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9270.html">
+                    <div class="message-subject">Re: transverter design questions</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 31, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9271.html">
+                    <div class="message-subject">Re: transverter design questions</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Bown</span> - Jul 31, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9272.html">
+                    <div class="message-subject">Re: transverter design questions</div>
+                    <div class="message-meta">
+                        <span class="author">Ken</span> - Jul 31, 2017
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

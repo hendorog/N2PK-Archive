@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: USB interface problem - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/07/index.html">July</a> <span>/</span> Message #4896
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: USB interface problem</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> July 25, 2009 at 13:19</div>
+                            <div><strong>Message:</strong> #4896</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Getting a DC on the clock PINs does not tell much. You should check if clock<br>
+present on pin 5 using a scope. The VNA does not have to be powered, and the<br>
+USB interface is powered by the PC which should recognize the chip as soon<br>
+as the board is plugged in.<br>
+If you do have clock on pin 5 then try to play with the capacitors from each<br>
+xtalpin to ground - a 12pF value for each one should be fine.<br>
+Regards, Ivan<br>
+<br>
+----- Original Message -----<br>
+From: &quot;Milosh&quot;  To:  Sent: Saturday, July 25, 2009 12:46 PM Subject: [N2PK-VNA] Re: USB interface problem<br>
+<div class="quote"><br>
+ &gt; Ivan, &gt; &gt; Thanks for suggestions. I don&#x27;t have scope here (Monday will check with<br>
+&gt; scope) to check xtal. As I said I checked with DC meter and measured 1.4V<br>
+&gt; on xtal pins. Have no idea is it some DC from IC or it is rectified<br>
+&gt; frequency from xtal. Also, checked for continuity form the chip to USB<br>
+&gt; connector and cable as well and looks ok. &gt; &gt; Milosh &gt; --- In N2PK-VNA@yahoogroups.com, left@... wrote: &gt;&gt; &gt;&gt; &gt;&gt; Milosh, &gt;&gt; &gt;&gt; sounds like no clock into the USB chip, something might have happened to<br>
+&gt;&gt; the crystal. Also check for continuity from the chip to USB connector. &gt;&gt; Ivan &gt;&gt; &gt;&gt; --- On Sat, 7/25/09, Milosh  wrote: &gt;&gt; &gt;&gt; &gt; From: Milosh  &gt;&gt; &gt; Subject: [N2PK-VNA] USB interface problem &gt;&gt; &gt; To: N2PK-VNA@yahoogroups.com &gt;&gt; &gt; Received: Saturday, July 25, 2009, 3:04 PM &gt;&gt; &gt; About a year ago I finished my vna as &gt;&gt; &gt; well as usb interface. Installed drivers for interface and &gt;&gt; &gt; it worked well. In the meantime I was busy with something &gt;&gt; &gt; else and yesterday I wanted to use it, but it doesn&#x27;t work. &gt;&gt; &gt; VNA with lpt port works, but with usb interface - no. DC is &gt;&gt; &gt; 3.3V. I checked for cold solder from IC to the DB25 - OK. &gt;&gt; &gt; Checked USB cable - OK. Reset line on U3 is high. Don&#x27;t have &gt;&gt; &gt; scope, but dc on xtal is about 1.4V. One thing bothers me &gt;&gt; &gt; more, and this is that computer doesn&#x27;t recognize usb &gt;&gt; &gt; interface. When I plug cable into the computer says nothing. &gt;&gt; &gt; Then I used usb configuration program to check interface, &gt;&gt; &gt; get a message: Could not open communication to the driver. &gt;&gt; &gt; Checked on two computers, same message. &gt;&gt; &gt; &gt;&gt; &gt; Any hint, suggestion? &gt;&gt; &gt; &gt;&gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="4895.html">&larr; Previous: Re: USB interface problem</a><a href="4897.html">Next: Re: Various VNA Configurations &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4893.html">
+                    <div class="message-subject">USB interface problem</div>
+                    <div class="message-meta">
+                        <span class="author">Milosh</span> - Jul 25, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4894.html">
+                    <div class="message-subject">Re: USB interface problem</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Jul 25, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4895.html">
+                    <div class="message-subject">Re: USB interface problem</div>
+                    <div class="message-meta">
+                        <span class="author">Milosh</span> - Jul 25, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4896.html">
+                    <div class="message-subject">Re: USB interface problem</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jul 25, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

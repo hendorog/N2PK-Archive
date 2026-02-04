@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Calibration; Bridges - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/04/index.html">April</a> <span>/</span> Message #3405
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Calibration; Bridges</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam Wetterlin</div>
+                            <div><strong>Date:</strong> April 21, 2008 at 20:59</div>
+                            <div><strong>Message:</strong> #3405</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul,<br>
+Harmonics do degenerate rapidly with frequency, but the OPA695 starts out well enough that it can take some degeneration.<br>
+I still have to dig through my collection of boards to find the right one, BUT, I did find a Wenzel circulator board that I made using OPA695 op amps, whose circuitry is comparable to bridge circuitry. The second harmonic level (which is the biggest) at the output is -50 dbc at 60 MHz. Output level at circulator node 2 is 0 dbm, as is the input level at node 1, but there is some voltage division in the middle so I think the op amp output voltage is about 3 times that. So we are talking about large signal harmonic generation, and it looks good.<br>
+ I do have a scalar network analyzer board that I will use to measure the magnitude of return loss. I am confident that the magnitude will be low enough that who cares about the angle.<br>
+On the switching: the isolation with one switch can be better than -60db. If necessary, you use three and get unbelievable double that for about $1.60.<br>
+Sam W.<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Sam, &gt;<br>
+<div class="quote"><br>
+&gt; OK on your op amp based test set - interesting idea! The switch isolation &gt; will still, of course, affect port isolation but it &quot;may&quot; satisfy the &gt; constant coupling assumption inherent to 12-term. &gt;<br>
+&gt; &gt; I never focused on harmonics other than to note that the harmonics in &gt; &gt; the output were no higher than those going in (from my signal &gt; &gt; generator, which has modest harmonics). The OPA695&#x27;s output IP3 is &gt; &gt; about 38 dbm even with three times the gain I used, so harmonics &gt; &gt; should not be an problem.<br>
+&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt; Any op amp (and this one is no exception at G=8 per the datasheet) &gt; that I have ever seen has rapidly degrading harmonics above 10 MHz. &gt;<br>
+&gt; So it would be interesting to see your actual 0.05-60 MHz directivity, &gt; RL, and harmonic measurements of your OPA695 op amp bridge or whatever &gt; you consider to be better. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3404.html">&larr; Previous: Re: Calibration; Bridges</a><a href="3406.html">Next: Re: Calibration; Bridges &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3399.html">
+                    <div class="message-subject">Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3400.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3401.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3402.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3403.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3404.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">S. Cash Olsen</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3405.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3406.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3413.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 22, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

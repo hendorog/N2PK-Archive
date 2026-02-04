@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcement: G8KBB USB interface for N2PK v0.22 - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/10/index.html">October</a> <span>/</span> Message #4075
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Announcement: G8KBB USB interface for N2PK v0.22</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> October 14, 2008 at 02:09</div>
+                            <div><strong>Message:</strong> #4075</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all<br>
+Along with the release of myVNA 0.32, there is a new version of the<br>
+USB code now available. It is on my website for download and also<br>
+packaged in the myVNA 0.32 installer. It is required for v0.32 of<br>
+myVNA.<br>
+There are three main differences. First, the speed of operation has<br>
+been increased and second, support is now included for rf-IV mode.<br>
+Finally an option for higher USB power is included.<br>
+The speed difference comes as a result of exceeding the 4K code size<br>
+limit of the free Cypress tools, permitting a code loop to be<br>
+unwrapped into linear code thereby speeding it up. This also<br>
+permitted other timing changes to be made as a result, notably the<br>
+timing of the FQ_UD signal. The downside is only in regard of<br>
+building the code. It now builds as two projects and the output<br>
+files are merged into one file. Details on how to do this are<br>
+included in the source code.<br>
+The RF-IV mode required the ability to include in a SET message an<br>
+indication of the settings of the switch lines so that in single<br>
+detector mode the test head signals can be switched before each<br>
+measurement. This has been done by using the top 3 bits of the<br>
+ADCcount byte which are currently ignored by the code.<br>
+Finally, an option has been included for the interface to indicate<br>
+to the PC that it requires 500mA. This is used where the USB<br>
+interface is powering the whole VNA. To do this, the PID (set to<br>
+1004 for normal operation in the EEPROM) is set to 1008. There are<br>
+two sets of drivers - n2pkvld.sys and n2pkvld500.sys and the code<br>
+should automatically pick up the appropriate one. To program the<br>
+EEPROM, a new version of USBconfigure is also provided and on the<br>
+web for download. It offers an additional option in the drop down<br>
+list of the &#x27;program eeprom&#x27; tab.<br>
+Hopefully I have not broken backwards compatibility for anything<br>
+else - if so let me know<br>
+Dave</div>
+                    <div class="thread-nav"><a href="4074.html">&larr; Previous: Cables from PCB to front panel</a><a href="4076.html">Next: Re: Cables from PCB to front panel &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

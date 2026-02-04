@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: proper way to measure a hy-gain trap? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/10/index.html">October</a> <span>/</span> Message #8420
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: proper way to measure a hy-gain trap?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Jeff AC0C</div>
+                            <div><strong>Date:</strong> October 09, 2014 at 22:09</div>
+                            <div><strong>Message:</strong> #8420</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :trap.pngtrap-rigol.png<br>
+<br>
+ Paul,   Thanks for the advice.  You and I were clearly using differeing values<br>
+of “low coupling.”  But I readjusted down and managed to get the “probes”<br>
+spaced about 4’ apart on the bench.  For the “antenna” I am using a<br>
+BNC—&gt; bananna adapter with no wires attached.  One per end.  At<br>
+that spacing, I have about a –88 dB air coupling.   If I lay the trap between these points, I can get about a 1 dB wiggle on<br>
+the VNA.  I figure that is about as minimal coupling as is possible, at<br>
+least with my modified N2PK variant which has a bit higher noise floor.   Plots attached.  To get the fuzz out of the plot, I ran it with 500<br>
+points and 100 samples. <br>
+  The measured frequency that comes out this way on the N2PK is about 26.37<br>
+MHz.<br>
+  For comparison, my MFJ 259 comes out at about 100 KHz low (26.27 Mhz) <br>
+And my Rigol, setup to test in a similar fashion as the N2PK, measures the<br>
+frequency about 50 Khz higher (26.42 Mhz). <br>
+  While I don’t expect the MFJ to be a frequency accuracy superstar, the<br>
+Rigol is spot on with respect to frequency calibration. <br>
+  It is interesting that the patterns shown on the Rigol and the N2PK when<br>
+conducting the same sort of “through” test are fundamentally different (the<br>
+rigol showing a rise prior to the dip, where the VNA is mostly flat).   73/jeff/ac0cwww.ac0c.comalpha-charlie-zero-charlie<br>
+  <br>
+From: mailto:N2PK-VNA@yahoogroups.com<br>
+ Sent: Thursday, October 09, 2014 8:50 PM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] proper way to measure a hy-gain<br>
+trap?    <br>
+ One more thing, Jeff. My links are shielded using 85 mil<br>
+semi-rigidcoax to form loops about 1/2 inch in diameter and only the<br>
+centerconductor is shorted to the shield at the end.So this is<br>
+pretty much an H-field probe over the HF range.73,Paul<br>
+N2PK</div>
+                    <div class="thread-nav"><a href="8419.html">&larr; Previous: Re: proper way to measure a hy-gain trap?</a><a href="8421.html">Next: Re: proper way to measure a hy-gain trap? [2 Attac &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8414.html">
+                    <div class="message-subject">proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8415.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8416.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8417.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8418.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8419.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8420.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8425.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap? [2 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Oct 10, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8426.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Ron Skelton</span> - Oct 10, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8451.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8453.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

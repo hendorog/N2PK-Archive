@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cal Standard Parameter Determination (was: Return loss measure) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/11/index.html">November</a> <span>/</span> Message #6285
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Cal Standard Parameter Determination (was: Return loss measure)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> November 09, 2010 at 05:12</div>
+                            <div><strong>Message:</strong> #6285</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+An update to an old topic:<br>
+Ivan wrote:<br>
+<br>
+<div class="quote"><br>
+&gt; try US patent<br>
+</div><br>
+6,643,597, &quot;Calibrating a test system using unknown<br>
+<div class="quote"><br>
+&gt; standards&quot;<br>
+</div><br>
+ I was initially excited about the prospects here.<br>
+So recently I tried applying one aspect of what I believe is contained in this patent - i.e. determining unknown calibration standard stray parameters without a prior VNA calibration using known cal standards.<br>
+First I collected some VNA OSL data which would normally be the calibration data.<br>
+Then I supplied that data, some cal standard models, and a VNA model to a MathCAD optimization routine. This routine requires initial guesses for all parameters that it optimizes or solves for, if you like.<br>
+What I found was a conceptual tautology where any set of initial guesses for the cal std stray parameters yields the same set of parameters as the &quot;solution.&quot;<br>
+In other words, it doesn&#x27;t work.<br>
+I passed my results by Tom Baier, DG8SAQ, who is MUCH more skilled at mathematics than I am, and Tom also concluded that this is not possible.<br>
+I call it &#x27;garbage in, garbage out&#x27; and Tom calls it &#x27;something like the chicken-egg problem.&#x27;<br>
+To model the &#x27;VNA itself&#x27; for OSL calibration, I used the classic two-port representation with three unique complex valued parameters at each test frequency. This same representation also yields the normal calibration calculations.<br>
+I suppose it is possible that Agilent had in mind some more restrictive model for the &quot;VNA and interface cabling in the models used for this method&quot; that doesn&#x27;t result in a tautology. But this was not elaborated on in the patent and I have no idea what their &#x27;VNA and interface cabling&#x27; models might be.<br>
+That said, it is likely that Agilent uses this optimization technique, but likely with a VNA calibration using known standards, to determine a calibration matrix for their ECAL systems.<br>
+I also tried a subset of this process by making a load &#x27;standard&#x27; that intentionally had very high stray parameters - a 47.5 ohm, 1%, 1/4 watt, metal film resistor with 1 inch total lead plus body length that was mounted on an F/SMA with a small, short-leaded nominal 6 pF ceramic cap shunting it. The resistor 4-wire resistance measured at 47.27 ohms.<br>
+I chose these components, not to be representative of a &#x27;good&#x27; load standard, but rather one that would have relatively high and discernible strays that would stress the RLC model.<br>
+I calibrated the VNA using my &#x27;good&#x27; F/SMA cal standards and then measured the intentionally poor load standard as the DUT.<br>
+The result of the MathCAD optimization was a pretty good fit over 1-60 MHz:<br>
+Rld = 47.12 ohms Lld = 18.11 nH Cld =<br>
+7.22 pF<br>
+where Rld is in series with Lld and that is shunted by Cld.<br>
+These values look plausible to me for this particular &quot;standard&quot;. I could presumably use it now in place of my normal 50 ohm load as long as I set the myVNA program strays to match.<br>
+Similar procedures could be applied to an open and a short but the point here is that a known good set of calibration standards are first required and used to calibrate the VNA.<br>
+That too can be a chicken and egg problem, but not a conceptual one, for those of you who don&#x27;t have access to a known good set of (expensive) cal standards. I don&#x27;t either but I sent my cal standards to someone who did and tested mine thru 1 GHz. Then I deduced stray parameter values for my cal standards. I suppose I could re-visit that data using my current MathCAD optimization technique to see if I get the same strays as I got before.<br>
+But I have long said that most of us would get reasonably good test results with the following set of stray parameters for well constructed F/SMA standards thru 60 MHz, as I describe in my Part 2 PDF:<br>
+Cop=Rsh=Lsh=Lld=Cld=0 Rld=50.00 or a 4-wire measured value or rely on 0.1% purchase tolerance<br>
+If calibrations are required using other connector systems, then one could use the F/SMA standards to calibrate the VNA and test the other standards and model them in some tool like MathCAD, as I did, or Excel.<br>
+--<br>
+73, Paul, N2PK</div>
+                    <div class="thread-nav"><a href="6284.html">&larr; Previous: Re: Hi~This is my N2PK VNA~</a><a href="6286.html">Next: Re: Hi~This is my N2PK VNA~ &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6186.html">
+                    <div class="message-subject">Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">loic</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6187.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6188.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6189.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">loic</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6190.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6191.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6192.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6193.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6194.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6195.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6196.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6197.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6198.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6199.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6200.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6201.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Lasse</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6202.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6203.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6204.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6205.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6206.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6212.html">
+                    <div class="message-subject">Re: Return loss measure</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6285.html">
+                    <div class="message-subject">Cal Standard Parameter Determination (was: Return loss measure)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6298.html">
+                    <div class="message-subject">Re: Cal Standard Parameter Determination</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6306.html">
+                    <div class="message-subject">Re: Cal Standard Parameter Determination</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6445.html">
+                    <div class="message-subject">VNA Connector Choices</div>
+                    <div class="message-meta">
+                        <span class="author">B B</span> - Jan 01, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6446.html">
+                    <div class="message-subject">Re: VNA Connector Choices</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 01, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6447.html">
+                    <div class="message-subject">Re: VNA Connector Choices</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 02, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6448.html">
+                    <div class="message-subject">Re: VNA Connector Choices</div>
+                    <div class="message-meta">
+                        <span class="author">William Laakkonen</span> - Jan 02, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

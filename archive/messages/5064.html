@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: 50 Ohms - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/10/index.html">October</a> <span>/</span> Message #5064
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: 50 Ohms</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> October 17, 2009 at 04:07</div>
+                            <div><strong>Message:</strong> #5064</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dan,<br>
+<div class="quote"><br>
+ &gt; I have just become aware of these from Digikey: &gt; &gt; Part number FC0603-50BWCT &gt; &gt; These are 50 Ohm 0.1% 1/8th Watt 0603 Rs specified to 20 GHz.<br>
+</div><br>
+<br>
+Interesting find.<br>
+Here is the spec for that part:<br>
+<br>
+I wonder how they get such low L and C strays in an 0603 with L=0.0267 nH and C=0.0403 pF.<br>
+For comparison, I modeled<br>
+one of my current F/SMA 50 ohm cal standards for which I have some estimated strays. This standard is two 0603 100 ohm 0.1% resistors and has estimated L=0.30 nH and C=0.15 pF. These values were obtained by finding values that provide modeled return loss similar to what Chip, NW0O, measured for it using an Agilent 8753 thru 1 GHz and shown on page 16 of my Part 1 PDF. To&#x27; generate my modeled L and C, I used Chip&#x27;s return losses at 146, 500, and 1000 MHz as the values at lower frequencies are likely limited by the DC resistance of Chip&#x27;s cal load standard. Chip measured 45 dB return loss at 1 GHz for this standard, so it is quite good as you say. Using Vishay&#x27;s model values, I calculate 47 dB return loss at 1 GHz, which is only slightly better than the two paralleled 100 ohm resistor load.<br>
+For comparison to the Vishay 50 ohm resistor |Z|/R plot, I generated a similar plot for the two paralleled 100 ohm resistor load. It is virtually flat on the same scale as Vishay&#x27;s thru 1 GHz.<br>
+I think the reason that the two paralleled 100 ohm resistor load with its higher strays is almost as good as the Vishay load with its much lower stray L and C is due to LC compensation.<br>
+Imagine that a 50 ohm transmission line will have distributed L/C ratio of 50*50 = 2500. This ratio is 663 for the Vishay load and 1875 for the two paralleled 100 ohm resistor load. Note that the L/C ratio for the two paralleled 100 ohm resistor load is much closer to the L/C ratio of a 50 ohm transmission line. If I change the C for the two paralleled 100 ohm resistor load to 0.12 pF in the model so that its L/C ratio is 2500, then its modeled return losses are 102 dB at 100 MHz and 63 dB at 1 GHz.<br>
+So, you can see that LC compensation can result in significant return loss improvements.<br>
+In any case, I have found that the two 0603 load standard is not very durable mechanically. So you might find that the single 0603 has durability problems too unless you re-enforce it mechanically somehow without degrading it electrically.<br>
+So my usual load standard is a much more mechanically durable and consists of four paralleled 200 ohm 0.1% 0805&#x27;s with estimated L=0.15 nH and C=0.23 pF. Chip measured this load at 51 dB return loss at 100 MHz and 32 dB at 1 GHz which is still pretty respectable for VNA usage over its base frequency range. If you include these stray parameters in your VNA program like my DOS programs, VNA4win, or myVNA, then the program will compensate for its strays. So the load strays become virtually irrelevant.<br>
+Tom&#x27;s VNWA program only has a stray C for the load standard. For the four paralleled 200 ohm 0.1% 0805&#x27;s, C would be 0.17 pF. But this load doesn&#x27;t have much LC compensation. For the two paralleled 100 ohm 0.1% 0603&#x27;s, C would be 0.03 pF. While this value results in good modeled return loss correlation to measured, 0.03 pF is clearly unreasonable for this load.<br>
+As you can see tho, various combinations of L and C yield approximately the same dB values for return loss above 100 MHz. Chip also included<br>
+angle(rho) data and, one of these days, I will refine the L and C values using that<br>
+data.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="5063.html">&larr; Previous: 50 Ohms</a><a href="5065.html">Next: Re: 50 Ohms &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5063.html">
+                    <div class="message-subject">50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Oct 16, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5064.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5065.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5066.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5067.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5068.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5069.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5070.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5071.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5073.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5074.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5075.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5077.html">
+                    <div class="message-subject">Re: 50 Ohms</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Oct 17, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problem Configuring N2PK VNA USB Interface(Long) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/03/index.html">March</a> <span>/</span> Message #320
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Problem Configuring N2PK VNA USB Interface(Long)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Lou Macknik</div>
+                            <div><strong>Date:</strong> March 29, 2005 at 05:50</div>
+                            <div><strong>Message:</strong> #320</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Dave G8KBB, I am doing something wrong. I thought I blew up my EEPROM on the bespoke FX2 card but<br>
+now I think there is a screw loose in the cockpit.<br>
+My procedure:<br>
+1. I remove the JP1 jumper and plug the USB interface into my PC. Ihear a beep from PC. 2. I start the Cypress Control panel. It sees the card. 3. I reinsert the JP1 jumper 4. I download Vend_Ax.hex and press VendReq button.<br>
+<br>
+response is : 0000 CD CD CD CD CD CD CD CD etc. What&#x27;s going on? 5. I change &quot;command&quot; from 0xA2 to 0xA9, enter &quot;FF&quot; for one byte out and pressVendReq.<br>
+<br>
+response is:<br>
+0000 FF<br>
+6. Command at &quot;0xA9&quot;, I enter &quot;C0 47 05 04 10 01 00&quot; for 7 bytes out, press Vendreg.<br>
+<br>
+response is:<br>
+0000 C0 47 05 04 10 01 00 7. Change to In for 32 bytes and press VendReq.<br>
+<br>
+response is: 0000 C0 47 05 04 01 10 00 FF FF FF FF FF FF FF FF FF<br>
+<br>
+ 0010 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 8. If I now download your fw.hex from 18 Mar 2005, it renumerates and I can look in the<br>
+System Device Manager to find that I have an N2PK VNA USB INTERFACE<br>
+with PID and VID<br>
+of 0547 and 1005. 9. If I unplug the card and then plug it back in the system does not recognize it. My<br>
+system is Win XP Home SP2.<br>
+10. I unplug the card.<br>
+If I now go back to step one I get the same results except that<br>
+a. using &quot;0xA2&quot; to read in 16 bytes yields:<br>
+0000 CD CD CD CD CD CD CD CD CD CD etc b. using &quot;0xA9&quot; to read in 16 bytes yields:<br>
+0000 C0 47 05 04 10 01 00 FF FF FF FF FF etc<br>
+The eeprom appears to be retaining the code but I don&#x27;t know why 0xA2 gives a different<br>
+result then the undocumented 0xA9. I don&#x27;t know why writing to the eeprom with<br>
+ command 0xA2 and OUT does not work. I don&#x27;t know why the proper driver is not being<br>
+loaded when I re-plug in the card. Any of this make sense to you?<br>
+=Lou= W8LI<br>
+p.s. anyone familiar with the FX2 card and programming the 24LC64 eeprom please point<br>
+out my mistakes. Thanks</div>
+                    <div class="thread-nav"><a href="319.html">&larr; Previous: Re: oscillators shipped</a><a href="321.html">Next: Re: oscillators shipped &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="320.html">
+                    <div class="message-subject">Problem Configuring N2PK VNA USB Interface(Long)</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Mar 29, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="322.html">
+                    <div class="message-subject">Re: Problem Configuring N2PK VNA USB Interface(Long)</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Mar 29, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="334.html">
+                    <div class="message-subject">Re: USB Configuration Problem Solved!</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Mar 30, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

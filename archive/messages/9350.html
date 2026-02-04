@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA with 5.2 Board, DDS no function - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2018/index.html">2018</a> <span>/</span> <a href="../2018/01/index.html">January</a> <span>/</span> Message #9350
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA with 5.2 Board, DDS no function</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> January 14, 2018 at 16:29</div>
+                            <div><strong>Message:</strong> #9350</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Is your RSet resistor on pin 12 has the right value and soldered properly ?<br>
+-----Original Message----- From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com]<br>
+Sent: Sunday, January 14, 2018 11:08 AM To: N2PK-VNA@yahoogroups.com Subject: Re: [N2PK-VNA] VNA with 5.2 Board, DDS no function<br>
+Hi all!<br>
+On Thu, 28 Dec 2017 12:23:57 +0100 &quot;&#x27;Tom,DL7BJ&#x27; tom@... [N2PK-VNA]&quot;  wrote:<br>
+I got a new AD9851 and replaced U110. It&#x27;s the same behavior as before.<br>
+Both LO outputs for detector are ok. I measure the frequency I adjust with myVNA. Also Sweepmode is running fine. But there is no output on RF DDS. I measure at Pin 20 and Pin 21 of U110 ~4.8V to GND. Is that right?<br>
+I solder some fine wires directly to the pins of U110 and D7 of U130 and attached my Logicanalyzer. As you can see on the attached screenshot, the signals are right. There are 5 groups of 8 Bit on W_CLK, there are databits on D7 U110 and D7 U130 and also the FQ_UD signal after the 40 Bits is there. This was recorded with the Sweepmode of the Signalgenerator, locked LO to RF.<br>
+The databits for U110 are only half of the time as the bits for U130. A bit on U110 has a duration of ~660ns, on U130 of ~1030ns.<br>
+That&#x27;s both above the minimum of 3.5/7ns.<br>
+ I use the latest USB driver package, firmware 0.26 and myVNA 0.95.The master osc has a frequency of 156.250MHz.<br>
+ Could it be, that I have some wrong software configurations or the wrong firmware?<br>
+ 73, Tom -- DARC I18|DL-QRP-AG #1186|G-QRP #14624|FISTS #15933|SKCC #13896|LIDS #88 <a href="https://isnix.de" target="_blank" rel="noopener">https://isnix.de</a> * Life is too long for QRO * <a href="https://twitter.com/dl7bj" target="_blank" rel="noopener">https://twitter.com/dl7bj</a></div>
+                    <div class="thread-nav"><a href="9349.html">&larr; Previous: Re: Open source software for N2PK VNA?</a><a href="9351.html">Next: Re: VNA with 5.2 Board, DDS no function &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9318.html">
+                    <div class="message-subject">VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9319.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9320.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Ken</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9321.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Bown</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9322.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">MICHAEL ST ANGELO</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9323.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">M0ORE</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9324.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Dec 28, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9344.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Jan 14, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9347.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Jan 14, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9348.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Jan 14, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9350.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 14, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9351.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Jan 15, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9352.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 15, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9353.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Jan 16, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9354.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9355.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9356.html">
+                    <div class="message-subject">Re: VNA with 5.2 Board, DDS no function</div>
+                    <div class="message-meta">
+                        <span class="author">Tom,DL7BJ</span> - Jan 19, 2018
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

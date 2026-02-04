@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNA Master Oscillator Alternatives - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/10/index.html">October</a> <span>/</span> Message #2836
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VNA Master Oscillator Alternatives</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> October 09, 2007 at 23:48</div>
+                            <div><strong>Message:</strong> #2836</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+As most of you know, procurement of the Valpey-Fisher master oscillator has been a problem. Thankfully, Lou Macknik (now sadly SK) and Eugene Skopal have done group buys to make that a LOT easier.<br>
+However, it would be nice if there were other options to help relieve or possibly eliminate that load.<br>
+To date, I have not found any suitable drop-in replacements. This week I contacted Vectron and their distributors about the C1310 oscillator:<br>
+<br>
+Long story short, that proved to be a dead end. Even oscillators with any of the &#x27;standard&#x27; C1310 frequencies of 150, 155.52, and 156.25 MHz are not readily available as one-off and short lead times.<br>
+So, I&#x27;ll throw this out to the group to help identify (and maybe test) some readily available but technically sound drop-in alternatives.<br>
+The Valpey-Fisher for the VFAC570BH-148.344MHz currently specified for use:<br>
+<br>
+Just some quick thoughts on groundrules:<br>
+1. Compatible with current PCB footprint 2. Frequency range: 148-156.25 MHz 3. Jitter:<br>
+<br>
+a) Time domain: &lt; 1 ps OR<br>
+<br>
+b) Freq domain: Similar to C1310 at my webpage 4. DC Power: +5V +/-5% and Gnd 5. Output Levels: ACMOS (+5V/Gnd) 6. Symmetry: 40-60% @ Vcc/2 (may need 45-55% at higher frequencies) 7. Technology: crystal controlled, no PLLs<br>
+Probably will be more as/if this progresses.<br>
+Re #1, technology advances have shrunk package dimensions. So it&#x27;s possible that there are candidates in smaller packages that can&#x27;t be soldered on to the VNA PCBs. But perhaps, if smaller is the ONLY option, we could consider some sort of header.<br>
+Anyway, if you have any suggestions for possible candidates, come forth!<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2835.html">&larr; Previous: Re: USB + parallel?</a><a href="2837.html">Next: Re: MiniCircuits group buy &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2836.html">
+                    <div class="message-subject">VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2840.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 10, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2841.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 10, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2842.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Miroslav Ivan</span> - Oct 10, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2843.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 10, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2845.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">overkamp</span> - Oct 11, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2847.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2848.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Jim Miller</span> - Oct 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2849.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">jeremy-ge</span> - Oct 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2850.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">jeff@123jeff.com</span> - Oct 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2851.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2852.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2853.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2854.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2855.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2856.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">William N. Carver</span> - Oct 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2857.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2859.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Jim Miller</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2862.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">John</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2863.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">mdrandol</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2864.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2865.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2866.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2867.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 15, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2876.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Oct 16, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2877.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2880.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">jeffthom99</span> - Oct 16, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2883.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 16, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2887.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">jdavis6809@aol.com</span> - Oct 18, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2888.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2889.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo</span> - Oct 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2890.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2895.html">
+                    <div class="message-subject">Re: VNA Master Oscillator Alternatives</div>
+                    <div class="message-meta">
+                        <span class="author">Giancarlo</span> - Oct 21, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: proper way to measure a hy-gain trap? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/10/index.html">October</a> <span>/</span> Message #8451
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: proper way to measure a hy-gain trap?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Jeff AC0C</div>
+                            <div><strong>Date:</strong> October 21, 2014 at 13:33</div>
+                            <div><strong>Message:</strong> #8451</div>
+                        </div>
+                    </div>
+                    <div class="message-body">This document is interesting in that it gives an idea of what sort of<br>
+measured freq variance is “normal.”  Looking at one of the plots, the<br>
+Agilent is shown to be better with what amounts to about 50 Khz of frequency<br>
+variance (at 13.x Mhz).  Scaling that in my case, I can assume that implies<br>
+I should be happy if the measurements are around 100 Khz in spread. <br>
+  The biggest problem with this is that ANYTHING attached to the trap pushes<br>
+it off frequency.  There are about 4” of Al pipe on one end and perhaps 10”<br>
+on the other.  A small wire clipped onto either end causes the frequency to<br>
+shift significantly.  I would not expect that behavior if I were to hang a<br>
+parallel L+C component combo together and measure their resonant<br>
+frequency. <br>
+  So perhaps I am not understanding the mechanics of this trap<br>
+properly.  There is definitely a series L.  And the “C” is a sleeve<br>
+cap with one end shorted to the aluminum pipe adjacent one of the ends of the<br>
+L.  The surface area of the C is going to be distributed over the length it<br>
+encloses, with the contact point on that single end.   Measuring this trap reminds me of the joke “hah, how hard can it<br>
+be?”   It’s a lot more tricky than one would think...   73/jeff/ac0cwww.ac0c.comalpha-charlie-zero-charlie<br>
+  <br>
+From: mailto:N2PK-VNA@yahoogroups.com<br>
+ Sent: Friday, October 10, 2014 11:12 AM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] proper way to measure a hy-gain<br>
+trap?    <br>
+<br>
+ Jeff,<br>
+you may want to try measuring in Reflection mode and<br>
+look for a peak of Real part of the impedance Zre. This is what is done if RFID<br>
+industry. There are Agilent app notes on the subject, here is one as an<br>
+example<br>
+<a href="http://cp.literature.agilent.com/litweb/pdf/5990-3443EN.pdf" target="_blank" rel="noopener">http://cp.literature.agilent.com/litweb/pdf/5990-3443EN.pdf</a><br>
+It also compares VNA and spectrum analyzers<br>
+methods.<br>
+When calibrating the VNA in Reflection mode you can use<br>
+the VNA antenna as the Load standard, this will calibrate the VNA antenna<br>
+response out and you get nice flat bottom on the plot when there is no DUT in<br>
+the antenna field. If you use a 50 Ohm as the Load standard, the curve will show<br>
+the response of the VNA antenna. Still you will see impedance peaks when<br>
+introducing a DUT into the antenna field, it will just not be that nice<br>
+looking.<br>
+You still should follow low coupling rule.<br>
+Regards, Ivan VE3iVM<br>
+ <br>
+<br>
+ From:<br>
+&quot;&#x27;Jeff AC0C&#x27; keepwalking188@... [N2PK-VNA]&quot;<br>
+To: N2PK-VNA@yahoogroups.com; Paul Kiciak<br>
+<br>
+ Sent:<br>
+Friday, October 10, 2014 12:09 AMSubject: Re: [N2PK-VNA] proper way to<br>
+measure a hy-gain trap? [2 Attachments]<br>
+ <br>
+[Attachment(s) from Jeff AC0C included below]<br>
+<br>
+ Paul,   Thanks for the advice.  You and I were clearly using differeing values<br>
+of “low coupling.”  But I readjusted down and managed to get the “probes”<br>
+spaced about 4’ apart on the bench.  For the “antenna” I am using a<br>
+BNC—&gt; bananna adapter with no wires attached.  One per end.  At<br>
+that spacing, I have about a –88 dB air coupling.   If I lay the trap between these points, I can get about a 1 dB wiggle on<br>
+the VNA.  I figure that is about as minimal coupling as is possible, at<br>
+least with my modified N2PK variant which has a bit higher noise floor.   Plots attached.  To get the fuzz out of the plot, I ran it with 500<br>
+points and 100 samples. <br>
+  The measured frequency that comes out this way on the N2PK is about 26.37<br>
+MHz.<br>
+  For comparison, my MFJ 259 comes out at about 100 KHz low (26.27 Mhz) <br>
+And my Rigol, setup to test in a similar fashion as the N2PK, measures the<br>
+frequency about 50 Khz higher (26.42 Mhz). <br>
+  While I don’t expect the MFJ to be a frequency accuracy superstar, the<br>
+Rigol is spot on with respect to frequency calibration. <br>
+  It is interesting that the patterns shown on the Rigol and the N2PK when<br>
+conducting the same sort of “through” test are fundamentally different (the<br>
+rigol showing a rise prior to the dip, where the VNA is mostly flat).   73/jeff/ac0cwww.ac0c.comalpha-charlie-zero-charlie<br>
+  <br>
+From: mailto:N2PK-VNA@yahoogroups.com<br>
+ Sent: Thursday, October 09, 2014 8:50 PM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] proper way to measure a hy-gain<br>
+trap?    <br>
+ One more thing, Jeff. My links are shielded using 85 mil<br>
+semi-rigidcoax to form loops about 1/2 inch in diameter and only<br>
+the centerconductor is shorted to the shield at the end.So this is pretty much an H-field probe over the HF<br>
+range.73,Paul N2PK</div>
+                    <div class="thread-nav"><a href="8450.html">&larr; Previous: Re: RF/IV-Transformers</a><a href="8452.html">Next: SMT Build Assistance &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8414.html">
+                    <div class="message-subject">proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8415.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8416.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8417.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8418.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8419.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8420.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 09, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8425.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap? [2 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Oct 10, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8426.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Ron Skelton</span> - Oct 10, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8451.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff AC0C</span> - Oct 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8453.html">
+                    <div class="message-subject">Re: proper way to measure a hy-gain trap?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

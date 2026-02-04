@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New version of myVNA - v0-50 - now released - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/01/index.html">January</a> <span>/</span> Message #5397
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>New version of myVNA - v0-50 - now released</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> david529007</div>
+                            <div><strong>Date:</strong> January 01, 2010 at 15:49</div>
+                            <div><strong>Message:</strong> #5397</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi chaps<br>
+Slightly earlier than I planned, a new version of myVNA is available.<br>
+The averaging function was broken in v0-49 so this early release is to fix that. A number of other bug fixes are included and some new functionality but most of the changes planned are still in development and not yet finished, so not included. You&#x27;ll see a couple of references to &quot;Reference Mode&quot; but this is disabled as it is not yet complete.<br>
+Ok, the changes;<br>
+1. Averaging for &gt; 8 samples in USB ot TCP/IP was faulty - now fixed 2. When switching to Smith chart with markers enabled and set to certain settings, the program would crash. Fixed 3. When simulating a crystal equivalent circuit the results were incorrect. Fixed. 4. description of first two matching network types was reversed - names corrected. 5. When a stored trace was displayed, it was not possible to deselect it agsin to hide it; this has been fixed<br>
+ new things 1. Labelling each of the graticule lines in rectangular view. This is now an option under &#x27;display options&#x27;. When you select this, it is possible that the labels on the vertical axes will be obscured by the graticule labels, so you may now drag the axes labels to a different position on the screen. 2. If you select the option to label the markers in a printout, then they will now also be labelled in clipboard copy 3. Network simulation of a measured crystal or series tuned circuit has been altered. Now, if the simulation is in reflection mode, a short circuit will be placed on the output of the simulation so that the correct results are presented. Similarly in transmission mode the termination resistance of the simulation will be set to that of the impedance of the transmission jig so that the correct results are displayed 4. Touchstone (s2p) file save option is present in dual scan, S and transmisison modes now.<br>
+not yet completed so not present 1. Tooltip for values when hovering pointer over main display (frustratingly I can&#x27;t get this one to work right) 2. Reference mode (don&#x27;t ask - just ignore it for now) 3. anything else I forgot to mention<br>
+As always my thanks to all those who provided bug reports and feedback.<br>
+Happy New Year to all<br>
+Dave</div>
+                    <div class="thread-nav"><a href="5396.html">&larr; Previous: Re: A design question</a><a href="5398.html">Next: Re: New version of myVNA - v0-50 - now released &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5397.html">
+                    <div class="message-subject">New version of myVNA - v0-50 - now released</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5398.html">
+                    <div class="message-subject">Re: New version of myVNA - v0-50 - now released</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jan 01, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring Doublet Imbalance - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/01/index.html">January</a> <span>/</span> Message #8168
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring Doublet Imbalance</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 19, 2014 at 09:03</div>
+                            <div><strong>Message:</strong> #8168</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Jim,<br>
+<br>
+The VNA<br>
+<br>
+ detectors will provide the 50 ohm termination<br>
+<br>
+ for<br>
+<br>
+ the current transformers but you could add a couple matched<br>
+<br>
+ 50 ohm attenuators to<br>
+<br>
+ get the ratio closer to unity.<br>
+<br>
+Re software, I quote G98KBB below<br>
+<br>
+ in response to a<br>
+<br>
+ similar<br>
+<br>
+ question. I have not tried<br>
+<br>
+ this myself.<br>
+<br>
+73,<br>
+<br>
+ Paul<br>
+<br>
+ N2PK<br>
+<br>
+Dave, G8KBB wrote:<br>
+<br>
+If you look in the user guide you will find a section on user<br>
+<br>
+ defined display functions<br>
+<br>
+ As part of that you have access to raw scan data. This allows<br>
+<br>
+ you to perform calculations on the values read (as complex values)<br>
+<br>
+ from the ADC channels<br>
+<br>
+ Here is an extract from the user manual<br>
+<br>
+ &quot;<br>
+<br>
+ From<br>
+<br>
+ build 0.85 it is possible also to access raw scan data – this is<br>
+<br>
+ the complex ADC data before any processing is applied.<br>
+<br>
+ Specifically this is before OSL or n-term corrections and is<br>
+<br>
+ therefore a simple indication of the ADC voltages read. The data<br>
+<br>
+ are accessed thus:<br>
+<br>
+            <br>
+<br>
+ rawscan( index )<br>
+<br>
+ where<br>
+<br>
+ index is as follows:<br>
+<br>
+ Forward transmission<br>
+<br>
+ Forward reflection<br>
+<br>
+ Reverse transmission<br>
+<br>
+ Reverse reflection<br>
+<br>
+ &quot;<br>
+<br>
+ Hence for example if you enter a<br>
+<br>
+ function of &quot;rawscan(1) / rawscan(2)&quot; you will get a complex<br>
+<br>
+ value of the ratio of the two channels</div>
+                    <div class="thread-nav"><a href="8167.html">&larr; Previous: Re: Measuring Doublet Imbalance</a><a href="8169.html">Next: Re: Measuring Doublet Imbalance &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8164.html">
+                    <div class="message-subject">Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8165.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8166.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8167.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8168.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8169.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8170.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">KE9OA</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8171.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Ole Moyer</span> - Jan 23, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

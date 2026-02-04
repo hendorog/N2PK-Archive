@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Probes - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/12/index.html">December</a> <span>/</span> Message #4322
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Probes</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 10, 2008 at 23:14</div>
+                            <div><strong>Message:</strong> #4322</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dudley,<br>
+Not sure exactly what you mean by probes.<br>
+The VNA system impedance is nominally 50 ohms.<br>
+If you are &quot;probing&quot; 50 ohms DUTs, then you simply connect your RG-174 coax to the DUTs with short connections.<br>
+IF you are &quot;probing&quot; higher impedance DUTs, then you might want &quot;resistive probes&quot; which are simply a series resistor between the DUT and the coax with short connections. Normally a 1 to 2 kohm 1/8w or 1/4w carbon composition resistor yields good results.<br>
+For any in-circuit &quot;probing&quot; to be accurate and meaningful, one normally has to disconnect the DUT from whatever is driving or loading it in the circuit.<br>
+Google &quot;resistive probe&quot; if that is what you are looking for.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="4321.html">&larr; Previous: Probes</a><a href="4323.html">Next: Re: possible reflection bridge enclosure, lower    &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4321.html">
+                    <div class="message-subject">Probes</div>
+                    <div class="message-meta">
+                        <span class="author">dudley_atkinson</span> - Dec 10, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4322.html">
+                    <div class="message-subject">Re: Probes</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 10, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

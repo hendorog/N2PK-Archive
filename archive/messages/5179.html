@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More bandwidth - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/10/index.html">October</a> <span>/</span> Message #5179
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>More bandwidth</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> assemblyonly</div>
+                            <div><strong>Date:</strong> October 31, 2009 at 17:23</div>
+                            <div><strong>Message:</strong> #5179</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I thinked a lot on this and I would buy an adf4350 eval board toghether with a VHF/UHF Transverter board to do some experimentations.<br>
+I want to set the n2pk DDSs (LO and RF) frequency to a fixed value (fixed if). The LO DDS should be used as reference signal for the 4350 PLL synthesizer obtaining a wideband (up to about 4GHz) low phase noise signal required to drive the LO mixers&#x27; inputs of the Transverter board.<br>
+In this configuration the operating maximum frequency is limited by the mixer up to around 1GHz (if the setup works it could be substituted in future).<br>
+The key points (the ones I see) are:<br>
+- The bandpass filter in the Transverter board have to be removed (at least if a Yig filter it is not desirable to be used), this means that harmonics and spurious are not filtered.<br>
+- For what concern spurious the ads4350 could used in integer mode, while for harmonics the double balanced structure of the mixer should avoid the even harmonics.<br>
+- The myvna&#x27;s harmonic suppression mode could avoid third harmonic response also in this hypotetical setup or it applies just to to the fixed if harmonics?<br>
+- The receiving low pass filter should be substituded with a narrow band band pass filter centered on the fixed if frequency to avoid unwanted responses?<br>
+ - Is it possible to obtain the source code of myvna to have the possibility to write the routine to control the adf4350?<br>
+- Last but not least: is it a viable approach? Or I&#x27;ve missed to much considerations?<br>
+ Thanks to everyone who want to further discuss on this topic... I&#x27;m a novice with this kind of circuitry and I need plain explainations.<br>
+Thanks in advance<br>
+assemblyonly</div>
+                    <div class="thread-nav"><a href="5178.html">&larr; Previous: Re: VNA to determine resonant points of element?</a><a href="5180.html">Next: Re: VNA to determine resonant points of element? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5179.html">
+                    <div class="message-subject">More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Oct 31, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5181.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 31, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5184.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Oct 31, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5185.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5188.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Nov 01, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5190.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5193.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Nov 01, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5194.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5200.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">Gary</span> - Nov 01, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5201.html">
+                    <div class="message-subject">Re: More bandwidth</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Nov 02, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VSWR qusetion - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5874
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VSWR qusetion</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam</div>
+                            <div><strong>Date:</strong> August 15, 2010 at 15:09</div>
+                            <div><strong>Message:</strong> #5874</div>
+                        </div>
+                    </div>
+                    <div class="message-body">SWR is not a characteristic of the overall system of source+coax+load. The load has SWR that tells you the potential max voltage on the line if the source is 50 ohms (or whatever Zo is). The source has its own SWR, and if it is not 1, there will be re-reflections from the source, complicating the situation.<br>
+Whatever the max voltage on the line, the transmitter may or may not see it. The transmitter sees it only if it occurs at the start of the line. But for caution&#x27;s sake, you have to assume it might occur there.<br>
+And a high voltage can blow out the transmitter, or spark through the cable or the connectors.<br>
+I haven&#x27;t thought about an exact formula based on SWR, but the maximum voltage caused by a single reflection off the load would be result from a 100% reflection, which could double the voltage somewhere over what it would be with a matched load.<br>
+I&#x27;ve never been much of a fan of the SWR concept, because you can&#x27;t do much with it without converting back to reflection coefficient. But one interesting fact is that, in a 50 ohm system, a SWR of S is produced by a pure resistance of 50/S and also one of 50*S. (There are also all sorts of other possible impedances.) A line terminated in a resistance above 50 ohms will achieve the max signal amplitude there. So if you want to figure the maximum amplitude (which again assumes a 50 ohm source), just figure out what a 50-ohm source would produce in a resistance of 50*S. If the actual load producing an SWR of S is not a resistance of 50*S, the max amplitude will still be the same, it just won&#x27;t be occurring at the load.<br>
+Sam W.<br>
+ --- In N2PK-VNA@yahoogroups.com, Bob Hagenbach  wrote: &gt; &gt; Sam wrote: &gt; ââ¦ and if the line is not long enough it is possible that the theoretical max, min or both won&#x27;t actually occur.â &gt;<br>
+<div class="quote"><br>
+&gt; Maybe what I should have said in the ideal situation was: &gt; â 2 A lossless transmission line, 100 wavelenghts long with a characteristic impedance of 50 ohm.â &gt;<br>
+&gt; Andy wrote: &gt; âI think you are not asking about the maximum peak voltage and minimum peak voltage; you are looking for the largest AC amplitude and the smallest AC amplitude.â &gt;<br>
+&gt; The RMS voltage is what would be measured. The actual RMS and peak voltages can be calculated.<br>
+&gt;<br>
+&gt; We have a 100 watt (50 dBm) transmitter that produces 70.71 VRMS (100 volts peak) across a 50 ohm resistive load.. &gt;<br>
+&gt; Andy wrote: &gt; âone should see a maximum amplitude of about 84 volts, corresponding to a peak AC sinewave amplitude of 120 volts. At the point giving you the smallest RF amplitude, the RF voltmeter should indicate about 56 volts, corresponding to a peak AC amplitude there of 80 volts. &gt;<br>
+&gt; The maximum and minimum RMS voltages can be calculated in this way: &gt;<br>
+&gt; Gama = 0.2 = (75 â&quot; 50)/(75 + 50) &gt;<br>
+&gt; Maximum Gamma = 1.2 = 1 + Gamma &gt;<br>
+&gt; Maximum RMS voltage = 84.84 = 70.7 * 1.2 &gt;<br>
+&gt; Minimum Gamma = 0.8 = 1 - Gamma &gt;<br>
+&gt; Minimum RMS voltage = 56.56 = 70.7 * 0.8 &gt;<br>
+&gt; Is this correct? &gt;<br>
+&gt; Before network analyzers you might have used a slotted line to measure the VSWR &gt;<br>
+&gt; <a href="http://www.microwaves101.com/encyclopedia/slottedline.cfm" target="_blank" rel="noopener">http://www.microwaves101.com/encyclopedia/slottedline.cfm</a> &gt;<br>
+&gt; The slotted line measurement might have yielded<br>
+&gt;<br>
+&gt; Maximum = 1.188 = 84/70.7 &gt;<br>
+&gt; Minimum = 0.792 = 56/70.7 &gt;<br>
+&gt;<br>
+&gt; SWR = 1.5 = 1.188/0.792 &gt;<br>
+&gt; With a SWR of 1.5 the peak to peak voltage increased from 200 volts (100 volts each peak) to 240 volts (120 volts each peak). That is a ratio of 1.2. &gt;<br>
+&gt; A friend of mine said to find the new RMS voltage the transmitter sees can be calculated by multiplying 70.7 VRMS (matched load RMS voltage) times the VSWR: &gt;<br>
+&gt; 107 = 70.7 *1.5 &gt;<br>
+&gt; This is close to 100 volts (70.7 *1.2). I assume that the calculation would be less accurate the higher the VSWR is? &gt;<br>
+&gt; So the transmitter now sees a 240 volt peak to peak swing instead of 200 volts. Is this correct? What type of problems would that cause problems with the transmitter? &gt;<br>
+&gt;<br>
+&gt; --- On Fri, 8/13/10, Sam  wrote: &gt;<br>
+&gt; From: Sam  &gt; Subject: [N2PK-VNA] Re: VSWR qusetion &gt; To: N2PK-VNA@yahoogroups.com &gt; Date: Friday, August 13, 2010, 5:52 PM &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Â  &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ In case your goal is to actually go looking for the peaks and valleys of signal amplitude, keep in mind that the place where they occur depends on the phase of the reflected signal, and if the line is not long enough it is possible that the theoretical max, min or both won&#x27;t actually occur. And the use of the RF voltmeter is somewhat hypothetical, as any loading by the measuring device will reduce the signal amplitudes. Unless the voltmeter has high impedance, it will distort the measurement. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; Sam W. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, Andy  wrote: &gt;<br>
+&gt; &gt; &gt;<br>
+&gt; &gt; &gt; My interpretation of return loss is this: A return loss of 14 dB means &gt;<br>
+&gt; &gt; &gt; that the reflected power is 14 dB below the power that the transmitter &gt;<br>
+&gt; &gt; &gt; produces into a matched resistive load. This appears to be correct(?)&gt; &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; Yes. &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; &gt; A SWR above 1.0 means you will have standing waves on the line. &gt;<br>
+&gt; &gt; &gt; Now you take a RF voltmeter and measure the voltage at different &gt;<br>
+&gt; &gt; &gt; parts of the line. So the maximum peak voltage would be 120 volts &gt;<br>
+&gt; &gt; &gt; (100 volts peak (incidence) + 20 volts peak (reflected)) and the &gt;<br>
+&gt; &gt; &gt; minimum would be 80 volts? &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; You need to be clear exactly what you mean by maximum and minimum.<br>
+</div><br>
+I &gt;<br>
+<div class="quote"><br>
+&gt; &gt; think you are not asking about the maximum peak voltage and minimum &gt;<br>
+&gt; &gt; peak voltage; you are looking for the largest AC amplitude and the &gt;<br>
+&gt; &gt; smallest AC amplitude. &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; An RF voltmeter typically indicates RMS voltage. &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; Using the RF voltmeter and probing the RF (AC) amplitude as a function &gt;<br>
+&gt; &gt; of position, one should see a maximum amplitude of about 84 volts, &gt;<br>
+&gt; &gt; corresponding to a peak AC sinewave amplitude of 120 volts.<br>
+</div><br>
+At the &gt;<br>
+<div class="quote"><br>
+&gt; &gt; point giving you the smallest RF amplitude, the RF voltmeter should &gt;<br>
+&gt; &gt; indicate about 56 volts, corresponding to a peak AC amplitude there of &gt;<br>
+&gt; &gt; 80 volts. &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; So I think those conclusions are essentially correct. &gt;<br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; Note that the ratio of largest to smallest signals in your standing &gt;<br>
+&gt; &gt; waves, is 120/80 or 1.5:1, equal to the SWR that you previously &gt;<br>
+&gt; &gt; calculated.<br>
+</div><br>
+That is what &quot;SWR&quot; comes from. &gt;<br>
+<div class="quote"><br>
+&gt; &gt;<br>
+&gt;<br>
+&gt; &gt; Andy &gt;<br>
+&gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5873.html">&larr; Previous: Re: ADC timeout errors</a><a href="5875.html">Next: Re: VSWR qusetion &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5856.html">
+                    <div class="message-subject">VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 12, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5857.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Andy</span> - Aug 12, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5858.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5859.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Andy</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5860.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5870.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5874.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5875.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5876.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5877.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5878.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5880.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5882.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5884.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

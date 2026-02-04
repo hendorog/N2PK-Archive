@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: 4 square hybrid - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/04/index.html">April</a> <span>/</span> Message #5643
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: 4 square hybrid</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Glen</div>
+                            <div><strong>Date:</strong> April 01, 2010 at 07:41</div>
+                            <div><strong>Message:</strong> #5643</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Paul,   Yes, I<br>
+have read the documents you listed.  I DO understand that current<br>
+measurements at the array to be the<br>
+best method of tuning.   However, to get the hybrid ready to install outside, it seems to me<br>
+that one could bench test the 90 and 180 degree shifts using<br>
+&#x27;ideal&#x27; antenna loads.  I am not interested in reading all four currents at<br>
+the same time, right now.   If the<br>
+90 degree shift could be measured on the bench, and tuned for the proper<br>
+frequency, it follows that the same<br>
+toroid is used for the 180 degree shift (sans the<br>
+capacitors).   I<br>
+thought I could set up the hybrid and use the vna to look at the 90 degree and<br>
+180 degree outputs, compared to the<br>
+zero degree.  Is that not possible with a VNA?   In<br>
+other words: How does Comtek tune their controllers for custom frequencies<br>
+before shipment???   Thanks<br>
+and 73&#x27;s   Glen<br>
+K4KV  <br>
+<br>
+ -----Original Message-----From:<br>
+<br>
+N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com]On Behalf Of<br>
+<br>
+Paul KiciakSent: Wednesday, March 31, 2010 7:47<br>
+<br>
+PMTo: N2PK-VNA@yahoogroups.comSubject: Re: [N2PK-VNA] 4<br>
+<br>
+square hybrid <br>
+<br>
+ Hi Glen,&gt; I have completed the construction of my 40M 4square<br>
+<br>
+hybrid controller.&gt;&gt; I need help on how I can use the VNA to<br>
+<br>
+measure the phase shift at the&gt; target frequency.Is the array<br>
+<br>
+ready for measurement too?Some good info sources:John,<br>
+<br>
+ON4UN&#x27;s &quot;Low-Band DXing&quot;I<br>
+<br>
+have not made these measurements but it appears that thesemeasurements are<br>
+<br>
+made, with various test equipment, but generallyuse current probes on the<br>
+<br>
+array elements when fed by the hybridwhile the hybrid is driven by some<br>
+<br>
+signal source. And, thesemeasurements would be repeated for each bearing<br>
+<br>
+setting of thehybrid.As you can see from Greg&#x27;s doc, a multiplexer<br>
+<br>
+would be neededto funnel the various current probes into a detector.<br>
+<br>
+Greg&#x27;simplementation was based on a single detector VNA.John<br>
+<br>
+discusses using Z-parameters. Another option &#x27;might&#x27; beto use a dual<br>
+<br>
+detector VNA to make 4-port Z-parameter measurementsindependently on the<br>
+<br>
+hybrid for each of its bearing settings andthe array elements as well.<br>
+<br>
+Then combine all this data into thefour vector currents for each bearing<br>
+<br>
+and each frequency.Keep in mind that relative magnitudes, in addition<br>
+<br>
+to relativephase, are important in establish the array<br>
+<br>
+pattern.While Dave&#x27;s myVNA can easily measure 2-port Z-parameters,<br>
+<br>
+asignificant amount of user &#x27;bookkeeping&#x27; would be required togenerate<br>
+<br>
+each set of 4-port Z-parameters. It would probablybe best to automate this<br>
+<br>
+process somehow with user generatedsoftware.The advantage of using<br>
+<br>
+Z-parameters would be that current probesand the multiplexer would not be<br>
+<br>
+needed. On the other hand, ifGreg would make his rvm program available to<br>
+<br>
+you and you builtsome current probes, then Greg&#x27;s program seems to provide<br>
+<br>
+allthe needed bookkeeping.Maybe there are some other methods that<br>
+<br>
+others will comment on.Then take your pick...-- 73,<br>
+<br>
+Paul, N2PKSee the N2PK VNA at:<a href="http://n2pk." target="_blank" rel="noopener">http://n2pk.</a> com</div>
+                    <div class="thread-nav"><a href="5642.html">&larr; Previous: Re: Mini-Circuits SCP-2-1,How?</a><a href="5644.html">Next: Re: 4 square hybrid &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5638.html">
+                    <div class="message-subject">4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Mar 31, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5641.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 31, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5643.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Apr 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5644.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5645.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5646.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Apr 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5647.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5649.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 02, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5650.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Apr 02, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5653.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Apr 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5654.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Rudy Severns</span> - Apr 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5656.html">
+                    <div class="message-subject">Re: 4 square hybrid</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 05, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

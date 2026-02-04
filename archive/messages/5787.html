@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myVNA shortcut - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/07/index.html">July</a> <span>/</span> Message #5787
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>myVNA shortcut</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Playford</div>
+                            <div><strong>Date:</strong> July 08, 2010 at 11:31</div>
+                            <div><strong>Message:</strong> #5787</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I really like my N2PK VNA and myVNA<br>
+software.   When I completed my S parameter adapter I realized I was<br>
+experiencing difficulty switching modes within the program - making sure all of<br>
+the switches were set correctly. <br>
+  So with information from G3KBB I have worked out a batch<br>
+file for each mode, Transmission, Reflection, RF-IV, and S Parameters that sets<br>
+all of the switches correctly when I call the program.   At the moment my procedure is really clunky and requires<br>
+tinkering with the registry, which is not for the faint of heart.  I have<br>
+been working on a Macro to smooth some of the clunkiness but so far no success<br>
+on a Windoz 7 64 bit system.   My procedure follows:   **********   Open myVNA and set the switches as desired for<br>
+Transmission mode and perform a calibration.   Close myVNA   Open REGEDIT   Browse to<br>
+HKEY_CURRENT_USER\Softare\G8KBB\myVNA   Export the Setup subdirectory to a file named<br>
+TRANSMISSION.REG, in a directory of your choosing   Quit REGEDIT   Create TRANSMISSION.BAT that calls TRANSMISSION.REG and<br>
+then myVNA       In my case TRANSMISSION.REG is<br>
+in the root directory of the D: drive so the .bat file reads:       D:\TRANSMISSION.REG     C:\USERS\PUBLIC\DESKTOP\MYVNA.LNK   ***********   Now when I call TRANSMISSION.BAT the registry is<br>
+re-written with the data contained in TRANSMISSION.REG and then myVNA is<br>
+called.  There are two mouse clicks required on the way to myVNA (this is<br>
+the clunky part):  1st is a warning &quot;Adding information can unintentionally<br>
+change or delete values, etc.&quot;.   Click Yes.  Then you get a<br>
+message &quot;The keys and values contained in, etc.&quot;.  Click OK.   Next you will see the myVNA screen ready to go for<br>
+transmission mode calibration and/or measurements with all switches<br>
+set.   I repeated the above for each of the modes I currently<br>
+use with myVNA.   Usual disclaimer:  your smileage may vary. <br>
+Tinker with the registry at you own risk.   de Paul, W8AEF</div>
+                    <div class="thread-nav"><a href="5786.html">&larr; Previous: Re: Measuring the frequency response of a balun</a><a href="5788.html">Next: Re: Measuring the frequency response of a balun &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

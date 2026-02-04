@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Entering Data For LLC Standards - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/09/index.html">September</a> <span>/</span> Message #6809
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Entering Data For LLC Standards</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> September 01, 2011 at 02:15</div>
+                            <div><strong>Message:</strong> #6809</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Kerry,<br>
+<div class="quote"><br>
+&gt; Do I still have to enter a Q and a frequency or does ticking the Model ATC100B box negate the necessity to specify Q and Frequency in the earlier menu boxes? &gt; &gt; If so, how should I obtain the Q?<br>
+</div><br>
+ As Dave says in the myVNA help:<br>
+&quot;The 4th step uses a high Q capacitor whose characteristics must be known to the program. This is set by entering the value of the capacitor, its Q at a given frequency, that frequency and the model to be applied. There are 3 models for now, fixed Q, an equation based on a high quality vacuum capacitor and one based on a porcelain ATC100B capacitor.&quot;<br>
+So using OSLC calibration with an LLC (Low-Loss Capacitor) depends on the capacitor manufacturer&#x27;s data for Q. That data is available for the ATC100B series capacitors as a function of frequency. Unfortunately the lowest frequency is quite high - above the 60 MHz max of the N2PK VNA. So the model must extrapolate the LLC Q down in frequency.<br>
+As with any extrapolation, it is best not to wander any further than one has to. So, extrapolated Q accuracy for the LLC at the lowest frequencies may suffer.<br>
+The model is basically a skin effect model and dielectric losses may dominate Q at very low frequencies, like less than 1 MHz, for certain dielectrics.<br>
+As I recall, Wes Hayward found a series of mica capacitors that are spec&#x27;d for Q lower than the 150 MHz (or so) minimum for the ATC capacitors.<br>
+The value of the LLC capacitance is mainly for user reference and not used in the myVNA calculations. Only Q at a spec&#x27;d frequency are used in the model to calculate its Q at other frequencies.<br>
+Let me know in a direct email if you are interested in more details about LLC Q and I can look up and forward some old private emails among Dave, me and probably others on this topic.<br>
+As is done in the HP/Agilent RFIV docs, I would recommend using using OSLC calibration with an LLC only when coupled with an RFIV test head.<br>
+<br>
+<div class="quote"><br>
+&gt; It seems to me that measuring the Q of a capacitor that will be used as a Q-standard is fraught with difficulty.<br>
+</div><br>
+ Yes, this would be analogous to the dog chasing its tail!<br>
+73, Paul N2PK</div>
+                    <div class="thread-nav"><a href="6808.html">&larr; Previous: Entering Data For LLC Standards</a><a href="6810.html">Next: Re: Entering Data For LLC Standards &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6808.html">
+                    <div class="message-subject">Entering Data For LLC Standards</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 31, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6809.html">
+                    <div class="message-subject">Re: Entering Data For LLC Standards</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 01, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6810.html">
+                    <div class="message-subject">Re: Entering Data For LLC Standards</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 01, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6811.html">
+                    <div class="message-subject">Re: Entering Data For LLC Standards</div>
+                    <div class="message-meta">
+                        <span class="author">Ron Skelton</span> - Sep 01, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

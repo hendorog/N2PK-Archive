@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: How to measure attenuation of choke on coax - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/06/index.html">June</a> <span>/</span> Message #4828
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: How to measure attenuation of choke on coax</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Jack Smith</div>
+                            <div><strong>Date:</strong> June 07, 2009 at 09:36</div>
+                            <div><strong>Message:</strong> #4828</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Paul:<br>
+Active antenna common mode chokes have different requirements<br>
+than the<br>
+run of the mill transmit chokes. I&#x27;ve not looked at transmit chokes and<br>
+have no observations to offer in that regard.<br>
+It&#x27;s somewhere between very difficult and impossible to define the<br>
+impedances involved with the active antenna noise coupling. Usually the<br>
+coax feed line is on the ground surface or buried a few inches for<br>
+mechanical safety. The noise sources couple into it from DC power<br>
+sources that use the coax to power the amplifier as well as to carry the<br>
+signal. They also couple into it from inductive and capacitive coupling<br>
+from switching power supplies, computer monitors, Ethernet, etc. The active antenna whip itself is high Z, depending on the frequency<br>
+500K ohms to a few Kohms. Hence even a relatively high impedance path<br>
+between the feedline coax and the whip rod antenna can result in<br>
+appreciable noise pickup.<br>
+The active antenna has a wide frequency range, 20 KHz - 30 MHz, so a<br>
+single type of ferrite generally won&#x27;t be suitable for the entire<br>
+frequency range.<br>
+I&#x27;ve found differences of 20 to 30 dB in noise pickup at the active<br>
+antenna depending on choke design, location, grounding, length of<br>
+feedline between choke and active antenna and probably the phase of the<br>
+moon.<br>
+None of these are particularly easy to characterize or model<br>
+unfortunately. So, it&#x27;s a mix of cut and try, and measurement and Z/loss<br>
+computation.<br>
+Jack K8ZOA<br>
+ Paul Kiciak wrote:<br>
+<div class="quote"><br>
+&gt; &gt; &gt; Hi Jack, &gt; &gt; &gt; The purpose of the common mode choke is to reduce the amount of noise &gt; &gt; that rides over the coax shield and is coupled into the antenna. &gt; &gt; That may be some people&#x27;s purpose but generally what I see that people &gt; are interested in reducing the common mode currents on the feedline &gt; that may distort the antenna&#x27;s radiation pattern and also to keep those &gt; RF currents out of the station equipment and avoid RF burns, feedback, &gt; and other undesirable effects. &gt; &gt; &gt;...I measure loss as well as Z in the set up. &gt; &gt; &gt;From your description, it sounds like you measure loss with some &gt; relatively &gt; low driving and load impedances like 50 ohms or so. &gt; &gt; The problem is that a real antenna system may not have has such low &gt; impedances &gt; for its common mode currents. Sometimes the impedances behind common &gt; mode currents in an antenna feedline where a choke might be placed can be &gt; thousands of ohms. &gt; &gt; So, without similar impedances in the end-use application and the test &gt; system, loss measurements serve little purpose and the measured complex &gt; impedance and a modeling program is then the more useful approach. &gt; &gt; --<br>
+&gt; 73, &gt; Paul, N2PK &gt; &gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a>  &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="4827.html">&larr; Previous: Re: How to measure attenuation of choke on coax</a><a href="4829.html">Next: Re: How to measure attenuation of choke on coax &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4824.html">
+                    <div class="message-subject">How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">paul_van_dam_pa7ul</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4825.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4826.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4827.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4828.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4829.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4830.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">paul_van_dam_pa7ul</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4837.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Jun 08, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

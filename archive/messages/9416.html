@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: open source 12-term VNA calibration library for review - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2018/index.html">2018</a> <span>/</span> <a href="../2018/05/index.html">May</a> <span>/</span> Message #9416
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: open source 12-term VNA calibration library for review</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Scott Guthridge</div>
+                            <div><strong>Date:</strong> May 21, 2018 at 20:46</div>
+                            <div><strong>Message:</strong> #9416</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :Shabaz,If you measure the S11 parameter for each port of the OSL on a known correctly calibrated VNA, then you can compensate for those errors by using the VNACAL_PER_FREQUENCY_REFERENCES flag and loading the three measured S11 vectors into vcs_reference_vector[ref_index][freq_index] where ref_index is 0, 1 and 2 (for each of the three references) and freq_index is 0..(number_of_frequencies - 1).  For that to work, you have to use the same frequency points in the measurement of the OSL and in the calibration of your VNA.But if you don&#x27;t know the errors in the OSL, I don&#x27;t know how you would be able to isolate them from errors in rest of the system.  In other words, if you assume your VNA is perfect  then you can create a model for the OSL that gives you ideal 1, -1 and 0 readings from the VNA.  But that model would attribute all of the error to the OSL and none to the rest of the system.  It&#x27;s unlikely that most of that error is really in the OSL.If you don&#x27;t have the luxury of a calibrated VNA to measure the OSL, then the next best thing is to get an OSL for which you do know the errors, or one that you can just assume is &quot;perfect enough&quot; to assume 1, -1 and 0 gamma values at all frequencies.  Most of the error in the system is probably in the directional coupler and leads and not so much in the OSL.By the way, it looks like you figured this out already, but for the benefit of others, I had a mistake in the instructions in my original message.  The &quot;tar&quot; command was missing the &quot;z&quot; flag for the compressed tar file.  It should be:    tar -xzvf libvnacal.tgz     cd libvnacal-0.0.0     make test     make plotFor &quot;make plot&quot; to work, you have to install the &quot;gnuplot&quot; package, if it&#x27;s not already installed on your system.And you asked about the documentation.  If you type: make libvnacal.pdf                            [groff package has to be installed]it will create a pdf file of the manual page.  UNIX manual pages are are a tricky thing -- they have to have enough introduction and be detailed enough that someone new to the package can learn how to use it (maybe after a few readings), but terse enough that the page makes a convenient reference guide for the experienced user.  I hope I&#x27;ve struck that balance well.  The bulk of the manual page is the example.c program copied into the EXAMPLES section.I need to made some additional documentation for this library, which I&#x27;ll probably do in web page form.  For example, if you have a VNA with only one detector, you can model that with a 1x2 calibration matrix (as opposed to the 2x1 matrix that fits the two-detector VNA).  The details here are probably not very obvious.  Thorough examples of how to approach different situations like this would make it clearer.Scott<br>
+<br>
+ From: &quot;Shabaz Yousaf shabaz_yousaf@... [N2PK-VNA]&quot;  To: Scott Guthridge <br>
+<br>
+; &quot;N2PK-VNA@yahoogroups.com&quot; <br>
+Sent: Monday, May 21, 2018 5:35 PM Subject: Re: [N2PK-VNA] open source 12-term VNA calibration library for review<br>
+<br>
+ <br>
+<br>
+Hi Scott,<br>
+ Thanks for the reply! I have a T-shaped OSL (as used by antenna installers apparently, they hang it around their necks), that looks like this: <a href="https://www.ebay.com/p/Anritsu-OSLN50LF-N-type-Male-OSL-Open-Short-Load-Calibration-Kit-4ghz/1921619593" target="_blank" rel="noopener">https://www.ebay.com/p/Anritsu-OSLN50LF-N-type-Male-OSL-Open-Short-Load-Calibration-Kit-4ghz/1921619593</a><br>
+ (It is not the one I have, it just looks similar). I&#x27;m guessing some of these do not come with a calibration file, because the antenna installers may just be using it for scalar network analysis (i.e. just antenna return<br>
+loss) with a tracking generator, directional coupler, and spectrum analyzer, instead of a VNA.<br>
+ On my VNA, I need a calibration file for the OSL device, so that the VNA is aware of the capacitance error of the open reference, and the excess inductance present on the short reference, since the open and short cannot<br>
+be perfectly real resistances. As I understand (this is not my core knowledge area so sadly I could be talking garbage : ) the VNA internally models the open and short using some defined formula which has 4 coefficients in femtofarads per GHz, per GHz squared,<br>
+cubed and so on, and similarly for the short, using pico Henries per GHz, squared, cubed, etc.<br>
+ Since I don&#x27;t have such a calibration file, I&#x27;ve entered values as guesses, and tweaked them to roughly get it right. The screenshot below shows the values that I use for my OSL. As you can see there, I&#x27;ve placed a value<br>
+of 11.5mm for the length of the open, and 21.3mm for the length of the short. To get those values I just (gently) shoved a thin soft wood splint into the N-connector on the OSL, and used it as a dip-stick to see how deep it went : ) and then marked it off<br>
+and measured it with a rule, and then subtracted a value (about 10mm I can&#x27;t recall) because the calibration plane location for an N-connector is supposed to be that far deep inside. For the C0.. etc values, I put guesses, based on what I saw on the Internet<br>
+for typical open references, and left the L0.. values at zero, because that seemed typical for short references. I was just wondering if your software could help me more closely determine the values I ought to be using. <br>
+ Many thanks,<br>
+ Shabaz.<br>
+<br>
+From: Scott Guthridge <br>
+<br>
+ Sent: 21 May 2018 23:33 To: shabaz_yousaf@... Subject: Re: [N2PK-VNA] open source 12-term VNA calibration library for review  <br>
+<br>
+Shabaz,<br>
+ Thank you for trying out the calibration library.  I&#x27;m happy to see interest in this.<br>
+ Can you explain more about the problem you have?  I understand an OSL to be an open-short-load<br>
+standard you can trust is correct.  Using that trusted standard, you can deduce the flaws in the VNA, directional coupler and cables in order to correct for them when measuring a device under test.<br>
+ With the four capacitances and inductances you mentioned, it sounds like you&#x27;re talking<br>
+about something different.  Could you explain the set up you have and what you&#x27;re trying to determine?<br>
+ Thank you, Scott<br>
+<br>
+ From: &quot;Shabaz Yousaf shabaz_yousaf@... [N2PK-VNA]&quot;  To: &quot;N2PK-VNA@yahoogroups.com&quot; <br>
+Sent: Monday, May 21, 2018 11:45 AM Subject: Re: [N2PK-VNA] open source 12-term VNA calibration library for review<br>
+<br>
+ <br>
+<br>
+ Hi Scott,<br>
+<br>
+ The software installed for me on Ubuntu, the only thing I needed to do beforehand was: su<br>
+apt-get update apt-get install gnuplot<br>
+<br>
+ and then I followed your instructions as a non-superuser.<br>
+<br>
+ I see the graphical output! Very cool.<br>
+<br>
+How do I use it? I couldn&#x27;t find an instruction file, maybe I missed it.  Is the example.out file the input, and example.vnacal is the output file? Also, would it work with other VNAs too?<br>
+Would it generate or iterate toward the coefficients that I need if I have a OSL but no calibration coefficients?<br>
+i.e. would it help me work out the open and short lengths, and the C0,C1,C2,C3 and L0,L1,L2,L3 coefficients respectively?<br>
+The reason I ask, is that I have an OSL, but it came with no coefficients : ( so I&#x27;ve had to guesstimate<br>
+and experimentally tweak the values, and of course it is quite hard and not accurate through this guesswork : (<br>
+ Many thanks,<br>
+ Shabaz.<br>
+<br>
+From: N2PK-VNA@yahoogroups.com  on behalf of Scott Guthridge pdx_scooter@... [N2PK-VNA]  Sent: 21 May 2018 08:58 To: N2PK-VNA@yahoogroups.com Subject: [N2PK-VNA] open source 12-term VNA calibration library for review  <br>
+ <br>
+<br>
+ I&#x27;ve posted code for an open source VNA calibration<br>
+library here: <a href="http://www.rompromity.net/SRC/libvnacal.tgz." target="_blank" rel="noopener">http://www.rompromity.net/SRC/libvnacal.tgz.</a>  The library provides a programmer&#x27;s API to calculate error terms from calibration measurements, save the resulting calibration to a file, then later load the calibration back from a file and use it<br>
+to correct VNA measurements.  Relatively soon, I plan to follow with a device library, calibration utility and measurement utility for the N2PK-VNA.<br>
+If I can enlist a few reviewers, I would greatly appreciate any feedback on the documentation, example program and/or source code.<br>
+To try it out on Linux, download the libvnacal.tgz file then run the commands below to unpack the source, run the built-in tests and run the example program.<br>
+    tar -xvf libvnacal.tgz     cd libvnacal-0.0.0     make test     make plot<br>
+ Windows developers: the library was created primarily for Linux, but it uses only a few Posix specific functions (e.g. strdup, mkdir, stat, etc.) -- it may compile on Windows.  If you have a Windows C compiler and would try compiling the code, I&#x27;d like to know<br>
+about any areas where compatibility is problematic.  I&#x27;ll try to fix any problems you report.  The library uses features from the C99 standard such as complex numbers, so you&#x27;ll need a C99 accepting compiler.  If you would like to get the source code in something<br>
+other than &quot;tgz&quot; format, let me know -- I can send a zip.<br>
+Thanks, Scott<br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+ #ygrps-yiv-1468331221</div>
+                    <div class="thread-nav"><a href="9415.html">&larr; Previous: Re: open source 12-term VNA calibration library fo</a><a href="9417.html">Next: Re: open source 12-term VNA calibration library fo &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9412.html">
+                    <div class="message-subject">open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Scott Guthridge</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9413.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9414.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9415.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9416.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Scott Guthridge</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9417.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9418.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9419.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9420.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 23, 2018
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Questions to the VNA design - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/12/index.html">December</a> <span>/</span> Message #3027
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Questions to the VNA design</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam Wetterlin</div>
+                            <div><strong>Date:</strong> December 21, 2007 at 08:57</div>
+                            <div><strong>Message:</strong> #3027</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Regarding &quot;correlated double sampling&quot;:<br>
+You may find the following document of some interest <a href="http://www.wetterlin.org/sam/QuadratureSampling.pdf" target="_blank" rel="noopener">http://www.wetterlin.org/sam/QuadratureSampling.pdf</a><br>
+I prepared it this summer to explore the idea of what I called Quadrature Sampling, and is conceptually similar to correlated double sampling.<br>
+My concept was to come up with a way for a simple micro controller to digitally measure the phase and magnitude of a low-IF signal (5 KHz in my design), without DSP chips or FFT or any of that. If the IF is a well-filtered single frequency (as in a VNA), taking samples at 90 degree intervals does the trick.<br>
+With a 16-bit ADC, this can easily be done to a 5KHz signal. For low level signals, my idea is to use a processor controlled 30db boost, rather than going to a slower 24-bit ADC.<br>
+The method also eliminates offset issues (in theory). Of course, with a 5KHz IF rather than zero IF, offset is less of an issue and arises only from the ADC itself. Also, the measurements take place faster at 5KHz, so there is less time for the offset to change.<br>
+ Of course, with zero IF you can&#x27;t actually quadrature the IF itself, but the concept of using quadrature phases on the RF is similar.<br>
+ Unfortunately, I have more ideas than time, and I have not yet tried it out. Got diverted into some software ideas.<br>
+Sam Wetterlin<br>
+ --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Ian, &gt;<br>
+<div class="quote"><br>
+&gt; With respect to 0/180 and 90/270 phase sampling now referred to as<br>
+&gt; &quot;correlated &gt; double sampling&quot;, as you say, several strategies are possible. &gt;<br>
+&gt;<br>
+&gt;... &quot;correlated double sampling&quot; ... We&#x27;re looking at this for VNA4win... &gt;<br>
+&gt; Glad to hear it! &gt;<br>
+&gt; Your idea of a single measurement for offset (at each frequency &gt; presumably?) is an interesting one too. There may be some resolution &gt; and other noise/drift issues to consider though. &gt;<br>
+&gt; I was considering that, if &quot;correlated double sampling&quot; works here, I would &gt; offer it as an option to the users of my programs since it will result &gt; in reduced scan rates for a minimal benefit to accuracy in some test &gt; scenarios. The user may want the fastest scan rates for DUT adjustments, &gt; for example, where accuracy is frequently secondary. &gt;<br>
+&gt; On the other hand, &quot;correlated double sampling&quot; may also offer significant &gt; improvements for saved calibrations - i.e. being able to use them much<br>
+&gt; longer. &gt;<br>
+&gt; &quot;Correlated double sampling&quot; also may offer some accuracy improvements for &gt; just powered-on VNAs. For example, I am currently building a version of &gt; Lawrence&#x27;s (VE7IT) dsPIC based standalone VNA and the prospect of improved &gt; accuracy from a cold start or even varying ambient temperature, as well as &gt; for PC based VNAs, is enticing. &gt;<br>
+&gt; It will also be interesting to see if &quot;correlated double sampling&quot; helps &gt; in some high Q component testing I have been looking at where relatively &gt; small calibration drifts have a significant effect on accuracy. &gt;<br>
+&gt; I will probably start with some simple experiments in my DDS program to &gt; determine the characteristics of &quot;correlated double sampling&quot; as applied &gt; to my VNA and then expand into my other programs, as time permits. &gt;<br>
+&gt; One aspect, that I was talking to Bill Carver about, is the fact that<br>
+&gt; averaging &gt; has never yielded the expected sqrt(N) improvement for (stationary) random &gt; noise. Averaging does yield improvements but not as good as sqrt(N), &gt; particularly for large N. See pg 14 of my Part 1 for a plot for N=1..10<br>
+&gt; where &gt; the improvement for N=10 is only 7 dB and it should be 10 dB for stationary &gt; noise. The deviation from ideal grows with N beyond 10. The curve may even &gt; turnover for really large N! &gt;<br>
+&gt; I have always suspected that this was due to the offset drift during the &gt; averaging interval - i.e. that the noise here isn&#x27;t a stationary process. &gt;<br>
+&gt; It will be interesting to see if averaging approaches sqrt(N) with &gt; &quot;correlated double sampling&quot;. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3026.html">&larr; Previous: unsubscribe</a><a href="3028.html">Next: Re: Questions to the VNA design &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3011.html">
+                    <div class="message-subject">Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3012.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3013.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3014.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3015.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3016.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3017.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3018.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3019.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">in3otd</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3020.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3021.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3022.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3023.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3024.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3025.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3026.html">
+                    <div class="message-subject">unsubscribe</div>
+                    <div class="message-meta">
+                        <span class="author">Gregg W6IZT</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3027.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3028.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3029.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3030.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8703.html">
+                    <div class="message-subject">unsubscribe</div>
+                    <div class="message-meta">
+                        <span class="author">Rusnak, Peter</span> - Mar 31, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

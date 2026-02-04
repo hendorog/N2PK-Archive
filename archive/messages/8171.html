@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring Doublet Imbalance - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/01/index.html">January</a> <span>/</span> Message #8171
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring Doublet Imbalance</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ole Moyer</div>
+                            <div><strong>Date:</strong> January 23, 2014 at 18:00</div>
+                            <div><strong>Message:</strong> #8171</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Dave, Please excuse my inexperience with scattering parameters.  <br>
+I understand rawscan(1) and rawscan(2) will return complex numbers for receiver channel 1 and receiver channel 2 of a dual channel N2PK VNA.  Do I understand this correctly? <br>
+The complex number returned will come from I and Q of each receiver, assuming that the receivers are using the DDS signal as a reference… right??<br>
+Does rawscan() return an array of complex numbers with one array element at each test frequency of the sweep? <br>
+Thanks your support.  I’m learning a lot playing with your software.<br>
+Ole MoyerAD7WQ<br>
+   <br>
+<br>
+ On Sunday, January 19, 2014 11:02 AM, KE9OA <br>
+<br>
+ wrote:<br>
+<br>
+  <br>
+<br>
+ Hi Paul,   I was able to figure out the fast ADC mods. Ivan&#x27;s<br>
+schematic uses the new reference designators for the additional components on<br>
+his schematic. The mods are easier than I thought. I can actually lift Pin 7 and put the low-pass cap<br>
+right from that pin and the ground pad underneath. This way, I don&#x27;t need to<br>
+bridge any wire from Pin 9-10 to this pin. I should be able to drill a couple of .040 holes in<br>
+the PCB to access the ground plane. This way, I can use small leaded 1000pF<br>
+low-pass caps for the analog inputs of the ADC. I notice that Pin 15 is the busy line. I plan to use a zero crossing detector and a dual<br>
+color LED. When the busy line is high the LED will be red; when it is low, the<br>
+LED will be yellow. You did a nice job on the design,<br>
+Paul. I should have things done this week. Ivan&#x27;s board<br>
+should be complete in a couple of weeks.<br>
+  Pete  KE9OA<br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+Paul Kiciak<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Sunday, January 19, 2014 10:03<br>
+<br>
+AM<br>
+ Subject: [N2PK-VNA] Re: Re: Measuring<br>
+<br>
+Doublet Imbalance<br>
+ Hi Jim,The VNA<br>
+<br>
+detectors will provide the 50 ohm termination forthe current transformers but you could add a<br>
+<br>
+couple matched50 ohm attenuators to get the<br>
+<br>
+ratio closer to unity.Re software, I quote G98KBB below<br>
+<br>
+in response to a similarquestion. I have not tried this myself.73,PaulN2PKDave, G8KBB wrote:<br>
+ If you look in the user guide you will find a section on user defined<br>
+<br>
+display functions<br>
+<br>
+As part of that you have access to raw scan data. This allows you to<br>
+<br>
+perform calculations on the values read (as complex values) from the ADC<br>
+<br>
+channels<br>
+<br>
+Here is an extract from the user manual<br>
+<br>
+&quot;<br>
+ From build 0.85<br>
+<br>
+it is possible also to access raw scan data – this is the complex ADC data<br>
+<br>
+before any processing is applied. Specifically this is before OSL or n-term<br>
+<br>
+corrections and is therefore a simple indication of the ADC voltages read. The<br>
+<br>
+data are accessed thus:<br>
+<br>
+           <br>
+<br>
+rawscan( index )<br>
+<br>
+where index is<br>
+<br>
+as follows:<br>
+<br>
+ Forward<br>
+<br>
+transmission<br>
+<br>
+Forward<br>
+<br>
+reflection<br>
+<br>
+Reverse<br>
+<br>
+transmission<br>
+<br>
+Reverse<br>
+<br>
+reflection<br>
+ &quot;<br>
+<br>
+Hence for example if you enter a function of<br>
+<br>
+&quot;rawscan(1) / rawscan(2)&quot; you will get a complex value of the ratio of the two<br>
+<br>
+channels<br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+ #ygrps-yiv-346996443</div>
+                    <div class="thread-nav"><a href="8170.html">&larr; Previous: Re: Measuring Doublet Imbalance</a><a href="8172.html">Next: A rookie question - why there is detector offset w &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8164.html">
+                    <div class="message-subject">Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8165.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8166.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8167.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8168.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8169.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8170.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">KE9OA</span> - Jan 19, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8171.html">
+                    <div class="message-subject">Re: Measuring Doublet Imbalance</div>
+                    <div class="message-meta">
+                        <span class="author">Ole Moyer</span> - Jan 23, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

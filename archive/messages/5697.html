@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Noisy 2nd detector - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/05/index.html">May</a> <span>/</span> Message #5697
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Noisy 2nd detector</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> May 15, 2010 at 11:49</div>
+                            <div><strong>Message:</strong> #5697</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Also, make sure the DC levels are as specified in the Detector schematics -<br>
+a significant deviation would indicate a problem.<br>
+To make sure the ADC speed is controlled properly, do this:<br>
+<br>
+ - goto VNA Hardware -&gt; Choose CDS/Harmonic mode, and select &quot;Basic<br>
+Mode&quot;. Close the dialog<br>
+<br>
+ - VNA Hardware -&gt; ADC Speed - set to 10<br>
+<br>
+ - open a calibration screen (either in Reflection or Transmission mode,<br>
+but must match your &quot;Transmission uses ADCx&quot; or &quot;Reflection uses ADCx&quot; ADC<br>
+selection) and note how fast the ADC readings are refreshed. Should be<br>
+several times per second. Now exit, change ADC Speed to 1, open the<br>
+Calibration screen again and check if refresh rate changed (should only be 1<br>
+per second or close to it).<br>
+If there was no difference in refresh rate,<br>
+you have problems with ADC chip<br>
+pin 7 (SDI). This may be caused by the pin or the trace being short<br>
+circuited to ground (to pin 8 most likely) , or the signal from the USB chip<br>
+not reaching the ADC (the corresponding USB chip pin is not soldered) To troubleshoot , go to Instrument Mode -&gt; Test Hardware I/O and do Toggle<br>
+ADC SDI, then check with a scope that pin 7 is toggling.<br>
+Regards, Ivan<br>
+<br>
+ ----- Original Message -----<br>
+From: &quot;Paul Kiciak&quot; <br>
+<br>
+ To:  Sent: Saturday, May 15, 2010 4:03 AM Subject: Re: [N2PK-VNA] Noisy 2nd detector<br>
+<div class="quote"><br>
+ &gt; Hi Paul, &gt; &gt; First things first, have you carefully checked all solder &gt; connections for bridges, opens, and intermittents? &gt; &gt; Re the ADC rate as Ivan asked, you might try changing the &gt; ADC rate to see if the noise floor changes in response. You &gt; will probably want to reduce the number of steps for this &gt; test. &gt; &gt; If the noise floor remains the same, then seems likely to me &gt; that the problem lies at the ADC inputs. &gt; &gt; Is the thru magnitude, as read on the myVNA unguided transmission &gt; CAL screen, about 1 V? &gt; &gt; --<br>
+&gt; 73, &gt; Paul, N2PK &gt; &gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5696.html">&larr; Previous: Re: Noisy 2nd detector</a><a href="5698.html">Next: Re: Noisy 2nd detector &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5687.html">
+                    <div class="message-subject">Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5688.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5689.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5690.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5691.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5692.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5693.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5694.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5695.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5696.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5697.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5698.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5699.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">paul_playford</span> - May 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5700.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5703.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5705.html">
+                    <div class="message-subject">Re: Noisy 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - May 19, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/03/index.html">March</a> <span>/</span> Message #6622
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> left@rogers.com</div>
+                            <div><strong>Date:</strong> March 22, 2011 at 11:25</div>
+                            <div><strong>Message:</strong> #6622</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Kurt, why do you keep saying about the &quot;through&quot;. The proper configuration of the  RF-IV board of myVNA in Reflection mode should not have that, it does not make sense. May I suggest you switch the VNA to the Reflection mode (versus S-parameter or Dual Detector transmission/reflection modes) and go from there.   Also do not know if you have tested that the RFIV board switches act properly.  I tested it with the DDS connected to the RFIV board Det Out generating a signal, then I change the common switch line from ground to +5V and monitor the signal on the lands where the transformers connect to the switches. Cant remember through if I temporary disconnect the transformers wires from the switches for this test. One should see the signal propagating properly to the end points as he changes voltage on the switch control line. The pictures that you posted make me think there might be too much leakage between the channels and/or that the switches may not fully engage.   Regards, Ivan<br>
+--- On Tue, 3/22/11, Kurt Poulsen  wrote: From: Kurt Poulsen Subject: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNATo: N2PK-VNA@yahoogroups.comDate: Tuesday, March 22, 2011, 3:00 PM<br>
+ <br>
+<br>
+ Hi Ivan The pictures are uploaded in the Photos folder under a folder named OZ7OU. The picture for the board is in the zip file <a href="http://www.hamcom.dk/N2PK_VNA_RF_I-V_Testhead/N2PK_VNA_RF_I-V_Testhead.zip" target="_blank" rel="noopener">http://www.hamcom.dk/N2PK_VNA_RF_I-V_Testhead/N2PK_VNA_RF_I-V_Testhead.zip</a><br>
+One thing which is different from yours is the static screen for the 1 winding I sensor where  you have used a Cu strip and I have used a small braid from a Teflon coax cable and threaded the wire inside the braid. AE1S had published that idea in his blog (<a href="http://blog.kotarak.net/2009/10/n2pk-vna-rf-iv-sensor-pcb.html" target="_blank" rel="noopener">http://blog.kotarak.net/2009/10/n2pk-vna-rf-iv-sensor-pcb.html</a> )which I found prior I found the pictures of you “way of doing it”. The braid is of course only soldered to ground in one side exactly on the spot you use for your Cu strip. I doubt that have any impact. Kind regards Kurt    <br>
+ Fra: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] På vegne af Ivan MakarovSendt: 22. marts 2011 14:15Til: N2PK-VNA@yahoogroups.comEmne: Re: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA    <br>
+<br>
+ Hi Kurt, have not reviewed the plots yet. Can you also post a picture of your RFIV board?Thks,Ivan----- Original Message ----- From: &quot;Kurt Poulsen&quot; To: Sent: Tuesday, March 22, 2011 2:56 AMSubject: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNAHi IvanFirst of all the PCB and the IC + Ferrite with wires are delivered by you.Due to the accident I had last year I first recently got is &quot;fabricated&quot;.Everything was set as you described (however in the setup there is anindication that ADC2 is used for Through<br>
+and it is switchline 0 and 1, but Iknow exactly what you mean and I use USB so I have no trouble that wayround.I did use basic mode and CDS mode improved the result at highest Q valuesand flattened the slope to some degree, but it is still a mystery why it hasthe drop in the region from 10 to 20 MHz. I have mentioned is used SMB PCBconnectors for my Open and Short loads that is wrong they are MCX and I havenow calculated the delays/inductance/capacitance and that gave some extraQ&#x27;s in the high end, but by comparing to measurements with the VNWA usingexactly the same 5 cm SMA/MCX test cable and SOL adaptors, for the coil testin question, the VNWA provides the most beautiful and straight line plot ofQ and Rs (Xs are of course a line as was it drawn by a ruler).I will upload to the N2PK-VNA picture folder the VNWA plot and the MyVNAplot, where I have stored the Basic trace and CDS the is &quot;live&quot;<br>
+trace. Inthe VNWA are stored in MEM1 and MEM 2 previous traces after renewedcalibrations for both traces and the repeatability is OK. These two tracesare plotted with calibrations before I entered the calibration delays forthe MCX Open (-18 pS=0.39pF) and Short (-14pS=0.36nH). Quite interesting tosee the impact of the optimum calibration.I will repeat to morrow the test on MyVNA using the standard bridge and seewhat happensKind regardsKurt de OZ7OUFra: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] På vegne afIvan MakarovSendt: 21. marts 2011 01:45Til: N2PK-VNA@yahoogroups.comEmne: Re: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNAKurt,if you use one of ny RF-IV boards, you should set the Sinle Detectoroperating mode under VNAHardware-&gt;Set RF-IV Configuration. You shouldspecify the detector number to which the RF-IV board is connected, SwitchLine 1 as the Single Detector Switch (unless you use Switch Line 2). I cantremember if it is Swith High for V or for I, but you can try both and see.My RF-IV boards based on Paul&#x27;s design that have single detector outputswitched between V and I, so the configuration must be set to singledetector mode.Also, I am assuming you enabled RF-IV in the Instrument Mode menu.RegardsIvan----- Original Message ----- From: &quot;Kurt&quot;<br>
+<div class="quote"><br>
+ &gt;To:  &gt;Sent: Sunday, March 20, 2011 7:48 PMSubject: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA&gt; Hi There&gt; I have not been able to get reliable mesurements for the RD I-V Testhead&gt; using MyVNA. I have measured the I and V characteristics with my DG8SAQ&gt; VNWA and it seem fully operational ( about 21-22dB flat att. from RF In to Testhead Out when DUT = 50 ohm) and&gt; a nice smooth resonance at about 8MHz for the V transformer when DUT<br>
+</div><br>
+=&gt; Open).&gt; However when calibration MyVNA I get a very &quot;wobbly trace&quot; with a dip at&gt; about 15MHz and Q values which is far to low from 30 to 60MHz until I&gt; changed the number of point from 200 to first 600 then to 100 later on (to&gt; speed it up), then the result went &quot;into the sky&quot; being almost twice the&gt; values above 30-60MHz. Measuring my testcoil on the HP (Boonton) 190-A and&gt; on the VNWA I get smooth running values for Q and Rs and the Q values&gt; matches pretty nicely.&gt; Using a 5 cm testcable beteeen DUT connector and the calibration kit&gt; (using a SMB kit) and subsequent measure the Coil at that calibration&gt; point has an impact and extending the Testcable to 20cm is just giving&gt; dramitic changes and a faulty calibration. These comments counts only for&gt; measuring the coil.&gt; Are there any hints about the MyVNA which I have overlooked I have tried<br>
+a&gt; lot during the last two days. Why does the MyVNA calibration routine as&gt; for a through calibration can that be avoided ?? It insist on either a&gt; dual scan or reflection/Through selection perseistently.&gt; Any comment from somebody which got it to work&gt; Kind regards&gt; Kurt de OZ7OU&gt;&gt;&gt;&gt; ------------------------------------&gt;&gt; Yahoo! Groups Links&gt;&gt;&gt;&gt;</div>
+                    <div class="thread-nav"><a href="6621.html">&larr; Previous: SV: [N2PK-VNA] Problems with the RF I-V Testhead a</a><a href="6623.html">Next: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhe &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6615.html">
+                    <div class="message-subject">Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt</span> - Mar 20, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6616.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 20, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6618.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6619.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6620.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6621.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6622.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6623.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6626.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Mar 24, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6627.html">
+                    <div class="message-subject">SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6628.html">
+                    <div class="message-subject">Re: SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6629.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6630.html">
+                    <div class="message-subject">Re: SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6634.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6635.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6636.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6637.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA [</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6640.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA [</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6641.html">
+                    <div class="message-subject">SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 27, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6642.html">
+                    <div class="message-subject">SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 27, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6643.html">
+                    <div class="message-subject">Re: SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 28, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

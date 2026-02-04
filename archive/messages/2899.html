@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: USB board pin assignments - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/10/index.html">October</a> <span>/</span> Message #2899
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: USB board pin assignments</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> October 24, 2007 at 17:13</div>
+                            <div><strong>Message:</strong> #2899</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob,<br>
+I looked into this a bit now:<br>
+<div class="quote"><br>
+ &gt; Want to confirm pinn assignments for USB interface board. &gt; Everything straight forward till USB pin 20. &gt; I&#x27;m using Ivan&#x27;s board with fast detectors. &gt; So pin 20 has no designation to DB25..<br>
+</div><br>
+ It does:<br>
+Dave&#x27;s doc shows it as:<br>
+&quot;USB FX2 Chip Description VNA Connector Connector pin pin Function VNA (10 pin) DB25 ---- -------- ----------- --------- ------------ --------- 20 PB0 PortB Bit0 ADC2 SCLK 1 1# 7<br>
+Pins with ‘#’ against them are the corresponding pins on a second 10 pin N2PK connector for the second detector.<br>
+My assignments at:<br>
+<br>
+say<br>
+DB25 Port Name VNA Line Name ----- ---------- ----------------- 7 D5 DET1 SCK 7 D5 DET2 SCK<br>
+So Dave&#x27;s doc appears to have a typo - &quot;ADC2 SCLK&quot; should be &quot;ADC SCLK&quot; or &quot;ADC1 and ADC2 SCLK&quot; - i.e. same for both - as he shows in the 10-pin assigments.<br>
+<div class="quote"><br>
+&gt; USB pin 26 VNA power detect 10k in series with +5V?<br>
+</div><br>
+ USB pin 26 is Port B Bit 6 (VNA power detect) and Dave says<br>
+&quot;Note that portB bit 6 is used to detect the 5V from the VNA. DO NOT CONNECT THIS DIRECTLY TO 5V- connect a 10k resistor in series between the pin and power.&quot;<br>
+In prior discussion here on this, I said that DB25 pin 13 would seem to be as good as any (see post #2136 and +/-). That DB25 assignment still sounds good to me.<br>
+The only problem is that this has never been tested.<br>
+Would you like to be the guinea pig for this one, Bob?<br>
+All you&#x27;d have to do is connect one of the VNA&#x27;s +5V&#x27;s thru a 10k resistor to DB25, pin 13. Since there are already ADC tests in most/all of the software, I would recommend using the DDS +5V. You could pick that up at your power board output. Then also wire USB pin 26 in your adapter box to its DB25 pin 13. Then test your adapter with VNA4WIN with USB enabled in its configuration file. And also test your VNA using the parallel port with one of my programs.<br>
+I wouldn&#x27;t expect any problems with any of the software, but...<br>
+The next step (for me and other software developers) would be to take advantage of this new parallel port pin assignment to detect powered VNA presence.<br>
+The other option, if you don&#x27;t want to do the above, is to wire USB pin 26 within your adapter box locally to +5V thru a 10k, which is what I did. You lose the VNA powered sense capability, of course, by doing this in USB apps.<br>
+Let me know if something still doesn&#x27;t look right to you here.<br>
+Maybe Dave will show up soon too and add to this.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2898.html">&larr; Previous: Re: USB board pin assignments</a><a href="2900.html">Next: Re: USB board pin assignments &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2897.html">
+                    <div class="message-subject">USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Ward</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2898.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2899.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2900.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2901.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Ward</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2902.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2903.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Ward</span> - Oct 24, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2904.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Len Nunn</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2905.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2906.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2907.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Len Nunn</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2908.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2911.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Ward</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2912.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Ward</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2913.html">
+                    <div class="message-subject">Re: USB board pin assignments</div>
+                    <div class="message-meta">
+                        <span class="author">Len Nunn</span> - Oct 25, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

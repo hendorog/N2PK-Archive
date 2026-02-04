@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Clock Oscillator - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/11/index.html">November</a> <span>/</span> Message #2935
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Clock Oscillator</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Jon Smarandache</div>
+                            <div><strong>Date:</strong> November 02, 2007 at 17:34</div>
+                            <div><strong>Message:</strong> #2935</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :Hi Paul,<br>
+Thanks for your kindly hints. I did not know you would be willing to change the clock<br>
+frequency; that supposes some little software adjustments, doesn&#x27;t it? Based on this &quot;new degree of freedom&quot; I found a Crystek oscillator, C33XX-156.250 MHz, 3.3V, 45 mA max, at least as good as the Connor Winfield&#x27;s one, in stock at www.mouser.com for $13.16 USD/1 pc, or less if bought in quantities of 25, 50, 100 or more. I attached specs and Mouser information. Please have a look. Only FYI, I attached also CCLD-033, an LVDS clock oscillator, because they supply a phase noise result to show how good their oscillator is. The equivalent rms jitter is 0.27 degree and that for Fo = 250 MHz.<br>
+Cheers,<br>
+Jon<br>
+<br>
+ --- Paul Kiciak <br>
+<br>
+ wrote:<br>
+<div class="quote"><br>
+ &gt; Hi Jon, &gt;<br>
+&gt;<br>
+&gt; We should consider the HCMOS dissipation as being &gt;<br>
+&gt; direct proportional to the frequency... &gt;<br>
+&gt; Right, but I will measure the actual power &gt; dissipation &gt; for the Connor Winfield 156.25 MHz XO, along with &gt; rise/fall times, ability to clock the AC74 and DDSs, &gt; etc. &gt;<br>
+&gt;<br>
+&gt; I do not know if your intention is to find a &gt; local &gt;<br>
+&gt; solution (patch) for the clock oscillator, or a &gt; new &gt;<br>
+&gt; revision including the PCB. &gt;<br>
+&gt; I am not looking for solutions that FORCE a new PCB &gt; but a new PCB, Ivan&#x27;s possibly but not mine, may be &gt; an option later if this works out. &gt;<br>
+&gt; I have no personal interest at this point in &gt; experimenting &gt; with PECL or LVDS XOs due to the very low output &gt; swings. &gt; Feel free to do so yourself with your VNA, if you &gt; like, &gt; and report your results to us here. &gt;<br>
+&gt; &gt; My question is: how do you compensate for those &gt; &gt; impairments or, more important, how do you keep &gt; the &gt; &gt; skew low between LPF1 (C170, L170, etc) and LPF2 &gt; &gt; (C180, L180, etc)? By calibration (removing the &gt; &gt; systematic error)? &gt;<br>
+&gt; Yes - read my Part 1 and other docs about VNA cal on &gt; the web. &gt;<br>
+&gt; &gt; Why do you cascade two DFF, U130A and U130B, for &gt; &gt; synchronization instead of only one ? To remove a &gt; &gt; possible jitter generated when CL up-edge may be &gt; close &gt; &gt; to the DATA edge? &gt;<br>
+&gt; Not exactly - it is to reduce the probability of a &gt; metastability &gt; problem since the DDS frequency update line from the &gt; PC is &gt; asynchronous with the VNA MO. Metastability can &gt; manifest itself &gt; in a latch or FF as an output level that hangs near &gt; threshold for &gt; an indeterminate length of time when the input &gt; timings are &gt; &#x27;just right&#x27;. The problem is that the two DDSs may &gt; interpret &gt; the hang differently resulting in loss of &gt; synchronization. For &gt; more, read pg 2 of my Part 2 and its reference [5]. &gt;<br>
+&gt; &gt; Where you aware abut that? &gt;<br>
+&gt; Yes, I was aware of the Omicron Bode 100 (and &gt; several others - for &gt; example, TAPR/TenTec, AIM4170, DG8SAQ). &gt;<br>
+&gt;<br>
+&gt; Please contact me if you think I could help with &gt; simulations or &gt;<br>
+&gt; anything else. &gt;<br>
+&gt; Thanks for the offer, Jon - will keep it in mind. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+__________________________________________________ Do You Yahoo!? Tired of spam?<br>
+Yahoo! Mail has the best spam protection around<br>
+<a href="http://mail.yahoo.com" target="_blank" rel="noopener">http://mail.yahoo.com</a></div>
+                    <div class="thread-nav"><a href="2934.html">&larr; Previous: Re: Need Fast VNA Software</a><a href="2936.html">Next: Re: Need Fast VNA Software &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2926.html">
+                    <div class="message-subject">Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Jon Smarandache</span> - Oct 31, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2927.html">
+                    <div class="message-subject">Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - Nov 01, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2928.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2929.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2930.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Jon Smarandache</span> - Nov 01, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2931.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2932.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Jon Smarandache</span> - Nov 01, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2933.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 02, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2934.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - Nov 02, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2935.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Jon Smarandache</span> - Nov 02, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2936.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 03, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2937.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 03, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2938.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 03, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2939.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 03, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2940.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Nov 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2941.html">
+                    <div class="message-subject">Re: Need Fast VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - Nov 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2942.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Ross Smith</span> - Nov 05, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2943.html">
+                    <div class="message-subject">Re: Clock Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 05, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2980.html">
+                    <div class="message-subject">Connor Winfield CWX823 CMOS XO as VNA Master Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 10, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2982.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823 CMOS XO as VNA Master Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 11, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2983.html">
+                    <div class="message-subject">Re: Connor Winfield CWX823 CMOS XO as VNA Master Oscillator</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 11, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

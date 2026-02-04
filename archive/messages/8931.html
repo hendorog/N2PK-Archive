@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RF-IV kits are available again - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2015/index.html">2015</a> <span>/</span> <a href="../2015/12/index.html">December</a> <span>/</span> Message #8931
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RF-IV kits are available again</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Dr. David Kirkby (Kirkby Microwave Ltd)</div>
+                            <div><strong>Date:</strong> December 13, 2015 at 12:51</div>
+                            <div><strong>Message:</strong> #8931</div>
+                        </div>
+                    </div>
+                    <div class="message-body">On 13 December 2015 at 03:53, Shabaz Yousaf shabaz_yousaf@... [N2PK-VNA]  wrote:<br>
+ <br>
+<br>
+  <br>
+<br>
+Hi David,Hi Shabaz.  Maybe I can contribute after all - I have a RF-IV board (just posted the photos onto the google group site) which you&#x27;re welcome to try outif it helps.I actually don&#x27;t live far away from you and happy to post it out to you if you like, for a month or however long you need.  Yes, that would be interesting.  But let me build my own RF-IV unit first, as I&#x27;d like to compare against something else. I&#x27;ve only done basic tests on it, it appears working (well, I merely ran a OSL cal, and then confirmed I got what I roughly expected by trying a 10 ohm, and 1kohm resistor, and in both cases it gave expected results. How do you connect the DUT? This seems an issue to me, that needs to be addressed, as clearly you need to connect the DUT in a similar way to how you perform the calibration, so are I think looking at looking calibration devices very similar to what I&#x27;ve got a Keysight 16047A <a href="http://www.keysight.com/en/pd-1000000477%3Aepsg%3Apro-pn-16047A/test-fixture-axial-and-radial?cc=US&amp;lc=engwhich" target="_blank" rel="noopener">http://www.keysight.com/en/pd-1000000477%3Aepsg%3Apro-pn-16047A/test-fixture-axial-and-radial?cc=US&amp;lc=engwhich</a> indecently was cheaper to buy new than an old incomplete HP one from eBay. That&#x27;s good for axial or radial components, but designed for a 4-wire LCR meter, so very different from an RF-IV device. It is only designed for use to 13 MHz. I also have an HP 16034E <a href="http://www.keysight.com/en/pd-1000000045%3Aepsg%3Apro-pn-16034E/test-fixture-smd-components?cc=US&amp;lc=engwhich" target="_blank" rel="noopener">http://www.keysight.com/en/pd-1000000045%3Aepsg%3Apro-pn-16034E/test-fixture-smd-components?cc=US&amp;lc=engwhich</a> I bought used at a very modest cose. That is designed for use to 45 MHz. But again designed for 4-wire connections. It seems to me that one needs something like the above devices to hold one&#x27;s DUT, otherwise it must be quite tricky. with a somewhat roundtable way, so units could in fact be connect to an APC7 connector, which could be be connected to SMA. But there are then great long leads. I&#x27;m interested what people use to hold components with an RF-IV head. For the power and switching signal, I wired it to a RJ45 socket (I built my VNA with a RJ45 socket too, so I can use a standard network cable to connectthe VNA to the RF-IV board) so in your case any network cable can have its end chopped off and wired up as desired.If you don&#x27;t mind, I&#x27;d rather you cut the cable and labeled them. I would be most worried I&#x27;d wired it wrong, and do it damage. I&#x27;m not particularly familiar with the pin numbering of RJ45, and would be quite concerned I could just make a mistake and damage your unit. I had a look in the manual for my 8753. There is a digital output, which I think can be programmed to switch the switch.   If you do want to try it out, let me know and I&#x27;ll get it posted during the week.Thanks,Shabaz.To: N2PK-VNA@yahoogroups.comFrom: N2PK-VNA@yahoogroups.comDate: Sat, 12 Dec 2015 11:51:44 +0000Subject: RE: [N2PK-VNA] RF-IV kits are available again<br>
+<br>
+ <br>
+<br>
+On 12 Dec 2015 01:51, &quot;Shabaz Yousaf shabaz_yousaf@... [N2PK-VNA]&quot;  wrote: &gt; &gt; Hi, &gt; &gt; Long-time lurker here, I enjoy learning from everyone&#x27;s experience, .... &gt; Formats vary - I think some vendor datasheets are unethical for example. Doesn&#x27;t mean they are &gt; evil or bad, just I would do it different. Some items I see on eBay have obviously exaggerated specifications. Antenna gain figures is a common example. &gt; I too value Ivan&#x27;s work, without it I wouldn&#x27;t have a VNA that worked first time it was powered up! Ivan clearly has contributed a lot. I&#x27;m certainly considering buying one of his RF-IV heads, to try to get it to work with my 8753. At the cost, if I can&#x27;t get it to work,  it is not much money lost. I will see if the 8753 has a logic output.  I think there&#x27;s a logic output which gets set high/low if a DUT meets the limits one defines.  I expect one could program the limit lines in such a way that the output toggles high or low.<br>
+<div class="quote"><br>
+&gt; Dr. David K is also providing interesting information - it serves as a good reminder to me to be careful of &#x27;typical&#x27; &gt; in any device specs. And he spent time analysing using his equipment so he has gone to some effort too. There doesn&#x27;t seem to be any standard by which specifications are &quot;typical&quot;.  I have seen it stated in several Agilent data sheets for instruments that a &quot;typical&quot; specification is one which is not guaranteed,  but which 80% of instruments meet. Personally, if pressed for it,   I would *probably* consider &quot;typical&quot; as the median value. So half of the devices are better than a typical value and half are worst.  An equally valid argument could be made for the mean. If I took 100 loads and averaged the return loss at each frequency that would not seem a bad way to come up with a typical return loss curve to me. Care would be needed not to fall into the trap of thinking the average of 20 dB and 40 dB is 30 dB. One should convert to absolute powers (take the anti log) then average,  then convert back to dB form, so average would be around 21 dB - I can&#x27;t be bothered to work out the numbers,  but you can see what I am getting at. I just happen to know after a discussion with a Minicircuits representative who visited me a few months back that &quot;typical&quot; for Minicircuits is measurements made of one randomly chosen device off the production line. To both the rep and myself that was a bit odd, but that is apparently what &quot;typical&quot; is. So some care is needed to interpret &quot;typical&quot;. I prefer guaranteed specifications. Often I hand select devices,  so although the manufacturer does not claim they meet a particular specification,  I satisfy myself they do. Dr David Kirkby Managing Director Kirkby Microwave Ltd Registered office: Stokes Hall Lodge, Burnham Rd, Chelmsford, Essex, CM3 6DT, United Kingdom Registered in England and Wales as company number 08914892 <a href="http://www.kirkbymicrowave.co.uk/" target="_blank" rel="noopener">http://www.kirkbymicrowave.co.uk/</a> Tel 07910 441670 / +44 7910 441670 (0900-2100 GMT)<br>
+</div></div>
+                    <div class="thread-nav"><a href="8930.html">&larr; Previous: Re: RF-IV questions / thoughts.</a><a href="8932.html">Next: Re: RF-IV kits are available again &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8899.html">
+                    <div class="message-subject">RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 08, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8900.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 08, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8901.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8902.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8903.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Claudio Girardi</span> - Dec 10, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8904.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 10, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8905.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 10, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8906.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 10, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8907.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 10, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8908.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8909.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8911.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8914.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8915.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8917.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8918.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Dec 11, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8921.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 12, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8923.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 12, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8926.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Dec 12, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8931.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8932.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8933.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 13, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9154.html">
+                    <div class="message-subject">RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 21, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9155.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9156.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Dec 26, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9157.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 26, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9158.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 26, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9159.html">
+                    <div class="message-subject">Re: RF-IV kits are available again</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 26, 2016
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

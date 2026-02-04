@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talking to the VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/01/index.html">January</a> <span>/</span> Message #3147
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Talking to the VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Gerard</div>
+                            <div><strong>Date:</strong> January 27, 2008 at 14:45</div>
+                            <div><strong>Message:</strong> #3147</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All.<br>
+I have just about finished my dual detector VNA and was going through<br>
+the software setup on my PC in preperation for the big test<br>
+tomorrow...<br>
+I also had issues getting Dosbox to talk to the parallel port. I<br>
+tried to use Direct-IO but it did not appear to assist with Dosbox.<br>
+I then did some research on the Dosbox forums and had success using a<br>
+patched version of Dosbox and the Porttalk program as mentioned in<br>
+the following forum post:<br>
+------------------------------------------------------------------- Update: Allow nonstandard I/O port addresses which are used by PCI<br>
+addon cards, fix dosbox.conf comments.<br>
+Parallel port access through Dosbox. Emulates I/O-Access, BIOS<br>
+access, DOS API access, DOS file (lptx) access. Interrupt is not<br>
+supported.<br>
+ Supported operating systems: Win9x, NT, Win2000, XP32, Vista32<br>
+ First you need to install the PortTalk driver from<br>
+<a href="http://www.beyondlogic.org/porttalk/porttalk.htm," target="_blank" rel="noopener">http://www.beyondlogic.org/porttalk/porttalk.htm,</a> then set<br>
+parallel1=reallpt like in the example dosbox.conf.<br>
+If you use a parallel port different from the standard LPT1 built on<br>
+mainboards, you need to specify the port&#x27;s base address. This can be<br>
+looked up in the Windows device manager.<br>
+Entering a wrong I/O port address can mess up your system, so<br>
+doublecheck what you write there.<br>
+-------------------------------------------------------------------<br>
+The patched version of Dosbox can be found at:<br>
+<a href="http://home.arcor.de/h-a-l-9000/dosbox_files/directlpt7_exe.zip" target="_blank" rel="noopener">http://home.arcor.de/h-a-l-9000/dosbox_files/directlpt7_exe.zip</a><br>
+I first installed the standard version of Dosbox, then unzipped the<br>
+above file and copied the dosbox.exe and dosbox.conf to my dosbox<br>
+install directory.<br>
+I then ran the registry update that came with porttalk to install the<br>
+porttalk.sys driver information in the directory.<br>
+I then ran allowio.exe (from the porttalk download) with the<br>
+following command:<br>
+allowio 0x378 0x379 0x37a 0x37b 0x37c 0x37d 0x37e 0x37f dosbox.exe<br>
+This loads the porttalk driver and allows dosbox access.<br>
+I then<br>
+started dosbox and ran the parport program and all worked! I then<br>
+went to bed (it was well after midnight).<br>
+Hope this helps.<br>
+PS. Paul, do you have any later software for the dual detector board?<br>
+Regards<br>
+Gerard.<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;dm4sie&quot;  wrote: &gt; &gt; Hi Gopi and Steve, &gt;<br>
+<div class="quote"><br>
+&gt; I found the following link<br>
+&gt; <a href="http://home.arcor.de/h-a-l-9000/" target="_blank" rel="noopener">http://home.arcor.de/h-a-l-9000/</a> &gt; but do not have the time to test it. &gt; It looks like that through a special patch access to the parallel &gt; printer port in a DosBox is possible. &gt; 73, Eric &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3146.html">&larr; Previous: Various n2pk s/w programs - OSL lenght limitations</a><a href="3148.html">Next: Re: RF and LO filter specs &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3121.html">
+                    <div class="message-subject">Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Y.Gopikrishna</span> - Jan 24, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3122.html">
+                    <div class="message-subject">Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 24, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3123.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Y.Gopikrishna</span> - Jan 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3135.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Jan 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3136.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3137.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Y.Gopikrishna</span> - Jan 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3138.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3139.html">
+                    <div class="message-subject">Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3140.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3147.html">
+                    <div class="message-subject">Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Gerard</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3150.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3155.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Jan 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3156.html">
+                    <div class="message-subject">Re: Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3157.html">
+                    <div class="message-subject">Talking to the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Gerard</span> - Jan 28, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extending CDS - &quot;Harmonic Suppression&quot; - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3452
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Extending CDS - &quot;Harmonic Suppression&quot;</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 05, 2008 at 12:11</div>
+                            <div><strong>Message:</strong> #3452</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I was going to wait until I did more simulations of a new VNA technique in MathCAD, but the work I have done so far suggests that this technique is going to work. I&#x27;m so excited about its prospects, I couldn&#x27;t wait to &quot;spill the beans&quot;!<br>
+CDS, as applied to the N2PK VNA, turns out to be a subset of a more general concept. I have not decided yet whether I would call the more general concept &quot;Harmonic Suppression&quot; or &quot;Fundamental Extraction.&quot; At its core, it is simply an application of Fourier series to a periodic sampled phase waveform.<br>
+As background, recently I have been working on a DDS anti-alias filter re-design that reduces insertion loss and increases return loss between 50 and 60 MHz while also effectively reducing the VNA detector response to DDS spurii in that same frequency range.<br>
+This possibility was suggested in some interesting work performed by Dietmar, DL2BZE.<br>
+In the course of my work, I wanted to measure the spurii amplitudes and also correlate that to the detector response.<br>
+It turns out that the biggest spurii are harmonics of the desired DDS output offset in frequency by plus or minus the DDS clock frequency - for example, (Fclk-2*F) and (3*F-Fclk).<br>
+This is similar to harmonic mixing as I documented in my Part 1 PDF at my website and also the &quot;ghost passbands&quot; here:<br>
+<br>
+In both cases, the amplitudes of the harmonics and the spurii could be measured using a spectrum analyzer.<br>
+But it also occurred to me that they could also be measured using the VNA detector using more than four, equally-spaced, phase samples since the all of these higher order terms are synchronous with the fundamental.<br>
+Using my DDS program (without CDS), I configured a test case that would have significant DDS spirii at 60 MHz and manually collected 32 phase samples in 11.25 degree increments over 0-348.75 deg.<br>
+This test case measures the insertion loss at 60 MHz of a low-pass filter which has a cut-off at approx. 40 MHz. So, the DDS spurii present at my original anti-alias RF DDS filter output at 28 and 32 MHz pass thru the low-pass filter essentially unattenuated.<br>
+Then I supplied this data to a MathCAD FFT that solved for each of the Fourier terms, in this case, ranging over N=0,1,,,,15 where the N=0 term is the detector DC offset, N=1 is the fundamental, N=2 is the 2nd harmonic, and so on.<br>
+For my test case, only the N=0 to N=3 terms were significant and N=4 to N=15 were much smaller:<br>
+ N pk,uV -- -----<br>
+0 350.8 (DC)<br>
+1<br>
+ 9.7<br>
+2<br>
+38.8<br>
+3<br>
+53.8<br>
+Note here that the fundamental term is much smaller than the 2nd and third harmonics. Note also that the CDS computed value for this test case ranges from 45 to 64 uV pk depending on the entry phase vs 9.7 uV for the fundamental component. Clearly the N=2 and N=3 terms are causing significant error here - on the order of 15 dB error.<br>
+The fit of the FFT series to measured data was remarkably good and mainly limited, I think, by the time needed for manual data collection.<br>
+Then I had the &quot;Eureka!&quot; and observed that, if that much works, why couldn&#x27;t I compensate in VNA software: take more samples, perform an FFT, extract the N=1 term, and use ONLY the N=1 term for further data processing.<br>
+But 32 phase samples will be 8X slower than CDS and generally not needed given the DDS harmonic and spurii content. So then I considered using fewer samples. All cases must be an integer power of 2 - i.e. M=2,4,8,16,32. There will (M/2) unique terms, and the highest term will be Nmax=(M/2)-1.<br>
+By extracting and using only the N=1 term in VNA data computations, errors due to the other terms will be reduced or suppressed. But if there are harmonics with significant amplitudes present that are higher than Nmax, their errors will not be suppressed, as seen in the numeric example above with CDS.<br>
+Here is a &quot;suppression table&quot; using such a measurement technique:<br>
+<br>
+ Harmonic # M<br>
+<br>
+Suppressed<br>
+Comments ---<br>
+----------<br>
+----------------------------------- 2<br>
+<br>
+None<br>
+<br>
+Needs a separate offset measurement 4<br>
+<br>
+0<br>
+<br>
+ CDS - only suppresses the DC offset 8<br>
+<br>
+0,2,3 16<br>
+<br>
+ 0,2-7 32<br>
+<br>
+0,2-15<br>
+For example, reducing M from 32 in the example above to M=8 results in a 0.55 dB difference in the fundamental component:<br>
+ N pk,uV -- -----<br>
+0 350.4 (DC)<br>
+1<br>
+ 9.1<br>
+2<br>
+38.8<br>
+3<br>
+52.9<br>
+So far, my experiments on DDS spurii suggest that only the 2nd and 3rd harmonics have significant amplitude, so M=8 (2x slower than CDS) would suffice for those cases. But it&#x27;s possible that &quot;ghost passbands&quot; in harmonic mixing might be visible for all odd harmonics up to the 7th. In that case, M=16 (4x slower than CDS) would be needed. At the moment, I don&#x27;t see a need for M=32 (8x slower than CDS) but that may show up later, particularly if active components are introduced that have larger harmonic amplitudes than the DDS.<br>
+As noted at the start, CDS is simply a subset of this more general concept using FFT. But CDS only suppresses the DC offset term. M=2 can also suppresses the DC offset but requires another measurement, separated in time, that makes it more susceptible to drift. This is done using the the &quot;Open Detector&quot; calibration step. CDS takes all four phase samples in a short time interval which makes it much less susceptible to drift.<br>
+ In &quot;Harmonic Suppression&quot;, all phase samples would be collected in a short time interval, so the effects of drift would still be minimized.<br>
+After I described this concept to my friend, Wayne, he observed that the FFT computations could be greatly simplified by ONLY computing the N=1 term. Wayne will be generating a MathCAD algorithm to do so. We will be meeting next week and can model various test cases that are representative of VNA usage at that time.<br>
+While calculating only the fundamental term for conventional VNA usage is typical and efficient, this concept may also spawn new applications for the VNA where the harmonic amplitudes would be useful.<br>
+For example, let&#x27;s say the user wants to know the harmonic distortion of a particular DUT as a function of frequency. For these applications, the complete and most efficient full implementation of the FFT algorithm would be desirable.<br>
+I think this concept may also be useful to Ivan, VE3IVM, in his VNA spectrum analyzer program where harmonic mixing has been a problem.<br>
+Since all of these harmonics are typically (but not always) low amplitude, average will also improve accuracy.<br>
+While this concept started with DDS harmonics and spurii, it can be also used to correct for harmonic generation and errors due to other components ANYWHERE in overall the test system, including the DUT.<br>
+I have seen anomalous deviations from expected test results and have wondered whether harmonics would account for the deviations. Much of this has been reflection measurements with relatively large signals - low frequencies, high Q component measurements, and transmission line measurements. This will be my chance to find out.<br>
+My plan is to first implement &quot;Harmonic Suppression&quot; (HS) (or FE) in my latest TrRG program which is basically the website TRANS program, but updated for fast detectors and CDS, and put that out for beta test.<br>
+In summary, &quot;Harmonic Suppression&quot; or &quot;Fundamental Extraction&quot; or even just &quot;Harmonic Analysis&quot;, as applied to the N2PK VNA, seems to offer the prospect of eliminating most, if not all, of the negative features of direct conversion while potentially adding new function as well.<br>
+We&#x27;ll see!<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3451.html">&larr; Previous: Re: New version of myVNA software (v0-22)</a><a href="3453.html">Next: Vista Software? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3452.html">
+                    <div class="message-subject">Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 05, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3455.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3457.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3459.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3460.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3461.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3462.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3463.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3497.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 21, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

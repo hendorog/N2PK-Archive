@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Low Pass Filter Measurements and Questions - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/04/index.html">April</a> <span>/</span> Message #455
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Low Pass Filter Measurements and Questions</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> w0lwa</div>
+                            <div><strong>Date:</strong> April 20, 2005 at 15:14</div>
+                            <div><strong>Message:</strong> #455</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi<br>
+I posted two pictures of a Low Pass Filter.<br>
+<br>
+Look at the first picture.<br>
+This is the filter I made years ago and set up with a dipper. I&#x27;ve used it with various transmitters for years. It looks like it came right out exactly as designed, right?<br>
+Certainly the dips are right where I wanted them. I didn&#x27;t think I could do it that closely since I had no receiver that would tune to those frequencies.<br>
+But TV uses 60MHz up, so attenuation is important at the higher frequencies.<br>
+Look at the second picture.<br>
+Maybe not so good.<br>
+See the little dip in the pictures just below 60MHz? I can&#x27;t find it with a power meter connected to the output (using the DDS RF out into the filter).<br>
+I must gather data a second way (point by point) with a different oscillator and the power meter to see what really is happening from 50 to 100MHz.<br>
+For now my questions are:<br>
+what is the VNA doing and does the issue extend below 60MHz?<br>
+I built the Hayward RF Power Meter from the June 2001 QST. (There is one with bells and whistles in QEX a year later. After you have all the parts the Hayward model is a one evening project.)<br>
+The power meter and the DDS RF out don&#x27;t find the dip at 58MHz.<br>
+<br>
+(It dawned on me last night that I should connect the power meter to the bridge and see what its input looks like over the VNA range.<br>
+I haven&#x27;t done that yet.)<br>
+Using the DDS RF out and the power meter I see the output of the filter rising and leveling off between 50 and 100MHz. The output of the DDS is dropping in the same range.<br>
+I also know that the DDS is doing a much worse job on sine waves so the signal is getting trashy though I don&#x27;t have a scope to look at it.<br>
+ There are probably a lot more spurs too.<br>
+In the second picture, between 60 and 100 MHz,<br>
+there seem to be two mirror images of the curve (due to aliasing? which aliases?)<br>
+I put in a 20db attenuator in the LO line (my attenuator connecting method is a kludge so it is really approximate. I promise to make better attenuators soon).<br>
+The big hump is still there but the side bumps are much less prominent<br>
+Are there simple explanations?<br>
+At the upper frequencies the two filters on the DDS are shifting the phase quite a bit.<br>
+There are other components in the circuit shifting the phase.<br>
+This might affect the accuracy with which the magnitude and angle can be found in computations.<br>
+<br>
+At the top end of the range of the VNA are there better ways to measure huge attenuation than just by transmission?<br>
+<br>
+thanks tom .</div>
+                    <div class="thread-nav"><a href="454.html">&larr; Previous: Re: Question about Past Posts:  Perl Script</a><a href="456.html">Next: Re: Low Pass Filter Measurements and Questions &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="455.html">
+                    <div class="message-subject">Low Pass Filter Measurements and Questions</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Apr 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="456.html">
+                    <div class="message-subject">Re: Low Pass Filter Measurements and Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="460.html">
+                    <div class="message-subject">Re: Low Pass Filter Measurements and Questions</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Apr 21, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

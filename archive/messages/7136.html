@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADC overflow - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/02/index.html">February</a> <span>/</span> Message #7136
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>ADC overflow</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> suzuki_masaya</div>
+                            <div><strong>Date:</strong> February 08, 2012 at 18:41</div>
+                            <div><strong>Message:</strong> #7136</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul, After the last post, I repeated &#x27;calibration&#x27; and &#x27;measurement&#x27; several times. Sometimes it worked and other times not. Very sporadic.<br>
+1) I checked the RL of DDS out and DET in.<br>
+<br>
+DDS out; best<br>
+55.446 dB @3.95MHz<br>
+<br>
+ worst<br>
+1.102dB @60MHz<br>
+<br>
+ DET in;<br>
+best<br>
+32.772dB @4.25MHz<br>
+<br>
+ worst 17.634dB @60MHz<br>
+<br>
+ Are these figures within the allowance?<br>
+2) When I checked with gnat, overflow occurred between 2MHz and 15Mhz.<br>
+<br>
+I did the unguided THROUGH calibration with different starting frequencies.<br>
+<br>
+ @1MHz<br>
+<br>
+ 1.0534V<br>
+ 179.9deg stable<br>
+<br>
+@2MHz<br>
+<br>
+ 1.0538V<br>
+ 178.6deg stable<br>
+<br>
+@5MHz<br>
+<br>
+ 1.0428V<br>
+ 175.5deg stable<br>
+<br>
+@10MHz<br>
+<br>
+1.0225V<br>
+ 169.2deg a while later changed to 1.25V<br>
+0deg<br>
+<br>
+@15MHz<br>
+<br>
+1.25V<br>
+<br>
+ 0deg<br>
+<br>
+@20MHz<br>
+<br>
+1.25V<br>
+<br>
+ 0deg<br>
+<br>
+@25MHz<br>
+<br>
+1.41V<br>
+<br>
+134.5deg very strange; with this voltage, no overflow message<br>
+<br>
+@30MHz<br>
+<br>
+1.44V<br>
+<br>
+122.6deg ditto<br>
+Another strange phenomenon is;<br>
+Once overflow occurs even at 1MHz overflow is reported. To resume, I have to turn off the unit and/or restart myVNA. Does this indicate that a kind of oscillation is occurring somewhere?<br>
+<br>
+ Masaya Suzuki</div>
+                    <div class="thread-nav"><a href="7135.html">&larr; Previous: Re: ADC overflow</a><a href="7137.html">Next: Re: ADC overflow &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7061.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Jan 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7067.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7068.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Jan 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7069.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7070.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7071.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7072.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Jan 30, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7073.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 30, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7074.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 30, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7075.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Jan 30, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7076.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 30, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7088.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7089.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7092.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7123.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7128.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 07, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7131.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7132.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7133.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7134.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7135.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7136.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7137.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7138.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7139.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7140.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7141.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 09, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7145.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 09, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7146.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 09, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7148.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 09, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7149.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 09, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7150.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7151.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7153.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7154.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7155.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7156.html">
+                    <div class="message-subject">Re: ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7157.html">
+                    <div class="message-subject">ADC overflow</div>
+                    <div class="message-meta">
+                        <span class="author">suzuki_masaya</span> - Feb 10, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Receiver Buffer Amp - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/02/index.html">February</a> <span>/</span> Message #174
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Receiver Buffer Amp</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> February 06, 2005 at 03:55</div>
+                            <div><strong>Message:</strong> #174</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Tom,<br>
+<div class="quote"><br>
+ &gt; I suspect you chose the INA02186 for broadband linearity &gt; and low noise plus a solid 20db gain. &gt; &gt; How critical is a really low noise figure for the &gt; phase measurements of the VNA?<br>
+</div><br>
+Analog has some &gt; interesting devices that might substitute.<br>
+They &gt; are supposed to be very linear to 100MHZ.<br>
+But &gt; the NF is more like 4db or 5db.<br>
+ Noise figure around 4-5 dB and maybe even as high as 10 dB shouldn&#x27;t be much of a problem - for amplitude anyway. I confess to not usually looking that closely at phase when I infrequently use the INA-02186 amp.<br>
+Phase is admittedly more critical re noise than amplitude, but even there I&#x27;d expect other limitations to typically dominate.<br>
+The INA-02186 was chosen for the optional VNA detector pre-amp (Fig 15, Part 2) primarily for its 31 dB gain which made it amenable to putting a 10 dB pad in front of it to keep the impedance seen by a<br>
+tranmission DUT closer to 50 ohms and still have 20+ dB overall gain. With the 10 dB, the pre-amp has an input return loss<br>
+The INA-02186 super low (for these MMIC critters) 2 dB noise figure was nice but not really needed and is largely masked by the 10 dB pad. The overall pre-amp noise figure is 12 dB and going to 14-15 dB with an alternatiev part shouldn&#x27;t generally be a problem.<br>
+One other attractive and very desirable feature of the INA-02186 is that if it is advertently or otherwise overdriven at its input, its square-wave limited output at 2Vpp will not damage the VNA detector.<br>
+I would definitely recommend that any alternative pre-amp design include this feature. I have never tested the VNA detector to quantify its imput damage level, but something in the 2-4 Vpp max should be OK.<br>
+As you say, for input levels well below compression its linearity was a consideration too, but even there the pre-amp has to be carefully applied to avoid undesired harmonic mixing that can result in what I call &#x27;ghost&#x27; passbands during some filter measurements, when measured over a wide frequency range.<br>
+As has been noted, unfortunately the INA-02186 is no longer being offered by HP/Agilent.<br>
+I&#x27;m sure that alternative or substitute parts can be found and suitable designs done around them, but all I have time for, at this point, is to provide general guidance to others that may want to pursue this.<br>
+I&#x27;m also in contact with my original supplier of the INA-02186. He no longer has them either, but he may again run across some and may also have some other options. I&#x27;ll let you know more when I know more.<br>
+-- 73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="173.html">&larr; Previous: Gorup build or PCB</a><a href="175.html">Next: Re: Receiver Buffer Amp &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="168.html">
+                    <div class="message-subject">Receiver Buffer Amp</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Feb 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="174.html">
+                    <div class="message-subject">Re: Receiver Buffer Amp</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="175.html">
+                    <div class="message-subject">Re: Receiver Buffer Amp</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="178.html">
+                    <div class="message-subject">Re: Receiver Buffer Amp</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="179.html">
+                    <div class="message-subject">Receiver Buffer Amp</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Feb 06, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Tribander TRAP measurement - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2013/index.html">2013</a> <span>/</span> <a href="../2013/12/index.html">December</a> <span>/</span> Message #8041
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Tribander TRAP measurement</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> ford@highmarks.com</div>
+                            <div><strong>Date:</strong> December 01, 2013 at 10:38</div>
+                            <div><strong>Message:</strong> #8041</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I’m not familiar with the inner-workings of the traps on the X9.  Can you describe them or point to a picture/drawing of the construction?<br>
+  <br>
+Generally, traps are darn near impossible to do correctly on the bench.  The stray capacitance introduced by the elements and coupling of things on or near<br>
+a test fixture makes the process difficult to replicate in a useful way.  As a general rule, traps need to be very lightly coupled and held free of any conductors or stuff couples into the L/C formed, usually using stray capacitance.  In fact, many designs<br>
+either work or they don’t work.  You just live with the losses.  If there is nothing to tweak, then getting good results is darn near impossible.<br>
+  <br>
+The stray capacitance is often the protective sleeve around the coils.  A short fiberglass length, wrapped with an open ended coil on both ends, is coupled<br>
+to the sleeve around the wires.  The fact that they can be manufactured with any precision is a testimony to somebody spending copious time and effort to do it empirically, then measure accurately to replicate.<br>
+  <br>
+I’ve not attempted tuning a trap using a vector analyzer, but I’ve done it with a scope.  Using 10K resistors to couple the signal source to filter and another<br>
+to couple to the oscilloscope is how I did it.  10K may be way overkill and too high.  You would need to experiment and I killed off those synapses that remember that detail about 20 years ago.  Certainly 10x or more of the unloaded impedance would generally<br>
+decouple enough.  Remember that a parallel L/C shows a high resistance at resonance.  In theory, perfect conductors would give you infinity ohms at the exact point of resonance.  Your mileage will vary of course.  But the second problem is what frequency should<br>
+you see?  Just because it resonates 150KHz above the band does not indicate an out of tune condition when connected to parasitic elements and later to a test fixture, which may add or null unpredictably.  About all you can confirm on the bench would be that<br>
+they do have some Q, and you could measure that Q with some accuracy.  I’m not certain how that would help you even if you did know, but the academic process would be entertaining in a whole day’s work sort of way ;-)  You could easily spend days evaluating<br>
+the engineering.<br>
+  <br>
+I would guess that the accurate way to design this is to guess.  Then build it.  Once built, add stray capacitance to the design and reinstall into the antenna,<br>
+hold it at altitude, and measure the characteristic impedance of just that element.  You could spend a month of Sundays doing an accurate model, then make some assumptions as to what the parasitic element should look like to throw the proper pattern.  Heck,<br>
+you could turn this into a PHD thesis and spend a few years studying the problem.<br>
+  <br>
+Ford-N0FP<br>
+  <br>
+  <br>
+<br>
+From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] On Behalf Of Robert Bajuk Sent: Sunday, December 01, 2013 4:35 AM To: N2PK-VNA@yahoogroups.com Subject: [N2PK-VNA] Tribander TRAP measurement<br>
+<br>
+  <br>
+<br>
+ Hello,<br>
+I do have problems with my X9 tribander and I would like to check traps... What would be the best method to measure integrity of traps / resonance ... with N2PK?<br>
+ 73 Robert, S57AW</div>
+                    <div class="thread-nav"><a href="8040.html">&larr; Previous: Tribander TRAP measurement</a><a href="8042.html">Next: Re: Tribander TRAP measurement &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8040.html">
+                    <div class="message-subject">Tribander TRAP measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Bajuk</span> - Dec 01, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8041.html">
+                    <div class="message-subject">Re: Tribander TRAP measurement</div>
+                    <div class="message-meta">
+                        <span class="author">ford@highmarks.com</span> - Dec 01, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8042.html">
+                    <div class="message-subject">Re: Tribander TRAP measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Geoff Moore</span> - Dec 01, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8043.html">
+                    <div class="message-subject">Re: Tribander TRAP measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Geoff Moore</span> - Dec 01, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8044.html">
+                    <div class="message-subject">Re: Tribander TRAP measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Bajuk</span> - Dec 01, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8045.html">
+                    <div class="message-subject">Re: Tribander TRAP measurement</div>
+                    <div class="message-meta">
+                        <span class="author">ford@highmarks.com</span> - Dec 01, 2013
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

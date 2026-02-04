@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Calibration; Bridges - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/04/index.html">April</a> <span>/</span> Message #3404
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Calibration; Bridges</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> S. Cash Olsen</div>
+                            <div><strong>Date:</strong> April 21, 2008 at 15:27</div>
+                            <div><strong>Message:</strong> #3404</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Sam,<br>
+I have virtually all of our discussion of bridges archived and can look to see if I can come up with it if you have any trouble coming up with your schematics and notes.<br>
+Cash Olsen KD5SSJ<br>
+Kits to build Scotty&#x27;s Spectrum Analyzer <a href="http://www.zianet.com/erg" target="_blank" rel="noopener">http://www.zianet.com/erg</a> Scotty&#x27;s Spectrum Analyzer website <a href="http://www.scottyspectrumanalyzer.com" target="_blank" rel="noopener">http://www.scottyspectrumanalyzer.com</a> Sam Wetterlin&#x27;s website <a href="http://www.wetterlin.org/sam/" target="_blank" rel="noopener">http://www.wetterlin.org/sam/</a> Yahoo Builders Group <a href="http://groups.yahoo.com/group/spectrumanalyzer/" target="_blank" rel="noopener">http://groups.yahoo.com/group/spectrumanalyzer/</a><br>
+ -----Original Message----- From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] On Behalf Of Sam Wetterlin Sent: Monday, April 21, 2008 1:57 PM To: N2PK-VNA@yahoogroups.com Subject: [N2PK-VNA] Re: Calibration; Bridges<br>
+ Hi Paul,<br>
+The particular bridge on my web site was intended to cover low frequencies, and be as simple as possible. It&#x27;s directivity about 10 MHz is nothing fabulous, but its return loss should be good. I have built about a dozen different designs, one of which is functional to 1 GHz. One that is similar to the one on the web site but has a few more resistors and no negative power supply had directivity better than 45db to 100 MHz.<br>
+I don&#x27;t recall the return loss, but I would be very surprised if it gets worse than 40db at 60 MHz.<br>
+I never focused on harmonics other than to note that the harmonics in the output were no higher than those going in (from my signal generator, which has modest harmonics). The OPA695&#x27;s output IP3 is about 38 dbm even with three times the gain I used, so harmonics should not be an problem.<br>
+I will see if I can dig up an old board to test out.<br>
+You are right about the signal routing: the same connection used for the DUT in reflection tests can be used to receive the output of the DUT in transmission tests. The input of the driver op amp just has to be deprived of any input signal, such as by shorting.<br>
+I have not diagrammed the use of the bridges for a test set, but here is the idea: If both ends of the DUT are connected to such bridges, a signal is applied to bridge 1. The output of bridge 1 is the reflection; the output of bridge 2 is the transmission. To reverse, you just have to turn off the signal to bridge 1 and apply the signal to bridge 2. You still measure the outputs of both bridges, just the meaning of the outputs changes. So it requires a high-isolation RF switch (something like the inexpensive PE4272). The DUT never &quot;sees&quot; the characteristics of the RF switch, which saves some headaches.<br>
+I will see what schematics I can come up with.<br>
+Sam W.<br>
+ --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Sam, &gt; &gt; Thanks for your comments. For those interested in Sam&#x27;s op amp bridge, &gt; see: &gt; &gt;  &gt; &gt; Your op amp bridge has about the same directivity as my passive T1-6T &gt; bridge at 60 MHz, and Ivan&#x27;s balun T1-6T bridge is slightly better. &gt; The main improvement to directivity of your op amp bridge would be at &gt; low frequencies. &gt; &gt; &gt; But for transmission measurements, having such a bridge at the &gt; &gt; sending and receiving end would make ordinary response calibration &gt; &gt; pretty darn good. Not as good as 10-term calibration, but good &gt; &gt; enough for most purposes. There would be an added benefit to anyone &gt; &gt; implementing an automated switching mechanism for reversing the DUT, &gt; &gt; because the switching mechanism would be &quot;behind the op amps&quot; so &gt; &gt; switching would not present the DUT with an altered interface. &gt; As I wrote in the article titled &quot;A Comparison of VNA Transmission &gt; Calibration Methods&quot; in the group&#x27;s files area that you refer to: &gt; &gt; &quot;The object of the testing here is to attempt to quantify and &gt; demonstrate the accuracy improvements that are possible with the &gt; slower and more complex enhanced response and 10/12- term calibrations &gt; without adding external buffers or amplifiers, that may drift or &gt; distort, and pads that result in dynamic range loss.&quot; &gt; &gt; I too have a DDS buffer and a detector pre-amp in my Part 2 PDF to &gt; provide hardware improvements to be used in conjunction with response &gt; calibration. &gt; &gt; Actually just a 20 dB pad at the RF DDS and the 21 dB gain detector &gt; pre-amp from Part 2 would also provide this function with source and &gt; load return losses exceeding 30 dB which, as you say, would be &gt; adequate with response calibration for many measurements. &gt; &gt; I think though that there are some exceptions. There are some high &gt; impedance narrowband filters around that lose a lot of accuracy in &gt; their two-port S-parameters without 10/12-term correction. This has &gt; been documented on the DL QRP forum. Unfortunately though, that group &gt; is now apparently only accessible to members. Even if one can get &gt; through the application in German and join the group (I couldn&#x27;t), I&#x27;m &gt; wondering if the google translation facility will still be usable. &gt; &gt; When I get some time, I will measure one of these filters using &gt; response calibration (plain VNA and 20 dB pad+detector pre-amp) and &gt; 10-term calibration. Then the three sets of S-parameters will be &gt; imported into Tom Baier&#x27;s VNWA program and use its &quot;matching tool&quot; to &gt; show the differences. &gt; &gt; Have you measured you op amp bridge for return loss over 0.05-60 MHz? &gt; That would be interesting. &gt; &gt; Also, have you characterized your op amp bridge for harmonic &gt; generation, input to DUT and input to Reflection out for the &gt; fundamental over 0.05-60 MHz? &gt; &gt; I show the detector pre-amp harmonics in Part 2 as: &gt; &gt; Harmonics (0.05 - 60 MHz fundamental): &gt; Input Lvl<br>
+<br>
+2nd Harm.<br>
+<br>
+3rd Harm. &gt; ------------- ------------- ------------- &gt; -15 dBm<br>
+<br>
+ -31 dBc<br>
+<br>
+ -45 dBc &gt; -20<br>
+<br>
+ -36<br>
+<br>
+ -55 &gt; -25<br>
+<br>
+ -41<br>
+<br>
+ -65 &gt; &gt; These harmonics are important due to the harmonic mixing &gt; characteristic of the VNA that has been documented in Part 1 and my &gt; website. &gt; &gt; Of course, your op amp bridge provides the additional function of &gt; measuring the reflection. &gt; &gt; Sam, you mention using an op amp bridge at the receiving end but the &gt; connections there are not clear to me, could you please elaborate on &gt; that. (I&#x27;m guessing that its input is open/grounded.) &gt; &gt; It would also be interesting to see your proposed scheme for &gt; implementing an op amp based Test Set. &gt; &gt; -- &gt; 73, &gt; Paul, N2PK &gt; &gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+<br>
+------------------------------------<br>
+Yahoo! Groups Links</div>
+                    <div class="thread-nav"><a href="3403.html">&larr; Previous: Re: Calibration; Bridges</a><a href="3405.html">Next: Re: Calibration; Bridges &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3399.html">
+                    <div class="message-subject">Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3400.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3401.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3402.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3403.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3404.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">S. Cash Olsen</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3405.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3406.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3413.html">
+                    <div class="message-subject">Re: Calibration; Bridges</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 22, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

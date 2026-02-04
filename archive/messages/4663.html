@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: myVNA source code - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/02/index.html">February</a> <span>/</span> Message #4663
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: myVNA source code</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> February 07, 2009 at 02:21</div>
+                            <div><strong>Message:</strong> #4663</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Gary<br>
+Far be it for me to correct you but I have not said that.<br>
+So far I have published 100% of the amateur programs I have created: TheNet X PC based noise meter CDG2000 controller RF Power meter USB Controller for the N2PK USB configuration tools<br>
+What I say on my website is: &quot;Once I&#x27;m not embarrassed by the state of the source, I plan to<br>
+publish it also.&quot; I know software is never finished! I&#x27;d never what that long. At the<br>
+moment it is undergoing a lot of change internally at each release.<br>
+I&#x27;m also cleaning it up as I go ready for release.<br>
+So, I&#x27;ll say it again - as soon as I am happy with it I&#x27;ll publish.<br>
+There is only one part of the code I will not release. The harmonic<br>
+mode handling is the IP of Paul - I will honour the agreement I have<br>
+with him.<br>
+In the meantime if someone wants to discuss on a one to one basis<br>
+collaboration to extend it, contact me. More than happy to discuss.<br>
+Dave<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Gary Johnson&quot;  wrote: &gt; &gt; Open-source and flexibility: That&#x27;s exactly why I wrote my own VNA<br>
+app in LabVIEW, so<br>
+<div class="quote"><br>
+&gt; that it can be modified, extended, and integrated into a larger<br>
+</div><br>
+test system with ease.<br>
+<div class="quote"><br>
+&gt; Literally, on-the-fly.<br>
+</div><br>
+If, by some chance, you happen to have<br>
+experience with LabVIEW,<br>
+<div class="quote"><br>
+&gt; my VNAView app and driver library is free for your use. I&#x27;m pretty<br>
+</div><br>
+sure it will run under the<br>
+<div class="quote"><br>
+&gt; free LabVIEW Student Edition. Contact me if you want to pursue this<br>
+</div><br>
+path. &gt;<br>
+<div class="quote"><br>
+&gt; Oh, and Dave did recently say he would publish his myVNA code when<br>
+</div><br>
+it&#x27;s &quot;finished.&quot;<br>
+<div class="quote"><br>
+&gt; &quot;Finished&quot; is one of the oxymoronic terms we use in software<br>
+</div><br>
+development... :-)<br>
+That code<br>
+<div class="quote"><br>
+&gt; will be something to behold. There is a lot of math and complexity<br>
+</div><br>
+hiding behind that<br>
+<div class="quote"><br>
+&gt; beautiful GUI. &gt;<br>
+&gt; -Gary, WB9JPS &gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, Spam-o-Phile  wrote: &gt; &gt; &gt; &gt;<br>
+&gt; &gt; 	Hello ! &gt; &gt;<br>
+&gt; &gt; 	I really like myVNA... I&#x27;d like to add features to it, is it<br>
+</div><br>
+opensource ? &gt; &gt;<br>
+<div class="quote"><br>
+&gt; &gt; 	I&#x27;ll use the VNA to optimize power supplies in mixed signal<br>
+ &gt; &gt; applications... I have a big noisy FPGA, sensitive analog stuff,<br>
+</div><br>
+a clock<br>
+<div class="quote"><br>
+ &gt; &gt; that needs to be very low phase noise, all in the same box, so<br>
+</div><br>
+the noise<br>
+<div class="quote"><br>
+ &gt; &gt; coupling through the power supplies is a very important matter...<br>
+</div><br>
+also<br>
+<div class="quote"><br>
+ &gt; &gt; regulator bandwidth, noise, and impedance, etc. &gt; &gt;<br>
+&gt; &gt; 	So I&#x27;d like to hack myVNA to add some features (of course<br>
+</div><br>
+contributing it<br>
+<div class="quote"><br>
+ &gt; &gt; back to the community) : &gt; &gt;<br>
+&gt; &gt; 	- spectrum analyzer (switch off RF DDS, use only LO and<br>
+</div><br>
+detectors) &gt; &gt; 	- extend the instrument bandwidth down to DC or at least 20<br>
+Hz. This<br>
+<div class="quote"><br>
+ &gt; &gt; could be done without touching the VNA hardware, simply by using<br>
+</div><br>
+the PC<br>
+<div class="quote"><br>
+ &gt; &gt; soundcard for the 20 Hz - 50 kHz range (since most mobo sound<br>
+</div><br>
+chips<br>
+<div class="quote"><br>
+ &gt; &gt; support 192k sample rates these days). I&#x27;m building a<br>
+</div><br>
+little &quot;active bias<br>
+<div class="quote"><br>
+ &gt; &gt; tee&quot; which adds a DC bias, an AF signal and a RF signal, for this<br>
+</div><br>
+purpose.<br>
+<div class="quote"><br>
+ &gt; &gt; Most soundcards are &quot;dual detector&quot; (ie stereo). &gt; &gt; 	I could even make the DC bias controllable by myVNA by either<br>
+</div><br>
+using the<br>
+<div class="quote"><br>
+ &gt; &gt; soundcard (removing output caps) or a small I2C dac controlled by<br>
+</div><br>
+the FX2<br>
+<div class="quote"><br>
+ &gt; &gt; chip. This could be used also to automatically plot transistor RF<br>
+</div><br>
+curves<br>
+<div class="quote"><br>
+ &gt; &gt; versus Vce, this kind of stuff. &gt; &gt;<br>
+&gt; &gt; 	So, is the source code available for this kind of hacking ? &gt; &gt;<br>
+&gt; &gt; 	Thanks, Pierre &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="4662.html">&larr; Previous: VNA shielding advice</a><a href="4664.html">Next: Last Call on Crystal Test Fixture Kits &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4489.html">
+                    <div class="message-subject">myVNA v0.41 now available</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 19, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4521.html">
+                    <div class="message-subject">Re: myVNA v0.41 now available</div>
+                    <div class="message-meta">
+                        <span class="author">f2dc2003</span> - Jan 28, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4525.html">
+                    <div class="message-subject">Re: myVNA v0.41 now available</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 28, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4660.html">
+                    <div class="message-subject">myVNA source code</div>
+                    <div class="message-meta">
+                        <span class="author">Spam-o-Phile</span> - Feb 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4661.html">
+                    <div class="message-subject">Re: myVNA source code</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Feb 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4663.html">
+                    <div class="message-subject">Re: myVNA source code</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Feb 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4666.html">
+                    <div class="message-subject">Re: myVNA source code</div>
+                    <div class="message-meta">
+                        <span class="author">Spam-o-Phile</span> - Feb 13, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

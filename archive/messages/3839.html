@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: troubleshooting USB and VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/08/index.html">August</a> <span>/</span> Message #3839
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: troubleshooting USB and VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Steve Ratzlaff</div>
+                            <div><strong>Date:</strong> August 01, 2008 at 16:11</div>
+                            <div><strong>Message:</strong> #3839</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dave, Yesterday I thought I had correctly configured the USB<br>
+interface using your instructions--the final step 13 was proper. Later I noticed<br>
+that after turning things off and leaving them off for several hours or more<br>
+(not sure how long) that when I turned the USB interface on again it &quot;finds new<br>
+hardware&quot; and wants to do the install routine. That happened again today when I<br>
+first turned it on. I don&#x27;t know what that is all about. But I assumed the<br>
+eeprom was programmed and that the two N2PK drivers were installed in the<br>
+laptop. At least when I look in the hard drive system/drivers folder I see them<br>
+there. But I don&#x27;t know how to tell what drivers are being loaded<br>
+when I open MyVNA--you can no doubt tell me how to check that. I&#x27;m not familiar with &quot;USBview&quot; but used Google and found<br>
+a program called &quot;USB View&quot; from an FTDI site, and I downloaded the one<br>
+specified for Microsoft and ran that. Whether I have MyVNA open or exited, it<br>
+says: &quot;Intel(R) ICH8 Family USB2 Enhanced Host<br>
+Controller--2836 Roothub (Port1) Device Connected: Cypress N2PK VNA USB Interface<br>
+(ezusb.sys)&quot;   I presume it is correctly seeing the HSUSB interface, to give<br>
+that message, though I know nothing about this program other than just<br>
+installing and running it. Of the 6 channels listed, only the &quot;2836&quot; shows the<br>
+Cypress Interface.   I guess I have multiple problems--how to tell if the VNA<br>
+drivers are actually installed; how to tell if MyVNA program is actually sending<br>
+commands out the USB cable to the interface; how to tell if the USB interface is<br>
+working right; and then how to tell if the commands are getting to the VNA<br>
+board. Probably your previous comments are aimed at at least addressing the<br>
+first two.   (6 weeks ago when I had the VNA board finished, I attempted to<br>
+control it using the parallel port of one of my laptops--that seemed like the<br>
+0.27 MyVNA was doing something when I ran the Calibrate part, as the A/D data<br>
+was showing up on the graph. There was no DDS outputs at any time. The VNA board<br>
+was bare with no external RF bridges, etc. connected (it&#x27;s still that way). That<br>
+was when I decided to try to get a USB interface working to see if the lack of<br>
+DDS control was due to a bad VNA board or due to the PC/control. I&#x27;m at that<br>
+stage right now, and of course am presently stuck trying to figure out if the<br>
+USB connection is working. At this point I am not very hopeful that my VNA is<br>
+even working properly, let alone trying to control it with the PC.)   Steve<br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+g8kbb<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Friday, August 01, 2008 2:13<br>
+<br>
+PM<br>
+ Subject: [N2PK-VNA] Re: troubleshooting<br>
+<br>
+USB and VNA<br>
+<br>
+ Hi SteveSorry, I just reread your earlier postings.Looks<br>
+<br>
+like you have used USB configure and it is working. I&#x27;m assuming that you<br>
+<br>
+have programmed the eeprom.Every time you plug it in it should not<br>
+<br>
+need to reinstall the drivers - at most it should happen once per USB port<br>
+<br>
+but not even that in most cases.When it does that, what drivers<br>
+<br>
+does it load? The N2PK VNA drivers? What does USBview say when you run<br>
+<br>
+it?Dave--- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;g8kbb&quot;  wrote:&gt;&gt; Hi Steve&gt;<br>
+<br>
+<div class="quote"><br>
+&gt; Have you programmed the eeprom on the board? If not you need to do<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; it. If so, then I suggest you use USBconfigure to check it<br>
+</div><br>
+<br>
+out.&gt; &gt; Details are in the USB guide on the website&gt;<br>
+<br>
+g8kbb.roberts- family-home. co.uk&gt; &gt; Regards&gt;<br>
+<br>
+Dave&gt; &gt; --- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;Steve Ratzlaff&quot;  &gt; wrote:&gt; &gt;&gt; &gt;<br>
+<br>
+I am trying to see if my just-completed HSUSB interface is working.<br>
+<br>
+<div class="quote"><br>
+&gt; Of course I&#x27;m not getting any activity on the VNA board as far as<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; seeing anything so far (running latest version of MyVNA). I&#x27;ve been<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; trying the Signal Generator mode and hoping to see something on the<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; RF outputs on the VNA board. Is there a proper sequence to get<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; everything working, like turn on VNA, then plug in HSUSB cable,<br>
+</div><br>
+<br>
+then &gt; open MyVNA? Running the Signal Generator function in Fixed<br>
+<br>
+Frequency &gt; setting with LO locked to RF, does the frequency get<br>
+<br>
+continually &gt; updated to the VNA as I move the RF slider, or do I have<br>
+<br>
+to hit &quot;Set&quot; &gt; to actually send the data?&gt; &gt; But I&#x27;m not<br>
+<br>
+sure the USB interface is working. Every time I plug &gt; the HSUSB cable<br>
+<br>
+in, &quot;found new hardware&quot; appears and wants to install &gt; the<br>
+<br>
+program--I let it do that. I thought everything would be stored &gt; and<br>
+<br>
+you shouldn&#x27;t have to do that each time. (I have the USB board &gt;<br>
+<br>
+configured to get its power from the PC.)&gt; &gt; What should I see with<br>
+<br>
+an oscope on the J160/J360 input pins? Is &gt; this TTL 5volt level or<br>
+<br>
+something else? Is something like J160 pin 9, &gt; LO DDS data<br>
+<br>
+supposed to be a continuous signal or does it just occur &gt; once.<br>
+<br>
+Right now I don&#x27;t see anything happening on J160 pin 9; it sits &gt;<br>
+<br>
+at 0 volts dc.&gt; &gt; Thanks,&gt; &gt; Steve&gt;<br>
+<br>
+<div class="quote"><br>
+&gt;&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3838.html">&larr; Previous: Re: Valpey Fisher master oscillator</a><a href="3840.html">Next: Re: troubleshooting USB and VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3832.html">
+                    <div class="message-subject">troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3833.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3835.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3839.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3840.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3841.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3842.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3843.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3844.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3847.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3848.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3849.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3850.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Mike Collins</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3851.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Cerreto</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3852.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3853.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3856.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3857.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA -</div>
+                    <div class="message-meta">
+                        <span class="author">rowifi</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3859.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3860.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3861.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3862.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3863.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Christos Nikolaou</span> - Aug 02, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Questions to the VNA design - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/12/index.html">December</a> <span>/</span> Message #3012
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Questions to the VNA design</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 19, 2007 at 07:24</div>
+                            <div><strong>Message:</strong> #3012</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Eric,<br>
+ 1) We learned from Tom DG8SAQ that the purpose of the resistors R211,212,214,215 in front of the mixer are surpression of parasitic<br>
+ oscillations of the mixer`s input transistors, right ?<br>
+<br>
+ Correct.<br>
+<br>
+2)we understand that Q270 was added to improve the temperature compensation. But how much better is the result after the addition ?<br>
+<br>
+Yes, Q270 improves detector gain temperature compensation a bit due to Vbe tracking to the current sources in the MC1496. But the detector gain is dominated by the ratio of collector resistors, R230 &amp; R240, to the emitter degeneration resistor, R216, so Q270 and related parts have only a small contribution.<br>
+<br>
+Are there optimization levers(e.g. current(R271) , or thermal coupling to the mixer or matching with D270)to improve temperature drift?<br>
+<br>
+I don&#x27;t believe so, as noted above with respect to R271. D270 sets the bias to the lower devices in the mixer and have again only little effect on gain due to the current sources.<br>
+<br>
+ Would you recommend to put heat sinks on the DDS-chips and the mixer ?<br>
+<br>
+I would recommend heat sinks on the DDSs and the Valpey-Fisher, preferably as improved thermal paths to the metal enclosure. I would try to keep the mixer isolated as much as possible from other heat sources in the box and the enclosure exterior.<br>
+<br>
+3) is there optimization potential in the output level adjustments if the Rset-resistors R110/120 are altered?..or would this bring up the spurs ? have you any experience there? and what are your suggestions ?<br>
+<br>
+I don&#x27;t recall looking at anything here beyond setting the desired output level and staying at or below the current level recommended by Analog Devices.<br>
+<br>
+4) Have you any experience with other gilbert cell mixers as the used MC1496? Could they have an improved temperature compensation scheme and broader frequency range (e.g.HFA3101) ?<br>
+<br>
+Not yet. I have had some AD831s for some time and recently bought some HFA3101 to experiment with. Both should have greater frequency range.<br>
+Have no idea with respect to temperature compensation for either of these parts. I am intrigued by the nidea that one of your group members put<br>
+forth recently, as I mentioned in a private email to Dietmar. That idea was to take additional data samples at 180 and 270 degrees that are used to null out detector offset on the fly. That will be very exciting and useful in many test situations if it works. I look forward to getting some time to try it out.<br>
+In any case, please feel free to experiment with any of these questions that you have raised and report your test results back to the group.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3011.html">&larr; Previous: Questions to the VNA design</a><a href="3013.html">Next: Re: Questions to the VNA design &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3011.html">
+                    <div class="message-subject">Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3012.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3013.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3014.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3015.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3016.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3017.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3018.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3019.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">in3otd</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3020.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3021.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3022.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3023.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3024.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3025.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3026.html">
+                    <div class="message-subject">unsubscribe</div>
+                    <div class="message-meta">
+                        <span class="author">Gregg W6IZT</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3027.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3028.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3029.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3030.html">
+                    <div class="message-subject">Re: Questions to the VNA design</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - Dec 21, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8703.html">
+                    <div class="message-subject">unsubscribe</div>
+                    <div class="message-meta">
+                        <span class="author">Rusnak, Peter</span> - Mar 31, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

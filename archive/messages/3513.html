@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Redesigned VNA Anti-Alias Filter - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3513
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Redesigned VNA Anti-Alias Filter</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 24, 2008 at 12:32</div>
+                            <div><strong>Message:</strong> #3513</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+Oops - F3=24 MHz @ F0=60 should be -50 dBc - updating the spurii table:<br>
+Test Parameters --------------- F0 is the desired DDS output F1 =<br>
+ (Fclk-1*F0) F2 =<br>
+ (Fclk-2*F0) F3 =+/-(Fclk-3*F0) F4 =<br>
+ (Fclk+1*F0) F5 =<br>
+ (2*Fclk+1*F0)<br>
+dBc at each of F1-F5 is the number of dB with respect to the &quot;carrier&quot; level at F0.<br>
+Measured Spurii Table (view with fixed width font) --------------------------------------------------<br>
+F0<br>
+<br>
+F1<br>
+dBc<br>
+<br>
+F2<br>
+dBc<br>
+<br>
+F3<br>
+dBc<br>
+<br>
+F4<br>
+dBc<br>
+<br>
+F5<br>
+dBc ---<br>
+ --- ----<br>
+ --- ----<br>
+ --- ----<br>
+ --- ----<br>
+ --- ----<br>
+30<br>
+ 126<br>
+-76<br>
+<br>
+96 &lt;-80<br>
+<br>
+66 &lt;-80<br>
+ 186<br>
+-74<br>
+ 282<br>
+-76<br>
+35<br>
+ 121<br>
+-74<br>
+<br>
+86 &lt;-80<br>
+<br>
+51<br>
+-70<br>
+ 191<br>
+-72<br>
+ 277<br>
+-76<br>
+40<br>
+ 116<br>
+-72<br>
+<br>
+76<br>
+-76<br>
+<br>
+36<br>
+-62<br>
+ 196<br>
+-71<br>
+ 272<br>
+-73<br>
+45<br>
+ 111<br>
+-70<br>
+<br>
+66<br>
+-52<br>
+<br>
+21<br>
+-60<br>
+ 201<br>
+-71<br>
+ 267<br>
+-72<br>
+50<br>
+ 106<br>
+-70<br>
+<br>
+56<br>
+-46<br>
+<br>
+ 6<br>
+-60<br>
+ 206<br>
+-68<br>
+ 262<br>
+-72<br>
+55<br>
+ 101<br>
+-67<br>
+<br>
+46<br>
+-44<br>
+<br>
+ 9<br>
+-53<br>
+ 211<br>
+-66<br>
+ 257<br>
+-70<br>
+60<br>
+<br>
+96<br>
+-62<br>
+<br>
+36<br>
+-43<br>
+<br>
+24<br>
+-50<br>
+ 216<br>
+-65<br>
+ 252<br>
+-69<br>
+ --<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3512.html">&larr; Previous: Thanks</a><a href="3514.html">Next: Re: Thanks &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3458.html">
+                    <div class="message-subject">Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3487.html">
+                    <div class="message-subject">Re: Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 18, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3511.html">
+                    <div class="message-subject">Re: Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 24, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3513.html">
+                    <div class="message-subject">Re: Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 24, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

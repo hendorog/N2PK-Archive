@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA [ - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/03/index.html">March</a> <span>/</span> Message #6637
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA [</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 26, 2011 at 05:24</div>
+                            <div><strong>Message:</strong> #6637</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Kurt,<br>
+<br>
+ On 03/22/11 1837, Kurt Poulsen wrote:<br>
+<br>
+ Tom mentioned the other day the need for<br>
+<br>
+ calibration both for the input side as well as the output side<br>
+<br>
+ of the RF I-V Testhead so I wonder if this is accounted for in<br>
+<br>
+ the MyVNA but beyond this discussion.<br>
+<br>
+I have not found the need for anything like this but I<br>
+<br>
+ look forward to any comments Tom might have regarding this.<br>
+<br>
+With respect to test set-up &#x27;sanity checks&#x27; as I call them,<br>
+<br>
+ I suggest using myVNA&#x27;s unguided calibration and select<br>
+<br>
+ magnitude and phase as the displayed measured parameter<br>
+<br>
+there.<br>
+<br>
+Then connect the open, short, and 50 ohm load while noting<br>
+<br>
+ the displayed magnitude for each at some suitably low start<br>
+<br>
+ frequency like 1 to 5 MHz.<br>
+<br>
+ For the open, the displayed magnitude should be a large number<br>
+<br>
+ generally exceeding 100 as I recall.<br>
+<br>
+For the short, the displayed magnitude should be a small<br>
+<br>
+ number generally less than 0.01 or so.<br>
+<br>
+For the 50 ohm termination, the displayed magnitude should be<br>
+<br>
+ about 1.<br>
+<br>
+The reason for all these values is that the RFIV measured<br>
+<br>
+ magnitude parameter is approximately |V/I| for the DUT, normalized<br>
+<br>
+ to 50 ohms.<br>
+<br>
+So, the 50 ohm load will be about one.<br>
+<br>
+The short will be a low impedance and hence |V/I| will be low.<br>
+<br>
+And the open is a high impedance and hence |V/I| will be high.<br>
+<br>
+If you do not see values such as these during your calibration,<br>
+<br>
+ then there are likely some problems somewhere.<br>
+<br>
+And again use CDS or higher harmonic suppression for best<br>
+<br>
+ calibration<br>
+<br>
+ stability.<br>
+<br>
+Think I&#x27;m out of time for comments now - more later...<br>
+<br>
+73,<br>
+<br>
+ Paul N2PK</div>
+                    <div class="thread-nav"><a href="6636.html">&larr; Previous: Re: SV: [N2PK-VNA] Problems with the RF I-V Testhe</a><a href="6638.html">Next: Re: Problems with the RF I-V Testhead and MyVNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6615.html">
+                    <div class="message-subject">Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt</span> - Mar 20, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6616.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 20, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6618.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6619.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6620.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6621.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6622.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6623.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 22, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6626.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Mar 24, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6627.html">
+                    <div class="message-subject">SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6628.html">
+                    <div class="message-subject">Re: SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6629.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6630.html">
+                    <div class="message-subject">Re: SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6634.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6635.html">
+                    <div class="message-subject">Re: Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6636.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6637.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA [</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6640.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA [</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Mar 26, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6641.html">
+                    <div class="message-subject">SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 27, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6642.html">
+                    <div class="message-subject">SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyVNA</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 27, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6643.html">
+                    <div class="message-subject">Re: SV: SV: SV: [N2PK-VNA] Problems with the RF I-V Testhead and MyV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 28, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

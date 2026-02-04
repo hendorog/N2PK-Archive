@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myVNA v0.32 update - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/10/index.html">October</a> <span>/</span> Message #4121
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>myVNA v0.32 update</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> October 21, 2008 at 09:26</div>
+                            <div><strong>Message:</strong> #4121</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all<br>
+A short note following feedback from Mark Mansfield.<br>
+If you select basic ( not CDS / Harmonic modes) then do a 5 or 10 term<br>
+calibration, you get an incompatible combination of features. CDS<br>
+modes use n/n+180 degrees to remove detector offsets but the basic<br>
+0/90 degree mode does not. Unlike 6/12 term calibration, the 5/10 term<br>
+modes assume that the through isolation values are zero. This is<br>
+obviously not compatible.<br>
+v0.32 will not stop you selecting this. The next version (when I get<br>
+around to it) will pop up a dialog box to stop you using this<br>
+combination. If you must use the basic mode, then choose RC, 6 or 12<br>
+term calibration. If you want to use 5 or 10 term then use CDS or a<br>
+harmonic mode.<br>
+Regards Dave</div>
+                    <div class="thread-nav"><a href="4120.html">&larr; Previous: Re: Group Buy status</a><a href="4122.html">Next: Re: myVNA v0.32 update &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4121.html">
+                    <div class="message-subject">myVNA v0.32 update</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4122.html">
+                    <div class="message-subject">Re: myVNA v0.32 update</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

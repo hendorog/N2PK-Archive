@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Redesigned VNA Anti-Alias Filter - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3511
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Redesigned VNA Anti-Alias Filter</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 24, 2008 at 08:52</div>
+                            <div><strong>Message:</strong> #3511</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I have made some DDS spurii measurements with the re-designed anti-alias filter. To be compatible with some measurements that Ivan will be performing, I made my measurements using my standalone VNA which has the Connor Winfield 156.25 MHz master oscillator. Results with the Valpey Fisher 148.34 MHz master oscillator should be quite similar tho and maybe just a couple dB different at some frequencies.<br>
+Here is a description of my testing and results:<br>
+Test Conditions --------------- SVNA with Fclk=156.25 MHz XO with original ExpressPCB PCB LO DDS tested since it has new 12 pF caps on PCB vs caps over L&#x27;s on RF DDS. F0 is offset low by 10 kHz to stabilize spurii readings F0-F5 are approx MHz using 156 for Fclk Used my VFO program to set F0 HP 141T with 8554B &amp; 8552B plug-ins for spectrum analyzer.<br>
+Test Parameters --------------- F0 is the desired DDS output F1 =<br>
+ (Fclk-1*F0) F2 =<br>
+ (Fclk-2*F0) F3 =+/-(Fclk-3*F0) F4 =<br>
+ (Fclk+1*F0) F5 =<br>
+ (2*Fclk+1*F0)<br>
+dBc at each of F1-F5 is the number of dB with respect to the &quot;carrier&quot; level at F0.<br>
+Measured Spurii Table (view with fixed width font) --------------------------------------------------<br>
+F0<br>
+<br>
+F1<br>
+dBc<br>
+<br>
+F2<br>
+dBc<br>
+<br>
+F3<br>
+dBc<br>
+<br>
+F4<br>
+dBc<br>
+<br>
+F5<br>
+dBc ---<br>
+ --- ----<br>
+ --- ----<br>
+ --- ----<br>
+ --- ----<br>
+ --- ----<br>
+30<br>
+ 126<br>
+-76<br>
+<br>
+96 <br>
+<br>
+and set:<br>
+<br>
+1. &quot;Sampling Frequency&quot; to your DDS clock frequency which<br>
+<br>
+ here 156.25 MHz or 148.34 MHz with the Valpey Fisher XO<br>
+<br>
+ 2. &quot;System oversampling&quot; to 1.<br>
+<br>
+ 3. &quot;Output Frequency&quot; to whatever you want.<br>
+<br>
+4. &quot;SFDR&quot; to 43 dB for the AD9851<br>
+<br>
+5. &quot;Analog rolloff&quot; to 0 dB/octave. (&quot;An. corner frequency&quot;<br>
+<br>
+ and &quot;Filter type&quot; can be anything. - Actual anti-alias filter<br>
+<br>
+ will cause different attenuations.<br>
+<br>
+6. &quot;Harmonic&quot; to 2nd or 3rd and click on &quot;Update&quot; for each<br>
+<br>
+selection to see the spurii frequencies and amplitudes.<br>
+ For reference, the outputs at F1 and F5 can NOT be suppressed by Harmonic Suppression since they depend on 1*F0 and trace out one cycle on the phase plot just as F0 does. This is a difficult relationship for some to understand since F0 and F1 or F5 do not appear to be harmonically related. Think in terms of phase, not frequency. In any case, the anti-alias filter is required in all cases for frequencies like F1 and F5 so that measurement error is minimized.<br>
+I encourage other VNA users to duplicate this experiment with their VNAs. One word of caution - be careful not to confuse the direct harmonics of F0 - i.e. M*F0 M=(2,3,4,...) with the spurii frequencies which are close-by in some cases. If you do measure the harmonics, be careful to verify that the harmonics are not being generated in your spectrum analyzer by changing its attenuator by 10 dB and seeing if the displayed level changes by 10 dB or more. If more, then they are internal to the spectrum analyzer.<br>
+The frequency resolution on the 141T is not very good so hopefully I didn&#x27;t measure any harmonics instead of the desired F1-F5 spurii!<br>
+The measured spurii table can be used to imagine DUTs that would emphasize the spurii responses. F2 and all even harmonics aren&#x27;t much of a concern with harmonic suppression as even harmonics will never alias to the fundamental to cause measurement error. But even and odd harmonics, both direct and those offset by Fclk, are all concerns for the normal 0/90 degree phase sampling.<br>
+--<br>
+73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3510.html">&larr; Previous: Re: 70CM TRANSVERTER BANDPASS COIL2</a><a href="3512.html">Next: Thanks &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3458.html">
+                    <div class="message-subject">Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3487.html">
+                    <div class="message-subject">Re: Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 18, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3511.html">
+                    <div class="message-subject">Re: Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 24, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3513.html">
+                    <div class="message-subject">Re: Redesigned VNA Anti-Alias Filter</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 24, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

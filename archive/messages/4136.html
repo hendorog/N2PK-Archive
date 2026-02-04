@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Connector spacing question - AND IP3 Measurements - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/10/index.html">October</a> <span>/</span> Message #4136
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Connector spacing question - AND IP3 Measurements</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> October 30, 2008 at 03:51</div>
+                            <div><strong>Message:</strong> #4136</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Roderick,<br>
+<div class="quote"><br>
+ &gt;Is<br>
+</div><br>
+there any need to have the LO jumper connectors spaced at 2.0 inches.<br>
+Probably not specifically 2 inches. I&#x27;m guessing you have either Ivan&#x27;s V4.2 or V4.3 PCB, so you&#x27;ll have dual LO DDS outputs and won&#x27;t need a power splitter to drive the two detector LO inputs. So you won&#x27;t need extra room between connectors to allow for the external splitter.<br>
+Off-hand, I can&#x27;t think of an occasion where I&#x27;ve used the T1-6T bridge between the LO DDS and the detector LO inputs.<br>
+But I have used the T1-6T bridge or a power splitter between the RF DDS<br>
+and LO DDS connectors for things like IP3 measurements.<br>
+ You may want to be able to perform IP3 measurements on your new homebrew Picastar transceiver using your VNA.<br>
+The two DDSs don&#x27;t add IM products like many RF sources do and their frequency agility is nice for IP3 measurements. The DDS spurs can be a problem in IP3 testing but one can use a step attenuator to identify a spur from a 3rd order IM product by how fast it changes amplitude.<br>
+To get equal signals at the bridge DUT port or splitter SUM port for IP3 measurements, you&#x27;ll need to attenuate the RF DDS by 6 dB.<br>
+ I have 0 and 6 dB SMA pads so the bridge can be extended above the<br>
+VNA without adding coax.But using well-shielded coaxes provides<br>
+another option.<br>
+ Good shielding is required for IP3 measurements as you need accurately attenuated signals from both DDSs. I do this with one step attenuator that is connected to the bridge DUT port. With the hardware I have, the 0-135 dB SMA step attenuator can be connected directly to the bridge DUT port, so I use NO coax on the high level DDS signals external to the VNA.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="4135.html">&larr; Previous: Connector spacing question.</a><a href="4137.html">Next: power supply &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4135.html">
+                    <div class="message-subject">Connector spacing question.</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Oct 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4136.html">
+                    <div class="message-subject">Re: Connector spacing question - AND IP3 Measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4163.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] Re: Connector spacing question - AND IP3 M</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Nov 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4164.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] Re: Connector spacing question - AND IP3 M</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 01, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

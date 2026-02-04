@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Board Connectors &amp; Mini Circuits - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/09/index.html">September</a> <span>/</span> Message #7580
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Board Connectors &amp; Mini Circuits</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Kerry</div>
+                            <div><strong>Date:</strong> September 08, 2012 at 19:00</div>
+                            <div><strong>Message:</strong> #7580</div>
+                        </div>
+                    </div>
+                    <div class="message-body">It would be possible, although awkward, to solder small hardline to the seven points involved.<br>
+ I assume that you are bringing three connections out to the panel with the other two pairs running between the PCB connection points; bringing all seven out to the panel is not usually required.<br>
+It might be difficult to avoid cracking the solder joints or lifting a track when the hardline is being bent to mate with the second end.<br>
+In the worst case, stresses induced in the board might crack a component and you will then have to find it later when commissioning the VNA.<br>
+In my first build I brought all seven out to the panel;<br>
+<a href="http://i50.tinypic.com/6pw87q.jpg" target="_blank" rel="noopener">http://i50.tinypic.com/6pw87q.jpg</a><br>
+Even with small hardline this would risk stressing the board while the seven connections are being lined-up.<br>
+I later changed the layout to provide only three front-panel connections;<br>
+<a href="http://i45.tinypic.com/n6dlqu.jpg" target="_blank" rel="noopener">http://i45.tinypic.com/n6dlqu.jpg</a><br>
+This might reduce the risk from soldered cables but that risk is still high; you may get away with it or you may not.<br>
+I think it&#x27;s far better practice to use the SMA(f) connectors for which the board is designed.<br>
+I would also not try to reproduce the T1-6Ts.<br>
+We have had some discussion here within the past year or less about this.<br>
+I replaced the T1-6T in one reflection bridge with a simple home-made transformer; this greatly improved bridge performance at frequencies well above the VNA range, allowing it to be used with other instruments.<br>
+This is not necessary for the VNA&#x27;s 0 - 60 MHz range; the T1-6T bridge is fine and the VNA calibration makes it better than fine.<br>
+<br>
+Substituting another design for the internal T1-6Ts may work or it may not; that is the problem.<br>
+We have an instrument that is a proven good performer with the particular parts used by the developer; it&#x27;s risky to depart from those particular parts.<br>
+The performance of the VNA if built exactly in accordance with the design is superb; I doubt that any parts substitution would improve on that.<br>
+On the other hand, parts substitution might, if you are lucky, give the same performance; if you are unlucky, performance might be impaired and you will have to sort that out.<br>
+Too risky for me!<br>
+Kerry VK2TIL.</div>
+                    <div class="thread-nav"><a href="7579.html">&larr; Previous: Board Connectors &amp; Mini Circuits</a><a href="7581.html">Next: Using N2PK RFIV Reflection S11/S22 and S21/S12 mea &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7579.html">
+                    <div class="message-subject">Board Connectors &amp; Mini Circuits</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Schoonover</span> - Sep 08, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7580.html">
+                    <div class="message-subject">Re: Board Connectors &amp; Mini Circuits</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 08, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

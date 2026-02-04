@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Source for 2SD880 - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/03/index.html">March</a> <span>/</span> Message #283
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Source for 2SD880</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 20, 2005 at 23:55</div>
+                            <div><strong>Message:</strong> #283</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Lou Macknik wrote:<br>
+Where to find 2SD880s? I built the power supply circuitry provided by Paul, N2PK, and it seems to work fine except that I could not find a 2SD880 NPN transistor for the crowbar overvoltage circuit on the 5V INT. Every transistor I have caused a problem - either blew the F2 fuse or caused weird problems with the 5V INT slowly dropping to zero with no load. I ran a 24 hour burn in with the power board hooked to a 14V power supply (12V-16V input), but without the 2SD880 installed. Seems to work but I don&#x27;t have that crowbar heavy duty clamp.   Hi Lou, My design goal here was to create a crowbar that ensures that the applied voltage to the DDSs never exceeds their absolute max rated +6 V. The 2SD880 shouldn&#x27;t be critical - mainly what you&#x27;re after is a TO-220 NPN that can handle the 0.5A (at 5.5V or so on its collector) long enough to blow the F2 fuse. NTE lists their &quot;NTE152&quot; as equivalent to the 2SD880, but again most any TO-220 NPN should do. Perhaps the zener diode in use at D5 is different in some way or connected backwards? Or perhaps the DC output voltage at J3 is higher than +5.13 VDC when loaded as recommended? Also, make sure that R8 is 100 ohms. Too high a value here can cause a soft or lower turn-on of Q2 that might be responsible for the &quot;weird problems.&quot; D5. R8, and Q2 function basically as a &quot;power&quot; zener diode. When the voltage at J3 increases sufficiently to cause current to flow thru D5. That current flow thru R8 and, when sufficiently high, turns-on Q2. If the voltage is sufficient, then  the combined current of D5 and Q2 increases above 500 mA to blow the F2 fuse. You can test D5, R8, and Q2 separately with a variable DC power supply, DVM across the power supply, and a DC ammeter above the Q2 collector- D2 anode junction. Configure the rest as shown in Figure 10 on a separate piece of  copper-clad board. For this test, heat sinking Q2 to some extent would help as you won&#x27;t be lowing a fuse. Start with the power supply at 0 VDC and monitor the current. Slowly raise the voltage until the current is approx. 500 mA, quickly note the DC voltage, and drop the voltage back to zero to keep Q2 cool. Do reduce the voltage again back to zero as Q2 will be dissipating 2.5w  or so and likely getting quite warm. On the way up, you should note a fairly sharp &quot;knee&quot; above which the current sharply increases . 500 mA would blow F2, if present, and the voltage noted should be about +5.5V. If it is too close to the normal DC output at J3, then it can cause problems, as you are seeing. The &quot;knee&quot; should be sharp enough so the current thru this &quot;power&quot; zener is quite low at +5.13 volts or less. If it isn&#x27;t in your case, then experiment with either reducing R8 or trying a 5.6V diode and a higher value for R8, keeping the +6 V spec of the DDSs in mind. A long post, but I hope it helps to find your problem. -- 73, Paul, N2PK See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="282.html">&larr; Previous: Source for 2SD880</a><a href="284.html">Next: Re: Source for 2SD880 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="282.html">
+                    <div class="message-subject">Source for 2SD880</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Mar 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="283.html">
+                    <div class="message-subject">Re: Source for 2SD880</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="284.html">
+                    <div class="message-subject">Re: Source for 2SD880</div>
+                    <div class="message-meta">
+                        <span class="author">poppycachou</span> - Mar 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="285.html">
+                    <div class="message-subject">Re: Source for 2SD880</div>
+                    <div class="message-meta">
+                        <span class="author">David Hird</span> - Mar 21, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="288.html">
+                    <div class="message-subject">Re: Source for 2SD880</div>
+                    <div class="message-meta">
+                        <span class="author">Lou Macknik</span> - Mar 22, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

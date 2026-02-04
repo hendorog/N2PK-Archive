@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: USB Interface Connections - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/10/index.html">October</a> <span>/</span> Message #2138
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: USB Interface Connections</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Richard Stasiak</div>
+                            <div><strong>Date:</strong> October 21, 2006 at 11:02</div>
+                            <div><strong>Message:</strong> #2138</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi PaulThanks for your quick and comprehensive response.  I appreciate it very much.73Rick ve3mmOn Oct 21, 2006, at 11:26 AM, Paul Kiciak wrote: Hi Richard,Dave, G8KBB, will likely address many of your questions.Here is my response:&gt; 1) Has a convention been established for pin connections for the the &gt; USB PortB Bit6 VNA Power Detect signal on the db25?As I recall, this line looks for a +5V level from oneof the VNA power supplies. Assuming so, any of theunused inputs per my doc at:could be assigned. I suppose DB25, pin 13 is as goodas any for this. It&#x27;s probably a good addition even forparallel port apps. I was hesitant to assign one initiallyas I didn&#x27;t want to run out of port I/Os. But it now appearsthat inbound won&#x27;t be a problem and outbound has now beenmax&#x27;d out.&gt; is there a convention for the ADC2 SCLK signal on the db25?Yes, as you have already said and also shown on theabove URL, ADC1 and ADC2 SCLK are both on DB25, pin 7.There are NO other outbound pins available on the DB25to separate them.I have used Dave&#x27;s USB PCB in a small adapter box which hasa USB connector and a DB25 mate to the DB25 on my VNA. Youcan see my adapter box in &quot;USB-DB25 adapter box.pdf&quot; in theYahoo group files area.VNA4win works fine either with USB or the parallel portin this way. But VNA4win currently only supports detector#1 and only a slow one at that. A fast detector #1 defaultsto the 880 sample/sec rate if uncontrolled.Exeter supports both detectors on the parallel port and Ithink Dave has a modified DLL to allow Exeter to supportboth detectors via USB.My DOS software will never support USB.To maintain the flexibility of using either parallel portor USB for any given VNA, it would be desirable to havea single USB line control both ADC SCLKs. Each ADC has itsown chip select to differentiate them, if needed. I havefound no loss in function or performance on the parallelport by having a single ADC SCLK line.The ADC serial data in lines (SDI) are also both connectedto a single DB25 pin (2) for all the same reasons.But maybe Dave sees a reason not to common the ADC SCLKsthat might be unique to USB.-- 73, Paul, N2PKSee the N2PK VNA at:<a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2137.html">&larr; Previous: Re: USB Interface Connections</a><a href="2139.html">Next: VF oscillators available! &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2136.html">
+                    <div class="message-subject">USB Interface Connections</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Stasiak</span> - Oct 21, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2137.html">
+                    <div class="message-subject">Re: USB Interface Connections</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2138.html">
+                    <div class="message-subject">Re: USB Interface Connections</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Stasiak</span> - Oct 21, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2159.html">
+                    <div class="message-subject">Re: USB Interface Connections</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Oct 28, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

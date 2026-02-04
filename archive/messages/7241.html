@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Something new - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/02/index.html">February</a> <span>/</span> Message #7241
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Something new</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Tom Bruhns</div>
+                            <div><strong>Date:</strong> February 24, 2012 at 18:29</div>
+                            <div><strong>Message:</strong> #7241</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thanks for the suggestion, Dave.<br>
+<br>
+Actually, I&#x27;ve already considered some things like that, but the<br>
+<br>
+ further the design departs from the current version of Paul&#x27;s<br>
+<br>
+ original, the more the changes ripple through everything.  The<br>
+<br>
+ detectors really aren&#x27;t appropriate for that wide a frequency range,<br>
+<br>
+ and I want to keep this project moving smoothly along.  I&#x27;ve also<br>
+<br>
+ promised the group on my email list that I&#x27;ll control the price,<br>
+<br>
+ keeping it in the same range as the current design.  After I get<br>
+<br>
+ done with it, I have several other thoughts for projects.  Why stop<br>
+<br>
+ at covering 440, if I&#x27;m going to change that much?  But my own<br>
+<br>
+ personal needs right now are for a very frequency-stable VNA that<br>
+<br>
+ will cover HF and a little beyond.  I already have an HP8754 VNA<br>
+<br>
+ that covers up to 1.2GHz, and have access when I need it to an<br>
+<br>
+ HP8753E that goes to 6GHz.<br>
+<br>
+On the other hand, as part of the same work for which I&#x27;d like to<br>
+<br>
+ have the N2PK VNA, I need at least one and maybe two or three very<br>
+<br>
+ low phase noise, low spurious sources that will cover HF, at least,<br>
+<br>
+ and maybe a bit more,with resolution much better than 1Hz.  I have<br>
+<br>
+ notes on a design that I&#x27;ll probably try.  If others are interested<br>
+<br>
+ in something like that, maybe I can start another project...AFTER<br>
+<br>
+ this one is done.  ;-)  (By low phase noise/low spurious, I&#x27;m<br>
+<br>
+ talking about phase noise similar to a good 10MHz oscillator, better<br>
+<br>
+ than -110dBc/Hz at 10Hz offset and -160dBc/Hz or better floor, and<br>
+<br>
+ no spurs above -100dBc--ideally 20dB below that.  It&#x27;s possible I&#x27;ll<br>
+<br>
+ even use switched low-pass filters to keep harmonics similarly low.)<br>
+<br>
+Cheers,<br>
+<br>
+ Tom<br>
+<br>
+ On 2/24/2012 12:28 PM, Dave wrote:<br>
+<br>
+ <br>
+<br>
+Tom:<br>
+<br>
+   If you are going to change the DDS, consider the<br>
+<br>
+ AD9912.  It is specified for clock freq. up to 1 GHZ,<br>
+<br>
+ which would give 70cm coverage.<br>
+<br>
+Dave - WB6DHW<br>
+<br>
+ <br>
+<br>
+On 2/24/2012 10:18 AM, Tom Bruhns wrote:<br>
+<br>
+  <br>
+<br>
+Hi all,<br>
+<br>
+As many/most of you know, I&#x27;m working on a project to<br>
+<br>
+ have a batch of<br>
+<br>
+N2PK VNA boards built up by a surface-mount assembly<br>
+<br>
+ house. I got<br>
+<br>
+started on this because of interest in parts kits, but<br>
+<br>
+ soon realized<br>
+<br>
+that dividing up dozens of different parts into<br>
+<br>
+ hundreds of little<br>
+<br>
+envelopes, each with a label (ever notice how surface<br>
+<br>
+ mount parts don&#x27;t<br>
+<br>
+all have legible markings?), would take so much time<br>
+<br>
+ that it would<br>
+<br>
+actually be cheaper to have boards built in an<br>
+<br>
+ automated process, and<br>
+<br>
+just deliver the assembled (and tested for at least<br>
+<br>
+ basic operation)<br>
+<br>
+boards, provided we could get a big enough group<br>
+<br>
+ together. I also<br>
+<br>
+wanted to make some modifications to the design. The<br>
+<br>
+ biggest one at<br>
+<br>
+that time was to add the ability to lock the VNA<br>
+<br>
+ reference oscillator to<br>
+<br>
+an external 10MHz.<br>
+<br>
+I&#x27;m in the midst of building a prototype to make sure<br>
+<br>
+ that my circuit<br>
+<br>
+changes work out well and I can get the final layout<br>
+<br>
+ right. I sent Paul<br>
+<br>
+my schematics for his review, and the main comment I<br>
+<br>
+ got back was that<br>
+<br>
+it would be worth considering changing the DDS chips<br>
+<br>
+ from the AD9851 to<br>
+<br>
+the AD9951; the 9951 uses a 14 bit DAC instead of 10<br>
+<br>
+ bits, so the<br>
+<br>
+spurious-free range is a little greater, and it will<br>
+<br>
+ run at 400MHz<br>
+<br>
+instead of about 160MHz. That&#x27;s a big advantage: it<br>
+<br>
+ should let the VNA<br>
+<br>
+cover 2 meters. Well, I had already thought some about<br>
+<br>
+ doing that, and<br>
+<br>
+with his encouragement and the promise of some help<br>
+<br>
+ with the software<br>
+<br>
+changes needed to accommodate the different register<br>
+<br>
+ structure in the<br>
+<br>
+9951, I&#x27;m now planning to do that. My hope is to<br>
+<br>
+ extend the VNA&#x27;s<br>
+<br>
+frequency range to 170MHz, at least, so you can look a<br>
+<br>
+ ways down the<br>
+<br>
+skirt of a 146MHz bandpass filter, for example.<br>
+<br>
+I currently have a list of just over 50 people who<br>
+<br>
+ have been interested<br>
+<br>
+in the project. I&#x27;m sure not all of them will want a<br>
+<br>
+ board, but there<br>
+<br>
+should be enough to keep the build on track. They have<br>
+<br>
+ all been very<br>
+<br>
+encouraging to me as I&#x27;ve worked through the prototype<br>
+<br>
+ schematic, and<br>
+<br>
+when I told them that I might be able to extend the<br>
+<br>
+ frequency range, but<br>
+<br>
+they&#x27;d have to wait a couple more months for boards,<br>
+<br>
+ they were all very<br>
+<br>
+supportive. It&#x27;s too early to know for sure that it<br>
+<br>
+ WILL work, but I&#x27;m<br>
+<br>
+confident enough that I&#x27;m putting quite a bit of my<br>
+<br>
+ own time into it,<br>
+<br>
+and fully expect it to work well. I expect that the<br>
+<br>
+ VNA performance up<br>
+<br>
+to 60MHz will be slightly improved by the better DDS<br>
+<br>
+ dynamic range, and<br>
+<br>
+that performance above 60MHz to 170 (or whatever ends<br>
+<br>
+ up being<br>
+<br>
+practical) will be at least similar. I expect the cost<br>
+<br>
+ to be similar;<br>
+<br>
+the AD9951 is less than a dollar more than the AD9851,<br>
+<br>
+ but there are a<br>
+<br>
+few other places in the circuit where I&#x27;ll need to do<br>
+<br>
+ things<br>
+<br>
+differently. I continue to not expect to make a profit<br>
+<br>
+ on this (other<br>
+<br>
+than perhaps a board of my own), and expect that<br>
+<br>
+ assembled boards<br>
+<br>
+(without case, and not including the S-parameter test<br>
+<br>
+ set: the two<br>
+<br>
+directional bridges, attenuator and relays--I hope to<br>
+<br>
+ make those<br>
+<br>
+optionally available also) will cost in the vicinity<br>
+<br>
+ of US<br>
+<br>
+$300-350...possibly less if we get the volume high<br>
+<br>
+ enough! The price<br>
+<br>
+with no markup will probably be limited to those who<br>
+<br>
+ get in on the<br>
+<br>
+build; if I have a few extras built on speculation out<br>
+<br>
+ of my own pocket,<br>
+<br>
+I&#x27;ll probably want a little more for them. That seems<br>
+<br>
+ a reasonable<br>
+<br>
+incentive to get people to buy in and support the<br>
+<br>
+ build. I am NOT going<br>
+<br>
+to ask for any money until I have the design done to<br>
+<br>
+ my satisfaction.<br>
+<br>
+For those who don&#x27;t know me: I&#x27;m a recently retired<br>
+<br>
+ design engineer who<br>
+<br>
+spent over 30 years at Hewlett-Packard and Agilent<br>
+<br>
+ Technologies,<br>
+<br>
+designing a wide range of precision instrument<br>
+<br>
+ products. I have always<br>
+<br>
+had the expectation that the things I design will not<br>
+<br>
+ cause troubles in<br>
+<br>
+manufacturing and will be reliable in the hands of<br>
+<br>
+ customers, and I<br>
+<br>
+expect to bring that to this project too.<br>
+<br>
+If you&#x27;d like to get on my email list, just drop me a<br>
+<br>
+ note. I suppose<br>
+<br>
+it would be good if you could indicate if you just<br>
+<br>
+ want to keep track of<br>
+<br>
+what I&#x27;m doing, or you&#x27;re seriously interested in<br>
+<br>
+ buying in on the build.<br>
+<br>
+Cheers,<br>
+<br>
+ Tom<br>
+<br>
+k7itm@...</div>
+                    <div class="thread-nav"><a href="7240.html">&larr; Previous: Re: Something new</a><a href="7242.html">Next: Re: Something new &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7230.html">
+                    <div class="message-subject">Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7231.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Stacy Williams</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7232.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Nelson</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7234.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7236.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Dave</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7237.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Eugene Skopal</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7238.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Masaya Suzuki</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7239.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Phil Sittner</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7240.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7241.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 24, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7242.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7259.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">harry wang</span> - Feb 27, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7260.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">hideshi.tanaka</span> - Feb 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7261.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Stacy Williams</span> - Feb 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7262.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7263.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 29, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7264.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">wb4jfi</span> - Mar 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7265.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">freqresp</span> - Mar 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7269.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">J</span> - Mar 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7270.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7271.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7272.html">
+                    <div class="message-subject">Re: Something new</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Mar 03, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

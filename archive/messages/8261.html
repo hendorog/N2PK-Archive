@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring mOhms and nHenries - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/04/index.html">April</a> <span>/</span> Message #8261
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring mOhms and nHenries</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> john</div>
+                            <div><strong>Date:</strong> April 23, 2014 at 16:21</div>
+                            <div><strong>Message:</strong> #8261</div>
+                        </div>
+                    </div>
+                    <div class="message-body">There are many technical papers on<br>
+<br>
+ measuring PDN performance, some of the best can be found at Istvan<br>
+<br>
+ Novaks site: -<br>
+<br>
+<a href="http://www.electrical-integrity.com/" target="_blank" rel="noopener">http://www.electrical-integrity.com/</a><br>
+<br>
+In particular look for  his DesignCon2000<br>
+<br>
+ paper  &quot;Measuring Milliohms and Picohenrys in Power<br>
+<br>
+ Distribution Networks &quot;<br>
+<br>
+Regards<br>
+<br>
+John<br>
+<br>
+On 23/04/2014 21:40, junk@... wrote:<br>
+<br>
+ <br>
+<br>
+Hello guys !<br>
+<br>
+ I have a N2PK VNA (got it<br>
+<br>
+ from Ivan) that I use to measure characteristics of<br>
+<br>
+ power supplies, for example output impedance<br>
+<br>
+ including decoupling capacitors, also filters, etc.<br>
+<br>
+ It is very useful for this due to the very high<br>
+<br>
+ dynamic range.<br>
+<br>
+ Since the impedances I&#x27;m<br>
+<br>
+ measuring are very low, far from 50 ohms, more in<br>
+<br>
+ the milliohm range, I&#x27;m not using the reflection<br>
+<br>
+ bridge. I feed the RF OUT from the VNA to the device<br>
+<br>
+ under test through a coax connected to the power and<br>
+<br>
+ ground planes (through a DC blocking capacitor).<br>
+<br>
+ Then I measure the voltage on the power plane using<br>
+<br>
+ another coax to the VNA detector input (again,<br>
+<br>
+ through a DC blocking capacitor). It&#x27;s the same<br>
+<br>
+ technique as 4-terminal measurement with a precision<br>
+<br>
+ multimeter.<br>
+<br>
+ This<br>
+<br>
+ seems to work well, but I&#x27;m wondering about<br>
+<br>
+ calibration. I&#x27;m using Transmission mode, with open<br>
+<br>
+ and thru standards.<br>
+<br>
+ If I calibrate using a real<br>
+<br>
+ open standard (ie, nothing connected), it does not<br>
+<br>
+ correspond to the real &quot;zero ohm&quot; impedance case,<br>
+<br>
+ which has currents flowing in the cables. The &quot;open&quot;<br>
+<br>
+ calibration standard does not have these currents<br>
+<br>
+ flowing.<br>
+<br>
+ So, my open standard is<br>
+<br>
+ actually a short. The coax goes from VNA&#x27;s RF output<br>
+<br>
+ to the board under test, its shield is connected to<br>
+<br>
+ the ground plane, and its core to a DC blocking cap,<br>
+<br>
+ then to the same ground plane. For measurements I<br>
+<br>
+ shift the DC block cap&#x27;s leg to the power plane that<br>
+<br>
+ I want to test.<br>
+<br>
+ This should calibrate out<br>
+<br>
+ any leakage (for example, injected current<br>
+<br>
+ travelling also on the shield of the cable going to<br>
+<br>
+ the detector). This calibration seems to work much<br>
+<br>
+ better at low frequencies than using a real &quot;open&quot;<br>
+<br>
+ standard.<br>
+<br>
+ The &quot;thru&quot; standard is both<br>
+<br>
+ DC blocking caps in series. <br>
+<br>
+ It seems to work well. I&#x27;ve<br>
+<br>
+ measured va rious capacitors and the<br>
+<br>
+ capacitance/ESR/ESL values are right. The VNA&#x27;s<br>
+<br>
+ dynamic range is great, it can measure down to less<br>
+<br>
+ than 10^-4 Ohm !...<br>
+<br>
+ Do you think this way of<br>
+<br>
+ doing it makes sense ? The results agree nicely with<br>
+<br>
+ my soundcard impedance measurements from 10 Hz to 80<br>
+<br>
+ kHz in the range where it overlaps the VNA.<br>
+<br>
+ Also, I would like to use<br>
+<br>
+ dual detector mode. For example, the PSRR of a<br>
+<br>
+ regulator is defined as Vout/Vin. This means I have<br>
+<br>
+ to inject RF in the regulator&#x27;s input, and measure<br>
+<br>
+ voltages at the regulator&#x27;s input and output using<br>
+<br>
+ both detectors. The input voltage measurement is<br>
+<br>
+ needed to remove the impedance of what supplies the<br>
+<br>
+ regulator from the picture (it may have local caps,<br>
+<br>
+ etc).<br>
+<br>
+ So... Can I use reflection<br>
+<br>
+ mode in MyVNA without a reflection bridge, and if<br>
+<br>
+ so, will the results be right ? Or maybe s-parameter<br>
+<br>
+ mode...<br>
+<br>
+     <br>
+<br>
+ Thanks if you guys can help<br>
+<br>
+ me with that...</div>
+                    <div class="thread-nav"><a href="8260.html">&larr; Previous: Measuring mOhms and nHenries</a><a href="8262.html">Next: Re: Measuring mOhms and nHenries &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8260.html">
+                    <div class="message-subject">Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">pfcaillaud</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8261.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">john</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8262.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8263.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8264.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8269.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">pfcaillaud</span> - Apr 28, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

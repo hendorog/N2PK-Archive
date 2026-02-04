@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Max frequency? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/10/index.html">October</a> <span>/</span> Message #5136
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Max frequency?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Jeff Blaine AC0C</div>
+                            <div><strong>Date:</strong> October 21, 2009 at 22:04</div>
+                            <div><strong>Message:</strong> #5136</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Paul,   In looking at the simulation of the existing anti-alias<br>
+filter, I&#x27;m not sure about the Z.   Can you confirm the filter I/O design z is 50<br>
+ohms? <br>
+  Thanks!   73/jeff/ac0c  <br>
+<br>
+From: Ivan Makarov<br>
+Sent: Wednesday, October 21, 2009 8:44 PM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] Re: Max frequency?  <br>
+ HI Jeff, I guess the simplest approach would be to scale existing Paul&#x27;s<br>
+filter design.regards,Ivan ----- Original Message -----<br>
+From: &quot;Jeff Blaine AC0C&quot; To:<br>
+Sent:<br>
+Wednesday, October 21, 2009 9:28 PMSubject: Re: [N2PK-VNA] Re: Max<br>
+frequency?Ivan,After thinking about this a bit, to make the<br>
+harmonic mixing mode work, I need to build filters and a set of small<br>
+buffers to square the sine.From that, it&#x27;s about the same work to swap<br>
+in the 180 mhz oscillator and the filters on the VNA board. So I am thinking<br>
+to do that.For the filter, it looks like a 7-pole LP cauer with a 60 mhz<br>
+pass band, 120mhz stop band. I believe with the 180mhz, a 75mhz pass/150mhz<br>
+stop would work fine.I am wondering if anyone else had tried this<br>
+prior. And what design they used for the<br>
+filter?73/jeff/ac0cFrom: Ivan MakarovSent: Sunday, October<br>
+18, 2009 12:56 PMTo: N2PK-VNA@yahoogroup s.comSubject:<br>
+Re: [N2PK-VNA] Re: Max frequency?I have 180MHz oscillators for sale on<br>
+my WEB page<a href="http://www.makarov." target="_blank" rel="noopener">http://www.makarov.</a> ca/vna_payment. htmcombined<br>
+with a redesigned anti-aliasing filters it can push the VNAfrequency limit<br>
+to ~75MHz.As Paul pointed out, harmonic mode would be a simpler method<br>
+that may givegood results.Regards,IvanVE3iVM-----<br>
+Original Message ----- From: &quot;Jeff Blaine AC0C&quot; To:<br>
+Sent:<br>
+Sunday, October 18, 2009 1:16 PMSubject: Re: [N2PK-VNA] Re: Max<br>
+frequency?Would anyone else on the board have tried to push the<br>
+frequency up a bit?I think the anti-alias filter would need to be<br>
+reworked to allow frequenciescloser to the Nyquest frequency. There are of<br>
+course compromises at thishigher frequency as the 1st alias becomes more of<br>
+a problem.But I am hoping that some minimal use could be extracted as<br>
+the options(transverter or other VNA) are quite<br>
+unattractive.Thanks73/jeff/ac0cFrom: LasseSent:<br>
+Sunday, October 18, 2009 11:29 AMTo: N2PK-VNA@yahoogroup s.comSubject:<br>
+Re: [N2PK-VNA] Re: Max frequency?:-[Sorry to report my activity in<br>
+the lab has been very low, and I havestill to do the final testing of the<br>
+VNA. This should be done any daynow :) but when I get some spare time I<br>
+certainly will look into thefrequency expansion<br>
+too...CheersLassekeepwalking188 skrev:&gt;<br>
+Lasse,&gt;&gt; May I know if you were able to push the upper frequency<br>
+limit up a bit?&gt;&gt; I want to do some profiling of 70 mhz crystal<br>
+filters with this FB unit.&gt;&gt; It looks like the anti-alias filter<br>
+has a roll off a bit too low. And the&gt; dds has some roll<br>
+off.&gt;&gt; Curious what your results were. I&#x27;ve just now got my unit<br>
+working and have&gt; only started to play with the features. The DNR is a<br>
+huge improvement to&gt; the ten-tec unit it&#x27;s replacing.&gt;&gt;<br>
+73/jeff/ac0c&gt;&gt;&gt; --- In N2PK-VNA@yahoogroup s.com,<br>
+Lasse  wrote:&gt;&gt;&gt; Ahh, I missed the<br>
+74AC74 in the clock ckt...&gt;&gt;&gt;&gt; See if I get round to do some<br>
+experimenting with faster clocks and&gt;&gt; chips, once the basic unit is<br>
+up and running :)&gt;&gt;&gt;&gt; Cheers&gt;&gt;<br>
+/Lasse&gt;&gt;&gt;&gt; Paul Kiciak skrev:&gt;&gt;&gt;&gt;&gt; Hi<br>
+Lasse,&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; If I<br>
+have a clean 180 MHz oscillator, and redesing the filters,&gt;&gt;&gt;&gt;<br>
+shouldn&#x27;t it be possible to have the upper frequency limit to be<br>
+75~80&gt;&gt;&gt;&gt; MHz?&gt;&gt;&gt;&gt; Or is there other issues that<br>
+a noob like me don&#x27;t<br>
+understand?&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; The 74AC74<br>
+may not clock at 180 MHz but maybe you could swap&gt;&gt;&gt; it out for a<br>
+faster part - for example, a pair of Tiny Logic&gt;&gt;&gt; NC7SZ74&#x27;s come<br>
+to mind.&gt;&gt;&gt;&gt;&gt;&gt; Make sure the symmetry of your 180 MHz<br>
+XO is good enough&gt;&gt;&gt; for both the 7NC7SZ74&#x27;s and the<br>
+DDSs.&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</div>
+                    <div class="thread-nav"><a href="5135.html">&larr; Previous: Re: Max frequency?</a><a href="5137.html">Next: Re: Max frequency? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4110.html">
+                    <div class="message-subject">Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4111.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4123.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">in3otd</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4124.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4125.html">
+                    <div class="message-subject">Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Lasse</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4126.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4127.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Lasse</span> - Oct 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4128.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Alex Eban</span> - Oct 22, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4129.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">in3otd</span> - Oct 22, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4130.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 22, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4131.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 22, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4132.html">
+                    <div class="message-subject">Re: Possible Mixer Measurement Method</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 22, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5078.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">keepwalking188</span> - Oct 18, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5079.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Lasse</span> - Oct 18, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5080.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 18, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5081.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5082.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 18, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5088.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 19, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5089.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 19, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5090.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 19, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5094.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Oct 19, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5097.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 19, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5099.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5101.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5102.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5103.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5104.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5112.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5113.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 20, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5115.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5116.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5120.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5125.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5127.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5133.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5134.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5135.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Charlie Mazoch</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5136.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5137.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5138.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine AC0C</span> - Oct 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5140.html">
+                    <div class="message-subject">Re: Max frequency?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 22, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

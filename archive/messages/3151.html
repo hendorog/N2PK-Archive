@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Various n2pk s/w programs - OSL lenght limitations - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/01/index.html">January</a> <span>/</span> Message #3151
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Various n2pk s/w programs - OSL lenght limitations</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 27, 2008 at 19:48</div>
+                            <div><strong>Message:</strong> #3151</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dave,<br>
+<div class="quote"><br>
+ &gt; Of the various N2PK s/w programs out there, does anyone have &gt; a handle on their s/w limitations on _extending_ SOL reference plane??? &gt; Say, extending the reference plane 10, 20 or 100 feet away from &gt; the VNA?<br>
+</div><br>
+ The antenna matching example I have in my Part 1 PDF, pg 4-5, used 130 ft of low-los LMR-400 coax with OSL cal at the feedpoint. This was a fairly extreme matching example with a starting SWR=953:1 and it worked fine. I used one of my DOS reflection programs for that.<br>
+I haven&#x27;t tried any of the other programs in similar tests.<br>
+In general as far as the hardware is concerned, the main thing in doing remote OSL cals is that everything is stable. Temperature changes on the coax, say due to solar heating, between cal and DUT is likely to adversely affect accuracy. So, I&#x27;d recommend testing the antenna as soon as possible after the cal.<br>
+You can check any software for accuracy by testing a known DUT such as a series RC with a high Q mica capacitor. You can also use this DUT during your antenna testing to see if there is any measurement drift.<br>
+Did you get your VNA running?<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3150.html">&larr; Previous: Re: Talking to the VNA</a><a href="3153.html">Next: Re: Any USB to parallel port PCB&#x27;s availablity? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3146.html">
+                    <div class="message-subject">Various n2pk s/w programs - OSL lenght limitations</div>
+                    <div class="message-meta">
+                        <span class="author">David Garnier</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3151.html">
+                    <div class="message-subject">Re: Various n2pk s/w programs - OSL lenght limitations</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3154.html">
+                    <div class="message-subject">Re: Various n2pk s/w programs - OSL lenght limitations</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 28, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

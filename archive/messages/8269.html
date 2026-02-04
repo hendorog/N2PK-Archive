@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring mOhms and nHenries - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/04/index.html">April</a> <span>/</span> Message #8269
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring mOhms and nHenries</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> pfcaillaud</div>
+                            <div><strong>Date:</strong> April 28, 2014 at 09:27</div>
+                            <div><strong>Message:</strong> #8269</div>
+                        </div>
+                    </div>
+                    <div class="message-body"><div class="quote"><br>
+&gt; There are many technical papers on measuring PDN performance, some of the best can &gt; be found at Istvan&gt; Novaks site: - Thanks, very interesting read ! &gt; What is your lowest VNA test frequency?  50k. &gt; Normally power supply measurements&gt; are well below the VNA&#x27;s minimum 50 kHz test frequency. Yes. For the low end, I use a E-MU 0202 USB soundcard. It does 192ksps, and the usable analog bandwidth goes to about 80-90 kHz, which is nice.I use the same 4-terminal measurement technique : the headphone output injects current (through a resistor and DC blocking cap), and the microphone input measures voltage (again through a DC blocking cap). The input is balanced, which reduces ground loop problems. Its CMRR is not stellar, but it is enough to measure fractions of mOhm. I&#x27;ve written a little python script which does the acquisition using a log sine sweep. The calibration standards are a short (to substract ground current induced errors), and a 1 ohm resistor to ground (this calibrates out the varying impedance of the coupling capacitors, the soundcard, its voltage output level, gain, etc). It works pretty well.It can measure PSRR also. Since it has 2 inputs and 2 outputs it could even do complete s-parameters without moving cables. However the headphone output has a jack connector and a shared GND of course... which means the crosstalk between the two output channels is huge. So, no automated s-parameter tests for now.The results of this agree well with the VNA in the frequency band where they overlap (50k-80k). The soundcard sucks below 10 Hz because of the capacitors. &gt; For your power supply output impedance, &gt; have you tried your same hardware&gt; setup with OSL calibration in reflection mode? I&#x27;m going to try this. &gt; I&#x27;m not sure how you get the phase angle of the measured &gt; impedance with your hardware test setup in transmission mode &gt; unless you&#x27;re doing your own calcs. I&#x27;m not sure either... I&#x27;ve measured mostly |Z| (actually |G|) until now. Getting precise phase would need calibration of the electrical length of the test fixture... Also, precise absolute phase is less interesting for me than kinks in the phase curve (with accompanying bumps in amplitude) which indicate problems.  &gt; before adding the transformer or diff amp,&gt; short the detector coax and center together at the power supply &gt; end and then measure the transmission with and without this shorted &gt; cable end connected only to the power supply and distribution ground&gt; with, of course, the VNA DDS still exciting the power plane or PS &gt; output as it normally would. There is definitely a ground loop effect at low frequencies, it shows as a rise in measured impedance.I have just tried to calibrate it out, by using this configuration as an &quot;open&quot; standard. It kind of sometimes works but it is fiddly, and of course if the &quot;probes&quot; are moved, the calibration becomes invalid, so it&#x27;s not a good solution.I think I have a spare T1-6T transformer somewhere...<br>
+</div></div>
+                    <div class="thread-nav"><a href="8268.html">&larr; Previous: Re: VNA completed</a><a href="8270.html">Next: Splitter and bridge advices need &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8260.html">
+                    <div class="message-subject">Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">pfcaillaud</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8261.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">john</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8262.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8263.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8264.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8269.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">pfcaillaud</span> - Apr 28, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

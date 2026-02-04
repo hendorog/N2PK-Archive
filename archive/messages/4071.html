@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcement: myVNA V0.32 now available - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/10/index.html">October</a> <span>/</span> Message #4071
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Announcement: myVNA V0.32 now available</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> October 13, 2008 at 12:49</div>
+                            <div><strong>Message:</strong> #4071</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all<br>
+A new release of the myVNA application is now available.<br>
+There have been a lot of changes since the last one (0.29), so here<br>
+is a brief summary followed by some more detail. Apologies for the<br>
+long posting<br>
+Main changes: 	Inclusion of new (faster) alternative parallel port driver <br>
+a faster one 	New version of USB drivers (faster and needed for RF IV mode) 	Complete rewrite of S parameter logic 	Data may be saved in multiple file formats  permits loading<br>
+into zplots 	Separate control over phase step delay time for optimised<br>
+speed 	ERC and 10/12 term correction applied to reflection &amp;<br>
+transmission modes 	Option to set program limits &amp; defaults is included 	RF  IV mode added 	Added control on parallel ADC timeouts 	Don&#x27;t show &quot;calibration not loaded&quot; first time program is run 	Added keyboard shortcuts for scan buttons 	Copy to clipboard added to report and equivalent circuit views 	Lots of bug fixes and cleanups<br>
+The new parallel driver provides improved speed. I do not know how<br>
+compatible it is so you may select either at will. It permits scan<br>
+speeds of up to 2300 ADC conversions per second flat out. I also<br>
+needed to update the USB drivers to support RF IV mode so I took the<br>
+opportunity to make these faster too  with the same top speed. The<br>
+program now checks for the latest version of the USB code and won&#x27;t<br>
+run without it  but a copy of the new drivers is placed in the<br>
+installation directory for easy upgrade. Vnadll.dll also changed to<br>
+support this.<br>
+The S parameter code was a bit of a mess  thanks to good feedback<br>
+from Mike Collins, Paul and Tom it has been thoroughly overhauled and<br>
+now gives good results.<br>
+I was asked why saved trace data cannot be loaded into Zplots. I was<br>
+also asked for the ability to save extra data, so the file save<br>
+function may be set to save either in myVNA format (for reloading) or<br>
+in VNA4win format for Zplots or in an extended format for external<br>
+analysis.<br>
+The biggest new thing is support for Paul&#x27;s RF I-V mode. The software<br>
+supports single or dual detector on parallel or USB. Paul has kindly<br>
+tested out the single detector parallel port mode but I lack the<br>
+hardware to test all the modes. Been too busy coding to get the<br>
+soldering iron out. So, if you find bugs let me know  consider this<br>
+a bit experimental.<br>
+What have I not done? It was pointed out that I really ought to separate out the polar<br>
+display mode into a screen in its own right and make it available in<br>
+S parameter modes. Not in this build, sorry. Similarly I need to sort<br>
+out the rather messy log scan code. Perhaps next  getting RF I-V and<br>
+S modes right took longer than I expected. Oh, one other thing. To support people who power the VNA from the USB<br>
+bus, two versions of the USB code are available  the normal version<br>
+that says it wants less than 100mA and an option that wants 500mA. To<br>
+use the high power version you should program the USB hardware with a<br>
+different identifier  a new version of USBconfigure is also included<br>
+to permit that.<br>
+My unreserved thanks to Mike Collins, Tom Baier and especially to<br>
+Paul for their support in testing, feedback and ideas. ANyone I<br>
+forgot to list here, tell me and I&#x27;ll apologise.<br>
+Beer time.<br>
+73&#x27;s Dave</div>
+                    <div class="thread-nav"><a href="4070.html">&larr; Previous: Re: G8KBB USB I/F</a><a href="4072.html">Next: Re: G8KBB USB I/F &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4071.html">
+                    <div class="message-subject">Announcement: myVNA V0.32 now available</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Oct 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4087.html">
+                    <div class="message-subject">Re: Announcement: myVNA V0.32 now available</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Oct 16, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using VNA to measure crystal parameters - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/08/index.html">August</a> <span>/</span> Message #617
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Using VNA to measure crystal parameters</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Wes Stewart</div>
+                            <div><strong>Date:</strong> August 17, 2005 at 08:34</div>
+                            <div><strong>Message:</strong> #617</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Earlier on this topic I stated:<br>
+&quot;A true series RLC circuit will have minimum R and zero phase shift at the resonant frequency. Unfortunately, the shunt capacitance of a crystal modifies this situation and minimum R and zero phase do not occur at exactly the same frequency.&quot;<br>
+This effect is sometimes called &quot;spreading.&quot;<br>
+A couple of correspondents questioned this remark, wondering whether it was accurate, significant, or even measurable.<br>
+First, in a senior moment I said, &quot;minimum R&quot; when I meant minimum impedance.<br>
+I regret the error.<br>
+A further nuance is that the equivalent series resistance (ESR) is just that, an &quot;equivalent&quot;. There is an ohmic part; the lead and electrode resistance and a motional part; which can be thought of as &quot;friction&quot;, or the energy lost in the crystal.<br>
+This latter part is not a constant, but varies with the drive level on the crystal.<br>
+I have seen &quot;lazy&quot; or &quot;hard starting&quot; crystals that would have high ESR when beginning a drive sensitivity test at low drive.<br>
+As I increased the drive the ESR would come down to a reasonable level and stay there even as the drive was reduced back to the starting level.<br>
+In an oscillator application if you can get it started this may or may not be a problem, but imagine this crystal in a filter.<br>
+IMD anyone?<br>
+The nice simple series RLC shunt by Co circuit approximation is not a real circuit.<br>
+In reality, there are many modes present simultaneously and they all interact to some degree.<br>
+&quot;Spurious&quot; or more accurately &quot;unwanted modes&quot; are always present.<br>
+The various modes have differing temperature coefficients and as the temperature changes, they can actually cross over.<br>
+In oscillators, this effect is called an &quot;activity dip&quot;, where the oscillation quits or even jumps to a different mode.<br>
+If you happened to be measuring crystal parameters at this point, you don&#x27;t know what the hell you&#x27;ve got.<br>
+This effect is also drive level sensitive in some crystal cuts.<br>
+The spreading effect increases with increased Co / Cm and lower Q, thus it is usually move evident when measuring overtone crystals. Whether the effect is significant depends on the accuracy that is required.<br>
+Only the one making the measurement can decide whether it is important or not.<br>
+For educational and research purposes only, I have placed a document that might be of interest at:<br>
+www.qsl.net/n7ws/Crystal_Test.pdf<br>
+There is a typo in Figure 3 where Fs is mislabeled and calculating the frequency using the listed motional parameters of the sample gives a different frequency than specified.</div>
+                    <div class="thread-nav"><a href="616.html">&larr; Previous: VNA calculate Method</a><a href="618.html">Next: V-F OSCILLATOR OCT 10 UPDATE 1 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="605.html">
+                    <div class="message-subject">Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="606.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="607.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="608.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="609.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="611.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 15, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="617.html">
+                    <div class="message-subject">Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Aug 17, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

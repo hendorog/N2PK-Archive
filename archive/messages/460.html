@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Low Pass Filter Measurements and Questions - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/04/index.html">April</a> <span>/</span> Message #460
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Low Pass Filter Measurements and Questions</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> w0lwa</div>
+                            <div><strong>Date:</strong> April 21, 2005 at 13:26</div>
+                            <div><strong>Message:</strong> #460</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Paul<br>
+Thank you for your quick reply.<br>
+I do appreciate the &quot;long form.&quot; Incidentally, the reason I want to obtain all past posts is precisely because of correspondence like your reply to me.<br>
+I was trained as an engineer, but I have spent my life as a mathematician doing my engineering in my free time in my basement.<br>
+So, comments by experienced people like in this group are very helpful to me.<br>
+I knew how to do the analysis but would have thrashed a great deal before I got it right, so a post like yours speeds things along.<br>
+I knew from your notes (indeed I have read them) that there were issues above 60 MHz, but want to understand some<br>
+things about them.<br>
+It is very easy to set up a test with the VNA because the RF stays where it is supposed to.<br>
+My other setups require a huge amount of work to make sure RF is not flowing around where it shouldn&#x27;t.<br>
+Below 60MHz I can get pretty close to VNA values.<br>
+I&#x27;ve measured from 60MHz to 120MHz but need to get more points and worry about loose RF. The attenuation of the filter stays below -45db but I<br>
+think purity of the oscillator may not be great at the top end and loose RF limits my measuring capability.<br>
+thanks tom .<br>
+<br>
+ --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; Hi Lou, &gt;<br>
+<div class="quote"><br>
+&gt; Sorry for the long post that follows, but here it goes: &gt;<br>
+&gt; Apparently your font problem in Win2k, as evidenced by the strange &gt; jumble of text characters to the left of the 2nd plot, isn&#x27;t solved &gt; yet. Don&#x27;t have a clue yet about that. &gt;<br>
+&gt; Re the 2nd plot data itself, everything above 60 MHz is generally in &gt; question, as noted in other posts, due to the DDS 1st inverted<br>
+</div><br>
+alias. &gt;<br>
+<div class="quote"><br>
+&gt; From about 60 to 80 MHz, there is a sort of &#x27;no-man&#x27;s land&#x27; &gt; where the normal DDS signals at Fs are dropping off rapidly in &gt; amplitude while the 1st inverted alias signal levels at (Fclk-Fs) &gt; are rapidly rising in amplitude. &gt;<br>
+&gt; It&#x27;s hard to tell precisely, without additional measurements using a &gt; spectrum analyzer, but I&#x27;d estimate that your filter attenuation<br>
+</div><br>
+peak &gt; at 74 MHz is actually about right since, for Fclk=148.3 MHz, the &gt; desired signal is at 74 MHz while the 1st inverted alias is at &gt; 74.3 MHz - i.e. essentially the same frequency. &gt;<br>
+<div class="quote"><br>
+&gt; The amplitude of both, as seen on a spectrum analyzer, should be<br>
+</div><br>
+equal &gt; and very low relative to a normal DDS signal output below 50 MHz. &gt;<br>
+<div class="quote"><br>
+&gt; Above 74 MHz, the 1st inverted alias amplitude should be the larger. &gt;<br>
+&gt; The response appears symmetrical around 74 MHz because you&#x27;re<br>
+</div><br>
+likely actually &gt; looking mainly at a response to a signal below 74 MHz on<br>
+either/both sides. &gt;<br>
+<div class="quote"><br>
+&gt; I bet that&#x27;s confusing but, if you try your hand at some of the<br>
+</div><br>
+math, I &gt; think you&#x27;ll see what I&#x27;m talking about. &gt;<br>
+<div class="quote"><br>
+&gt; If you have access to a spectrum analyzer, you could actually see<br>
+</div><br>
+what &gt; is happening to the normal DDS signal and its 1st inverted alias as &gt; you increased the nominal DDS frequency. &gt;<br>
+<div class="quote"><br>
+&gt; The W7ZOI power meter will not be very helpful when there is an<br>
+</div><br>
+unknown &gt; mixture of signal frequencies and amplitudes. &gt;<br>
+<div class="quote"><br>
+&gt; I&#x27;d suggest that you might review Figures 4 to 6 and related text<br>
+</div><br>
+in Part 2 &gt; and also study other available DDS literature if you want to better<br>
+understand &gt; DDS aliases. &gt;<br>
+<div class="quote"><br>
+&gt; So far, I&#x27;ve been tacitly ignoring how all these various RF and LO<br>
+</div><br>
+DDS vector &gt; signal components are handled by the VNA detector. That gets to be<br>
+quite complex, &gt; especially after a variety of possible DUT transmission<br>
+possibilities &gt; are factored in. &gt;<br>
+<div class="quote"><br>
+&gt; At the RF DDS output at 60 MHz, the 1st inverted alias is at 88.3<br>
+</div><br>
+MHz and &gt; about -48 dBc if the anti-alias filter is nominal. This will also<br>
+roughly &gt; be the case for the LO DDS filter, although it attenuation curve is &gt; (intentionally) slightly different to enhance mixing at the desired &gt; frequency. Assuming the LO inverted alias is also about -48 dBc,<br>
+these two &gt; inputs, for a thru from RF DDS to the detector, puts the detector<br>
+output &gt; on the order of double that or -96 dBc. &gt;<br>
+<div class="quote"><br>
+&gt; Your filter&#x27;s response at &quot;60 MHz&quot; appears to be about 55 dB down<br>
+</div><br>
+per your &gt; plot. &gt;<br>
+<div class="quote"><br>
+&gt; Given that the inverted alias, in effect, starts out at about -96<br>
+</div><br>
+dBc before &gt; entering your filter, it seems to me very unlikely that your filter<br>
+is &gt; down more than 55+96=151 dB down at 60 MHz from its response at<br>
+88.3 MHz &gt; to make the inverted alias response dominant at the VNA detector<br>
+output. &gt; (Hope I did that all correctly ;&gt;) &gt;<br>
+<div class="quote"><br>
+&gt; Given all this, I was initially puzzled that your filter&#x27;s apparent<br>
+</div><br>
+attenuation &gt; dip at 58 MHz is not seen using the RF DDS and your power meter,<br>
+but I think I &gt; see why that could be the case now. &gt;<br>
+<div class="quote"><br>
+&gt; Your power meter can&#x27;t take advantage of the LO DDS and synchronous<br>
+</div><br>
+mixing. &gt; So, if your filter attenuation at 88 MHz is on the order of only<br>
+say 0 to 7 dB, &gt; then the power that your power meter sees at 88.3 MHz will exceed<br>
+the power &gt; at 60 MHz. This assumed poor attenuation seems plausible since its<br>
+attenuation &gt; at 74 MHz is only about 5 dB. &gt;<br>
+<div class="quote"><br>
+&gt; The only ways to know for sure is to measure all this with a<br>
+</div><br>
+spectrum analyzer, &gt; or a VHF receiver, or a wider range VNA, or an N2PK VNA with a<br>
+transverter. &gt;<br>
+<div class="quote"><br>
+&gt; In any case, I&#x27;d say the filter&#x27;s apparent attenuation dip at 58<br>
+</div><br>
+MHz, as &gt; measured with your VNA is real, and that your test results are also<br>
+likely &gt; showing a problem with your filter&#x27;s attenuation around 74 MHz and<br>
+likely above &gt; as well. &gt;<br>
+<div class="quote"><br>
+&gt; In general, due to all this complexity it is recommended that users<br>
+</div><br>
+resist &gt; the temptation to go above a programmed DDS frequency of 60 MHz! &gt;<br>
+<div class="quote"><br>
+&gt; -- &gt; 73, &gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a><br>
+</div></div>
+                    <div class="thread-nav"><a href="459.html">&larr; Previous: New file uploaded to N2PK-VNA </a><a href="461.html">Next: Re: Question about Past Posts:  Perl Script &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="455.html">
+                    <div class="message-subject">Low Pass Filter Measurements and Questions</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Apr 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="456.html">
+                    <div class="message-subject">Re: Low Pass Filter Measurements and Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 20, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="460.html">
+                    <div class="message-subject">Re: Low Pass Filter Measurements and Questions</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Apr 21, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

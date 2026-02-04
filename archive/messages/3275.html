@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDS and Shielded Detectors - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/03/index.html">March</a> <span>/</span> Message #3275
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>CDS and Shielded Detectors</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 26, 2008 at 18:59</div>
+                            <div><strong>Message:</strong> #3275</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+As Dietmar, DL2BZE, has just posted in &quot;My Re-built VNA&quot;, there has been some &#x27;behind-the-scenes&#x27; activity to take advantage of one of the features or strengths of Correlated Double Sampling (CDS).<br>
+That feature is that the open detector calibration step for transmission can be frequently eliminated with CDS, thereby saving time and improving accuracy even for relatively high insertion loss DUTs where the detector offset drift can be an issue. Eliminating the dependency on detector drift also means that the calibration can generally be re-used for a longer period of time.<br>
+However, by eliminating that open cal step, some coupling issues between the RF DDS and the Detector have been identified in varying degrees for the few VNAs tested so far in this way.<br>
+Eliminating the open cal step essentially lets each VNA user see that coupling for his VNA simply by not inserting a DUT when requested by a CDS compatible test program and sweeping anyway.<br>
+Of the VNAs testing this way so far, there has been a fairly wide range of coupling numbers ranging from well below -100 dB to around -70 dB near 60 MHz for one VNA tested.<br>
+There are two ways to address this coupling. One is to reduce the coupling (i.e. improve the isolation). The other is to re-introduce the open detector calibration step to attempt to account for it.<br>
+My beta CDS compatible transmission test programs allow for an optional Isolation calibration.<br>
+However, since this &quot;Isolation&quot; correction may depend on port terminations in some cases, it is generally best to reduce the coupling as much as possible.<br>
+Dietmar&#x27;s posting and photos show a very fine example of shielding and filtering virtually all possible coupling paths, primarily between the DDSs and Detector #2. Dietmar focused on Detector #2 as it can generally used for transmission while Detector #1 can be used for reflection where the coupling tends to be less of an issue.<br>
+In the N2PK folder of the Photos area here, I have posted some pictures of my efforts to only shield the detector on an original ExpressPCB PCB. These changes are much less extensive than Dietmar&#x27;s.<br>
+There are also two &quot;No DUT&quot; sweeps there that show the isolation with the detector partially shielded (lid off) and fully shielded (lid on).<br>
+Fully shielding the detector reduces the open detector coupling by about 20 dB below 50 MHz. The fully shielded coupling below 50 MHz is around -125 dB or better. The actual improvement may be more since the coupling for the fully shielded detector appears to have fallen very close to the noise floor. Additional averaging would be required to see the signal separated from the noise.<br>
+Note that there is no RF DDS xfmr here and also that the anti-alias filters have been scaled up to a higher cut-off for the 156.25 MHz Connor Winfield XO used here per my recent Yahoogroup post. I didn&#x27;t use the RF DDS xfmr mainly because I didn&#x27;t have one. This PCB is to be used in my version of VE7IT&#x27;s standalone VNA (SVNA).<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3274.html">&larr; Previous: Ping K8JQ</a><a href="3276.html">Next: Revised anti-alias filters &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3273.html">
+                    <div class="message-subject">My Rebuilt VNA</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Mar 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3275.html">
+                    <div class="message-subject">CDS and Shielded Detectors</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3283.html">
+                    <div class="message-subject">Re: My Rebuilt VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 27, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

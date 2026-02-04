@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debugging RF-IV board - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/11/index.html">November</a> <span>/</span> Message #8525
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Debugging RF-IV board</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> wb1000000</div>
+                            <div><strong>Date:</strong> November 23, 2014 at 04:48</div>
+                            <div><strong>Message:</strong> #8525</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi,A few years ago I built my N2PK VNA v5.2 with USB. It appears to work very well!Now I want to do some more accurate impedance measurement so I built the RF-IV board. But so for I do not get any meaningful results... Is there a way to troubleshoot the board? So far I have checked:- 3.3V at all the switches, the board requires around 5 mA from a 5V supply (assuming this low current value is accurate).- Checked the switch lines by toggling in the myVNA &quot;Test Hardware I/O&quot;. I found the one connected to U120 was not properly soldered so that has been corrected (can this cause damage to the IC?).- With a 4-Point LCR meter measure the resistance of the 12 turns of each coil. Comes out on both to about 300 mOhm so hopefully no shorts.- With the myVNA signal generator apply a 1 MHz signal on RF IN, switch low, DUT open, results in a (very noisy) 300 mVpp sine on the DUT on my scope. After both the transformers and on DET OUT I only measure noise. So that might explain the bad results but I don&#x27;t know what&#x27;s wrong...I&#x27;m quite new to this so anybody have an idea what could be wrong? Are the transformers suspect or did I damage the switches? I what direction should I look? Any more measurements I could do to check? Any help would be appreciated!Thanks in advance and kind regards,Jasper</div>
+                    <div class="thread-nav"><a href="8524.html">&larr; Previous: Re: N2PK parts</a><a href="8526.html">Next: Re: [Bulk] [N2PK-VNA] Debugging RF-IV board &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8525.html">
+                    <div class="message-subject">Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">wb1000000</span> - Nov 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8526.html">
+                    <div class="message-subject">Re: [Bulk] [N2PK-VNA] Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8529.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">wb1000000</span> - Nov 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8531.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8537.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">wb1000000</span> - Nov 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8542.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">wb1000000</span> - Nov 29, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8543.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 29, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8557.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">wb1000000</span> - Jan 05, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8558.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8559.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8560.html">
+                    <div class="message-subject">Re: Debugging RF-IV board</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 05, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

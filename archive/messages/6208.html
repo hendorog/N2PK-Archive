@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Converting input Z and S11 to S21 - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/10/index.html">October</a> <span>/</span> Message #6208
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Converting input Z and S11 to S21</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> October 17, 2010 at 01:59</div>
+                            <div><strong>Message:</strong> #6208</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dan,<br>
+<div class="quote"><br>
+ &gt; ...So, given that particular &quot;input&quot; Z (and S11, if it matters), and a known load of 50+j0, how do I get complex S21? &gt;<br>
+</div><br>
+<br>
+As the formula you reference on pg 65 of AN95-1 says, you&#x27;ll also need (normalized) values for z21 and z12 in addition to values for z11 and z22.<br>
+Note that Z11 is not the same as the &#x27;input Z&#x27; that you calculated<br>
+but your value of S11 is correct.<br>
+For example:<br>
+Z11 = V1/I1 when I2=0<br>
+and<br>
+Z21 = V2/I1 when I2=0<br>
+I didn&#x27;t see where this is said in the app note but you can see it from the definitions for Z-parameters:<br>
+V1 = Z11*I1 + Z12*I2<br>
+V2 = Z21*I1 + Z22*I2<br>
+For (most) passive networks, Z21=Z12 but there&#x27;s no similar &#x27;guarantee&#x27; in general for Z11 and Z22. For example, consider a network that has 50 ohms to gnd at one port, 1 ohm to gnd at the 2nd port, and 1000 ohms between ports. Z11 clearly does not equal Z22 for this network.<br>
+But for your transmission line, symmetry can normally be invoked so Z11=Z22 and Z21=Z12 and similarly S21=S12 and S11=S22.<br>
+Note also that the formulas on pg 65 are normalized by Zo per pg 68 so<br>
+z11 = Z11/Zo etc...<br>
+Anyway, you&#x27;ll need values for all four Z-parameters to compute all four S-parameters.<br>
+But I suspect that, once you understand this, you&#x27;ll decide you don&#x27;t want to use Z-parameters.<br>
+I think you&#x27;re better off thinking and calculating in terms of S-parameters which are defined on pg 12 of the app note and repeated here:<br>
+b1 = S11*a1 + S12*a2<br>
+b2 = S21*a1 + S22*a2<br>
+The academic guys like to normalize the a&#x27;s and the b&#x27;s to sqrt(Zo) but I find it easier to remember that the a&#x27;s express the incident voltages and the b&#x27;s express the reflected voltages.<br>
+So<br>
+S11 = b1/a1 when a2=0<br>
+S21 = b2/a1 when a2=0<br>
+In other words, S11 is the complex voltage reflected from port 1 divided by the complex voltage incident on port 1 when the incident voltage on port 2 is zero. The way you make the incident voltage on port 2 zero if the source is on port 1 is to make the load on port 2 equal to Zo. This is needed since b2 is NOT zero and must be absorbed in the load.<br>
+Understand all this and you should be able to figure out the S-parameters given what you know about the transmission line.<br>
+So, calculate S11 and S21 directly and you have S12 and S22 for your (uniform) transmission line!<br>
+73 Paul N2PK</div>
+                    <div class="thread-nav"><a href="6207.html">&larr; Previous: Converting input Z and S11 to S21</a><a href="6209.html">Next: Re: Converting input Z and S11 to S21 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6207.html">
+                    <div class="message-subject">Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Dan</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6208.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6209.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6210.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6211.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6213.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Dan</span> - Oct 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6214.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6215.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6216.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6219.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6220.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6225.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6226.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6233.html">
+                    <div class="message-subject">Re: Converting input Z and S11 to S21</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Oct 19, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Q measurement - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/02/index.html">February</a> <span>/</span> Message #5538
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Q measurement</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> swetterlin</div>
+                            <div><strong>Date:</strong> February 09, 2010 at 07:18</div>
+                            <div><strong>Message:</strong> #5538</div>
+                        </div>
+                    </div>
+                    <div class="message-body">The key thing to recognize about high-Q measurements is that, by the very definition of Q, you are trying to measure a resistance that is swamped by a far larger inductive reactance. If you were trying to measure a 0.6 ohm resistor that was in series with a 60 ohm resistor, the first thing you would do is get rid of the 60 ohm resistor, to fully expose the target resistance. That is exactly what you do with Paul&#x27;s suggestion of resonating the coil with a series capacitor--you are getting rid of the reactance to fully expose the resistance.<br>
+If you want to minimize the impact of the capacitor Q, Digi-Key has Cornell-Dubilier mica capacitors with Q as high as 2000, though the larger values cost several bucks each. For low frequencies, where physical size does not itself create problems, I would think air variable tuning capacitors would be fine. Or, as Paul stated, maybe what you really care about is the Q of the coil in combination with a capacitor it will ultimately be resonating with in your circuit.<br>
+Also, when testing with everything sprawled on your benchtop, be sure to keep the capacitor out of the magnetic field of the coil. I found I could alter the resistance measurement by putting the tip of a dental probe (plastic body, short metal tip) near the coil.<br>
+Regarding terminations: Every BNC termination I have, including one from Tektronix, is only in the ballpark of 50 ohms. Not a lot of precision there. I suspect that some terminations are intentionally skewed at low frequency to offset what happens to them at 2 GHz.<br>
+Sam W.<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Gary Lins&quot;  wrote: &gt; &gt; Been playing with this and Paul is right on with the cal standard.<br>
+Used a Microwave NO load with a adapter and now getting A near 260!<br>
+Guess I better start looking into constructing some good standards!!!<br>
+Best not sell the 4342<br>
+yet.<br>
+Thanks fellows now have all kind of thinks to look for.<br>
+May make it through the winter yet.<br>
+Gary &gt;<br>
+ ----- Original Message -----<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ From: Paul Kiciak<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ To: N2PK-VNA@yahoogroups.com<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ Sent: Monday, February 08, 2010 9:14 PM &gt;<br>
+ Subject: Re: [N2PK-VNA] Q measurement &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ Hi Gary, &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ Thanks for the added detail and, obviously, a &gt;<br>
+ Q of 97 is more plausible than the 0.002 first reported! &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ Q measurements are one of the most difficult to &gt;<br>
+ get good accuracy. One of the key limitations &gt;<br>
+ is uncertainty in the load standard. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ The uncertainty primarily lies in the value of &gt;<br>
+ the load standard reactance. Its resistance is less &gt;<br>
+ critical. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ OSLC or LLC calibration can reduce that uncertainty and &gt;<br>
+ the use of an RFIV Test Head improves high-Z &gt;<br>
+ measurement accuracy and stability of the &gt;<br>
+ calibration with time. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ As a quick test, what you might try is to add &gt;<br>
+ a series capacitor, whose Q is very high (&gt;1000), &gt;<br>
+ that will resonate with the inductor near 8 MHz. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ A good mica capacitor would probably suffice. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ This reduces the impedance to nearly a resistive &gt;<br>
+ component only, Rs&#x27;. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ Then calculate Q using your measured Xs for the inductor &gt;<br>
+ alone and Rs&#x27; using Q=Xs/Rs&#x27;. The Q thus calculated &gt;<br>
+ is actually for the combination of L and C, so the &gt;<br>
+ inductor Q is still higher and can be estimated if &gt;<br>
+ one knows the capacitor Q. For example, let&#x27;s say &gt;<br>
+ you measure Q this way at 200 and the capacitor Q &gt;<br>
+ is 1000, then the inductor Q can be estimated as &gt;<br>
+ 1/((1/200) - (1/1000)) = 250. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ On the other hand, frequently what is needed is the Q &gt;<br>
+ for a tuned circuit, so the combined Q is OK as is. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ BTW, I assume you are measuring Q at 8 MHz using both &gt;<br>
+ the VNA and the HP 4342 - yes? &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ --<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ 73,<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ Paul, N2PK &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+ See the N2PK VNA at: &gt;<br>
+ <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;</div>
+                    <div class="thread-nav"><a href="5537.html">&larr; Previous: Re: Q measurement</a><a href="5539.html">Next: Re: Q measurement &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5529.html">
+                    <div class="message-subject">Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Gary</span> - Feb 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5530.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5531.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5532.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5533.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5534.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5535.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5536.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Tregellas Family</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5537.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Feb 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5538.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Feb 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5539.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5540.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5541.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Feb 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5542.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Feb 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5543.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5544.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5545.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5546.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Claudio Girardi</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5547.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5548.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5549.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5550.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5551.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">swetterlin</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5552.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Don Hackler</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5553.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">n2pk2001</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5554.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5555.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5556.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5557.html">
+                    <div class="message-subject">Re: Q measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Don Hackler</span> - Feb 11, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

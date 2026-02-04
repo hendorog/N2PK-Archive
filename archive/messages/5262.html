@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Modified Reflection Bridge build - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/11/index.html">November</a> <span>/</span> Message #5262
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Modified Reflection Bridge build</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Kerry</div>
+                            <div><strong>Date:</strong> November 27, 2009 at 14:37</div>
+                            <div><strong>Message:</strong> #5262</div>
+                        </div>
+                    </div>
+                    <div class="message-body">My imperfect understanding (and I&#x27;m sure Paul and/or others will correct me if I&#x27;m wrong<br>
+:)<br>
+) is that the VNA program &quot;assumes&quot; that the conditions that it encounters during calibration are &quot;perfect&quot; and the results that it obtains from the DUT are compared to its calibration results.<br>
+In those circumstances, imperfections of the bridge are largely irrelevant.<br>
+But I found the shortcomings of the MiniCircuits transformer irritating; I like things to be as good as I can make them.<br>
+Besides, a better bridge can be used as a &quot;conventional&quot; bridge separately from the VNA if desired.<br>
+I replaced the MiniCircuits transformer with a homebrew one.<br>
+I think I may have posted here about this but I can&#x27;t get the Search function to work.<br>
+I used 10 turns of 0.3mm ECW twisted bifilar on a FB-73-2401; this is a pretty standard balun design but there are others.<br>
+The difference in performance is profound.<br>
+Frequency MHz	Bridge 1		Bridge 2	 10		<br>
+<br>
+ 41		<br>
+<br>
+ 39.3	 20		<br>
+<br>
+ 34.6		<br>
+<br>
+ 38.6	 30		<br>
+<br>
+ 34.6		<br>
+<br>
+ 37.5	 40		<br>
+<br>
+ 31.7		<br>
+<br>
+ 37.8	 50		<br>
+<br>
+ 26.1		<br>
+<br>
+ 38.0	 100		<br>
+<br>
+ 22.5		<br>
+<br>
+ 37.4	 200		<br>
+<br>
+ 20.5		<br>
+<br>
+ 34.7	 300		<br>
+		<br>
+<br>
+ 30.6	 400				<br>
+<br>
+ 36.9	 500				<br>
+<br>
+ 23.9	 600				<br>
+<br>
+ 18.8	 			 					 	<br>
+<br>
+Directivity (dB)			 					 					<br>
+ Bridge 1; MiniCircuits transformer Bridge 2; 10 turns twisted bifilar, 0.3mm ECW on FB73-2401.<br>
+I also made a new PCB for one of my bridges; it&#x27;s mirror-reversed so that, with the layout of the front panel of my VNA, it can be used &quot;right-way-up&quot;.<br>
+But I copied Ivan&#x27;s layout faithfully so that would not make any performance difference.</div>
+                    <div class="thread-nav"><a href="5261.html">&larr; Previous: An inquiry and a question</a><a href="5263.html">Next: Re: Modified Reflection Bridge build &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5259.html">
+                    <div class="message-subject">Modified Reflection Bridge build</div>
+                    <div class="message-meta">
+                        <span class="author">Barry VK5ZBQ</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5260.html">
+                    <div class="message-subject">Re: Modified Reflection Bridge build</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5261.html">
+                    <div class="message-subject">An inquiry and a question</div>
+                    <div class="message-meta">
+                        <span class="author">Saad Mahaini</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5262.html">
+                    <div class="message-subject">Re: Modified Reflection Bridge build</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5263.html">
+                    <div class="message-subject">Re: Modified Reflection Bridge build</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5264.html">
+                    <div class="message-subject">Re: Modified Reflection Bridge build</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5266.html">
+                    <div class="message-subject">Re: Modified Reflection Bridge build</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Nov 27, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA troubles - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/01/index.html">January</a> <span>/</span> Message #5441
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA troubles</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Gary Lins</div>
+                            <div><strong>Date:</strong> January 04, 2010 at 21:22</div>
+                            <div><strong>Message:</strong> #5441</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Reprogrammed the eeprom to make sure it has n2pk<br>
+vna v5 (fx2lp) in it.  checked the voltages and no joy, also the signal<br>
+generator won&#x27;t work.  I am going to have to read up on how to use the<br>
+debugger now.  This look like it is going to be a real bear plus it is<br>
+almost to cold to work in my shop.  Very discouraging.   I will<br>
+get back when I get this debug figured out.  Thanks  Gary<br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+david529007<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Monday, January 04, 2010 6:05<br>
+<br>
+PM<br>
+ Subject: [N2PK-VNA] Re: VNA<br>
+troubles<br>
+  <br>
+<br>
+ ok let&#x27;s assume you used the right version.The &quot;checksum&quot; is not a<br>
+<br>
+checksum - it is the results of reading from the USB interface.What<br>
+<br>
+the bytes mean is this:00 - last command sent (zero means you have not<br>
+<br>
+sent a command, that&#x27;s all)40 - Bit 6 set is saying that as far as the<br>
+<br>
+interface is concerned, it thinks there is no power being applied to the VNA.<br>
+<br>
+Have you applied power to it? Specifically here it is just checking the 5V<br>
+<br>
+line but you must provide all power requirements for the VNA especially as you<br>
+<br>
+are getting ADC timeouts, the supplies to the detector sections.80 - port<br>
+<br>
+A data lines. All output lines are low and the ADC SDO input line is high (bit<br>
+<br>
+7 is &#x27;1&#x27;)00 - port B data lines low - note here that ADC2 SDO line is low<br>
+<br>
+not high and bit 6 is low, which confirms no power is being applied to the VNA<br>
+<br>
+5V line00 - there are no ADC results waiting to be readI would<br>
+<br>
+check power then start by checking that the DDS functions correctly by using<br>
+<br>
+the Signal Generator function. If that does not work, check the logic levels<br>
+<br>
+of the control lines from the USB controller to the rest of the circuitry<br>
+<br>
+using the Debug IO functionsDave--- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;Gary Lins&quot;  wrote:&gt;&gt; Ok I think I would have<br>
+<br>
+used n2pk vna v5 (fx2lp) per the instructions, but it has been a couple of<br>
+<br>
+weeks and I am sure going to recheck it. Thanks Gary&gt; ----- Original<br>
+<br>
+Message ----- &gt; From: david529007 &gt; To: N2PK-VNA@yahoogroup s.com<br>
+<br>
+<div class="quote"><br>
+&gt; Sent: Monday, January 04, 2010 4:20 PM&gt; Subject: [N2PK-VNA]<br>
+</div><br>
+<br>
+Re: VNA troubles&gt; &gt; &gt; &gt; You presumably used the<br>
+<br>
+Program function of USBconfigure to write a 7 byte string into the EEPROM. In<br>
+<br>
+doing that you would have selected a configuration to program from a drop down<br>
+<br>
+list on that screen. If you chose the original version as opposed to one of<br>
+<br>
+the V5 versions then the ADC data line will appear to be inverted giving rise<br>
+<br>
+to ADC timeout messages.&gt; &gt; Therefore whilst it is not the only<br>
+<br>
+possible fault, it is an obvious first point to check&gt; &gt;<br>
+<br>
+Dave&gt; &gt; --- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;Gary Lins&quot;  wrote:&gt; &gt;&gt; &gt; I don&#x27;t remember<br>
+<br>
+seeing a USB drop down list, maybe I missed something important? I used the<br>
+<br>
+G8KBB usb configure software and set it up for xp. Everything was fine except<br>
+<br>
+step 13. Gary&gt; &gt; ----- Original Message ----- &gt; &gt; From:<br>
+<br>
+david529007 &gt; &gt; To: N2PK-VNA@yahoogroup s.com<br>
+<br>
+<div class="quote"><br>
+&gt; &gt; Sent: Monday, January 04, 2010 2:47 PM&gt; &gt; Subject:<br>
+</div><br>
+<br>
+[N2PK-VNA] Re: VNA troubles&gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+<br>
+<div class="quote"><br>
+&gt; That response shows that the USB interface is working so the problem lies<br>
+</div><br>
+<br>
+elsewhere&gt; &gt; &gt; &gt; Just to confirm - what settings did you<br>
+<br>
+use from the USB configure drop down list?&gt; &gt; &gt; &gt;<br>
+<br>
+Dave&gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;Gary Lins&quot;  wrote:&gt; &gt; &gt;&gt; &gt; &gt; Hello<br>
+<br>
+<div class="quote"><br>
+&gt; &gt; &gt; &gt; &gt; &gt; I just finished populating a version 5<br>
+</div><br>
+<br>
+board and am having trouble. After installing the USB drivers, my check sum in<br>
+<br>
+step 13 is 00 40 80 00 00. Have reinstalled the drivers and same results. I<br>
+<br>
+have also tried to run the software (myvna) and get adc timeout error, any<br>
+<br>
+ideas? Thanks Gary&gt; &gt; &gt; Gary Lins&gt; &gt; &gt;&gt;<br>
+<br>
+<div class="quote"><br>
+&gt;&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5440.html">&larr; Previous: found something</a><a href="5442.html">Next: Re: found something &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5428.html">
+                    <div class="message-subject">VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5430.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5432.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5433.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5434.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5438.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5441.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5443.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5445.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5450.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5460.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5461.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5462.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5464.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5465.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5466.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5467.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5468.html">
+                    <div class="message-subject">Re: VNA troubles</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5469.html">
+                    <div class="message-subject">VNA Power supply</div>
+                    <div class="message-meta">
+                        <span class="author">Saad Mahaini</span> - Jan 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5471.html">
+                    <div class="message-subject">Re: VNA Power supply</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

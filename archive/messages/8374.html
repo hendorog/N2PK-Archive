@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: N2PK use with VNWA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/08/index.html">August</a> <span>/</span> Message #8374
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: N2PK use with VNWA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Wolfgang Buesser</div>
+                            <div><strong>Date:</strong> August 25, 2014 at 11:24</div>
+                            <div><strong>Message:</strong> #8374</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul,<br>
+this is becoming pretty sophisticated:<br>
+So the effective resolution-BW in VVM-mode is not determined by the ADC-BW alone.<br>
+Say the frequency of an extremely stable external source is off by 5Hz. Then at the output of the mixer you will see the 5Hz beat (for a fixed phase-setting). If you QUICKLY switch the phase by 90 deg and calculate the RMS of both measurements you are fine. Now if by chance the beat-frequency is such, that the phase of the beat changes by 90 deg by the time required to switch from I to Q you can get anything between 0 and sqrt(2) times the true RMS-value.<br>
+So when using the VVM with asynchronous signals you get a SINC-like behaviour when tuning the test-signal. The width of the sidelobs is determined by the time it takes the software to go around 2pi with the phase-switching (narrower with more samples). The SINC will only end once the beat falls out of the ADC-bandwidth. Would be interesting to see if that can be measured!<br>
+Now what does that mean if you are trying to measure the phase-noise of a free-running oscillator. Obvioulsy the noise will get shaped by the same SINC-like transfer. How does that affect the result? Actually do you only measure phase-noise? The way Ivan suggests to make the measurement I think you measure both phase AND amplitude-noise as you are only on one-side of the carrier.<br>
+I think there are many interesting things to experiment with. BTW: I would like to play around with my own software routines addressing the DDS-registers and ADC at low-level. Unfortunately I am not familiar with WINDOWS at all. Do you know if the details of the USB-interface have been disclosed/documented, so that I could write my own linux-driver without going threough the pain of creating my own firmware for the Cypress-uC?<br>
+73 Wolfgang<br>
+<br>
+ On Mo, 2014-08-25 at 10:07 +0000, Paul Kiciak paul@... [N2PK-VNA] wrote:<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; Hi Wolfgang, &gt;<br>
+&gt; Well, the ADC BW is pretty close but it also &gt; indirectly expresses the sampling rate. Check<br>
+&gt; the ADC spec sheet for more details. &gt;<br>
+&gt; At the wider ADC BW&#x27;s tho, the 32 phase sample collection &gt; will take less time and hence the relative frequency &gt; error is less critical. &gt;<br>
+&gt; As you said, synchronous is best. &gt;<br>
+&gt; Nonetheless, 32 samples with say 1 Hz error seems to &gt; provide reliable amplitude data but I have not attempted<br>
+&gt; a precise analysis to quantify these relationships. &gt;<br>
+&gt; For now, I would suggest a &#x27;modus operandi&#x27; would be to &gt; start with 4 samples and increase the number of phase<br>
+&gt; samples and tighten the delta(F) only if excessive<br>
+&gt; harmonic content in the RF source demands it - ie so<br>
+&gt; you need additional harmonics suppressed. &gt;<br>
+&gt; But for any typical RF source with say the 3rd 30 dB down &gt; and 15 dB down from that detection efficiency, the 3rd can &gt; influence the apparent fundamental only about +/-0.05 dB, &gt; four phase samples (with no additional suppression of the<br>
+&gt; 3rd, as I recall) should be sufficient for most purposes. &gt;<br>
+&gt; 73, &gt; Paul N2PK &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="8373.html">&larr; Previous: Re: N2PK use with VNWA</a><a href="8375.html">Next: Re: N2PK use with VNWA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7077.html">
+                    <div class="message-subject">N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7078.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7079.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Christensen</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7080.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7081.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall ML emails</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7082.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7083.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7084.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7085.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7086.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall ML emails</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7087.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7090.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7091.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7093.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7094.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7095.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7096.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7097.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7098.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7099.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Christensen</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7100.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Christensen</span> - Feb 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8311.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 14, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8312.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8313.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8314.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8315.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8316.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8317.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8318.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8319.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 16, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8320.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 17, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8321.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 17, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8322.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 17, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8323.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 17, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8324.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 20, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8329.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 20, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8330.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Aug 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8331.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Aug 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8332.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Aug 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8333.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Aug 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8334.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 21, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8335.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8336.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Mike G3TGD</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8337.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8338.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8339.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8341.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8342.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8343.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8344.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8345.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8346.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8347.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8348.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8349.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8350.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8351.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8352.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8353.html">
+                    <div class="message-subject">(no subject)</div>
+                    <div class="message-meta">
+                        <span class="author">(no author)</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8354.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8355.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8356.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8357.html">
+                    <div class="message-subject">(no subject)</div>
+                    <div class="message-meta">
+                        <span class="author">(no author)</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8358.html">
+                    <div class="message-subject">(no subject)</div>
+                    <div class="message-meta">
+                        <span class="author">(no author)</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8359.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8360.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8361.html">
+                    <div class="message-subject">Re: [Bulk] Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8362.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8363.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8364.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8365.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">tyberghien.eric</span> - Aug 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8366.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8367.html">
+                    <div class="message-subject">Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8368.html">
+                    <div class="message-subject">Re: [Bulk] Re: [Bulk] RE: [N2PK-VNA] N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8369.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8370.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8371.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8372.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8373.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8374.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8375.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 26, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8376.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 26, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8377.html">
+                    <div class="message-subject">Re: N2PK use with VNWA</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Aug 26, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

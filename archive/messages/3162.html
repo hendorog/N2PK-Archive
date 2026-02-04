@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOSbox install - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/01/index.html">January</a> <span>/</span> Message #3162
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>DOSbox install</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Steve</div>
+                            <div><strong>Date:</strong> January 29, 2008 at 20:31</div>
+                            <div><strong>Message:</strong> #3162</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I have successfully installed DOSbox on my Dell Latitude laptop running<br>
+Windows XP Pro SP2. Having DOS running within Windows is a significant<br>
+convenience and worth the effort to install. My observations indicate<br>
+that the N2PK DOS software runs as expected under DOSbox.<br>
+Here&#x27;s how I got DOSbox to work:<br>
+Download DOSbox from <a href="http://www.dosbox.com/download.php?main=1," target="_blank" rel="noopener">http://www.dosbox.com/download.php?main=1,</a> choose<br>
+the Windows version, it was version 0.72 as of this writing. The<br>
+download provides the file DOSBox0.72-win32-installer.exe.<br>
+Double-click<br>
+on DOSBox0.72-win32-installer.exe to install DOSbox into the C:\Program<br>
+Files\DOSBox-0.72 folder.<br>
+A patched version of DOSbox has been developed to provide direct access<br>
+to the parallel port. Download the patched version from<br>
+<a href="http://home.arcor.de/h-a-l-9000/dosbox_files/directlpt7_exe.zip." target="_blank" rel="noopener">http://home.arcor.de/h-a-l-9000/dosbox_files/directlpt7_exe.zip.</a> Unzip<br>
+to get two files: dosbox.conf and dosbox.exe. Copy these two files into<br>
+the C:\Program Files\DOSBox-0.72 folder, overwriting the existing files<br>
+that were generated previously by the DOSBox0.72-win32-installer.exe<br>
+installer.<br>
+PortTalk is software which will open a path in Windows to allow direct<br>
+access to I/O ports. It can be configured to open up all ports for use<br>
+by all software or, as in the command below, to open specific ports to<br>
+specific programs. The allowio command shown below configures access to<br>
+the standard parallel port by DOSbox. Download PortTalk from<br>
+<a href="http://www.beyondlogic.org/porttalk/porttalk.htm," target="_blank" rel="noopener">http://www.beyondlogic.org/porttalk/porttalk.htm,</a> it was version 2.2 at<br>
+the time of this writing. It does not seem to matter where on the hard<br>
+drive the download is stored.<br>
+To install PortTalk:<br>
+Bring up the Windows command line window with Start =&gt; All Programs =&gt;<br>
+Accessories =&gt; Command Prompt.<br>
+Use the cd\ command to change to the root directory (for some reason the<br>
+command in the next step will not work in the default directory comes up<br>
+in the command window).<br>
+At the command window prompt, enter the following to configure DOSbox<br>
+access to the parallel port:<br>
+allowio 0x378 0x379 0x37a 0x37b 0x37c 0x37d 0x37e 0x37f dosbox.exe<br>
+(To avoid a lot of tedious typing, copy the command to the clipboard, go<br>
+to the command window, right click with the mouse, select Paste and<br>
+press the Enter key.)<br>
+The command prompt screen will display 21 lines of information as the<br>
+allowio command is executed. The nineteenth line (third line from the<br>
+bottom) indicates an error (Executing dosbox.exe with a Error in<br>
+CreateProcess), but everything seems to work as expected.<br>
+It is necessary to install PortTalk only once. Evidently this operation<br>
+generates registry entries for future use by DOSbox.<br>
+Got this from Paul, N2PK&#x27;s recent posting: The [autoexec] section of<br>
+dosbox.conf as installed has no entries. As a convenience, use Notepad<br>
+to modify the [autoexec] section as follows so as to mount the VNA<br>
+directory at startup (this assumes the N2PK DOS software is at C:\VNA): [autoexec] # Lines in this section will be run at startup. mount c c:\vna\ c: cls<br>
+To run DOSbox, double-click the Desktop icon.<br>
+The usual DOS commands<br>
+seem to work as expected, at least the ones I have had occasion to use.<br>
+Steve K8JQ<br>
+--<br>
+Read The Patriot<br>
+ It&#x27;s Right -- It&#x27;s Free <a href="http://PatriotPost.US/subscribe/" target="_blank" rel="noopener">http://PatriotPost.US/subscribe/</a> Veritas vos Liberabit</div>
+                    <div class="thread-nav"><a href="3161.html">&larr; Previous: Re: VNA4WIN USB</a><a href="3164.html">Next: XP and VNA-Screenshot&#x27;s &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3162.html">
+                    <div class="message-subject">DOSbox install</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Jan 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3168.html">
+                    <div class="message-subject">Re: DOSbox install</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Feb 01, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

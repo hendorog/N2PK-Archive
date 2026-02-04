@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RFIV Test head performance evaluation - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/04/index.html">April</a> <span>/</span> Message #7382
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RFIV Test head performance evaluation</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Brett Howard</div>
+                            <div><strong>Date:</strong> April 06, 2012 at 04:42</div>
+                            <div><strong>Message:</strong> #7382</div>
+                        </div>
+                    </div>
+                    <div class="message-body">So I&#x27;m doing a similar test...  Set for OSL calibration, set for reflection mode and Use RF-IV mode, have my hardware set for HSM and 8 samples, fundamental, ADC speed of 8, using ADC 2 for V and I and V is measured when SW0 goes high.<br>
+I think I&#x27;m way off in left field...  Right now I just have the board flying out in space but just hoping to see if I&#x27;m even close.  However when I measure the open standard the values aren&#x27;t stable enough to be read.<br>
+Open: .5Mhz = 50 to 60K1Mhz = 30 to 40K5Mhz = 5.7 to 5.9K10Mhz = 1630 to 164020Mhz = 440 to 44140Mhz = 11360Mhz = 49.9Short:.5Mhz = 1.151Mhz = 1.2885Mhz = 2.19110Mhz = 2.495<br>
+20Mhz = 2.64240Mhz = 2.70660Mhz = 2.72650 ohm Load:.5Mhz = 141.81Mhz = 128.25Mhz = 76.210Mhz = 46.120Mhz = 25.240Mhz = 13.260Mhz = 9.014Any thoughts?~Brett (N7MG)<br>
+ On Sat, Feb 18, 2012 at 1:07 AM, roberthend2000  wrote:<br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+Hi Paul<br>
+I was wondering about the Zn plots.<br>
+I have tabulated mag/f OSL values derived using unguided cal as suggested.<br>
+My profiles don&#x27;t seem to mirror yours too well, though as yet I have no idea what the differences might imply.<br>
+Open<br>
+MHz, Mag 0.1, 580 0.5, 750 1.0, 350 5.0, 66 10.0, 33 50.0, 6.4 60.0, 5.2<br>
+Short<br>
+0.1, 0.015 0.5, 0.014 1.0, 0.015 5.0, 0.035 10.0, 0.063 50.0, 0.283 60.0, 0.320<br>
+Load<br>
+0.1, 1.907 0.5, 0.981 1.0, 0.935 5.0, 0.918 10.0, 0.916 50.0, 0.913 60.0, 0.913<br>
+Regards<br>
+Bob, 5B4AGN<br>
+--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Bob, &gt;<br>
+<div class="quote"><br>
+&gt; You might also spot-check the OSL |Zn| plots on pages &gt; 2 and 3 of my referenced PDF, just to make sure that &gt; both the V and I sensors are functioning properly. &gt;<br>
+&gt; To do this, you will probably have to use unguided &gt; cal in myVNA, change the start frequency, and read &gt; the magnitude value at the start frequency shown &gt; on the cal screen. &gt;<br>
+&gt; 73, &gt; Paul N2PK &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7381.html">&larr; Previous: Re: RFIV Test head performance evaluation</a><a href="7383.html">Next: Re: RFIV Test head performance evaluation &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7166.html">
+                    <div class="message-subject">RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7169.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7170.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7171.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7172.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7174.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7175.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 17, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7176.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7177.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7178.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7179.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7180.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7181.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7182.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7187.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7381.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7382.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7383.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7384.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7385.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7386.html">
+                    <div class="message-subject">Re: RFIV Test head performance evaluation</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 06, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

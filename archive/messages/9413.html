@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: open source 12-term VNA calibration library for review - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2018/index.html">2018</a> <span>/</span> <a href="../2018/05/index.html">May</a> <span>/</span> Message #9413
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: open source 12-term VNA calibration library for review</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Dr. David Kirkby</div>
+                            <div><strong>Date:</strong> May 21, 2018 at 04:53</div>
+                            <div><strong>Message:</strong> #9413</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Why not do the usual configure / make / make test, like 99% of unix/linux programs? I tried to compile on a Solaris system, which failed miserably as there&#x27;s no -Wall option for cc. It seems you are assuming that &#x27;cc&#x27; is really gcc, as option like -Wall are gcc-specific. It would be far better to actually test features of the compiler. Don&#x27;t assume that a program called &#x27;cc&#x27; is gcc, as cc is the name of the compiler used on many unix systems, well before gcc existed. The is were the autotools come into their own. They will see if the compiler is gcc. Note, Intel have produced a &#x27;cc&#x27; for Linux systems, that is supposed to work better than gcc, but is not free. Also, providing a .DOC file for documentation seems a bit odd for programs aimed at linux. I would have thought a PDF would be much more suitable. If you are interested in writing more portable code, I could give you access to both Solaris x86 and Solaris SPARC boxes. Without reading the documentation - just using the normal conventions for unix/linux software. drkirkby@hawk:~/libvnacal-0.0.0$ ./configurebash: ./configure: No such file or directoryOkay, now I read you want said, about running make test first. drkirkby@hawk:~/libvnacal-0.0.0$ make testmkdir &quot;sobj&quot;cc -o &quot;sobj/vnacal_alloc_calibration_set.o&quot; -c -Wall -O -std=c99 -pedantic -D_POSIX_C_SOURCE=199309L vnacal_alloc_calibration_set.ccc: -W option with unknown program allmake: *** [sobj/vnacal_alloc_calibration_set.o] Error 1For your information, flags accepted by the Sun/Oracle cc compiler. drkirkby@hawk:~/libvnacal-0.0.0$ ccusage: cc [ options] files.  Use &#x27;cc -flags&#x27; for detailsdrkirkby@hawk:~/libvnacal-0.0.0$ cc -flags______________________________________________________________________________Items within [ ] are optional. Items within  are variable parameters.Bar | indicates choice of literal values.______________________________________________________________________________-#                            Verbose mode-###                          Show compiler commands built by driver, no compilation-A            Preprocessor predicate assertion-B          Specify dynamic or static binding-C                            Prevent preprocessor from removing comments-D              Associate name with token as if by #define-E                            Compile source through preprocessor only, output to stdout-G                            Build a dynamic shared library-H                            Print path name of each file included during compilation-I                       Add  to preprocessor #include file search path-KPIC                         Compile position independent code with 32-bit addresses-Kpic                         Compile position independent code-L                       Pass to linker to add  to the library search path-M                      Pass  mapfile to linker-O                            Use default optimization level (-xO3)-O                         Same as -xO-P                            Compile source through preprocessor only, output to .i  file-Q{y|n}                       Emit/don&#x27;t emit identification info to output file-R                 Build runtime search path list into executable-S                            Compile and only generate assembly code (.s)-U                      Delete initial definition of preprocessor symbol -V                            Report version number of each compilation phase-W,                   Pass  to specified component  (a,d,h,i,l,m,p,u,0,2) -Xc                           Compile assuming strict ANSI C conformance-Xa                           Compile assuming ANSI C conformance, allow K &amp; R extensions (default mode)-Xt                           Compile assuming K &amp; R conformance, allow ANSI C-Xs                           Compile assuming (pre-ANSI) K &amp; R C style code-Xlinker                 Pass  to linker-Y,                   Specify  for location of component  (a,l,m,p,0,h,i,u)-YA,                     Change default directory searched for components-YI,                     Change default directory searched for include files-YP,                     Change default directory for finding libraries files-YS,                     Change default directory for startup object files-Zll                          Create lock_lint database files (.ll)-c                            Compile only - produce .o files, suppress linking-d{n|y}                       dynamic [-dy] or static [-dn] option to linker-e                       Passed to linker-errfmt[=]                 Set format of compiler diagnostic messages-errhdr[=]                 Enable diagnostics from standard or user include files, =(%all,%none,%user,)-erroff=                   Suppress warnings specified by tags t(%none, %all, )-errshort[=]               Control amount of type details in error messages                              ={full|short|tags}-errtags[={yes|no}]           Display messages with tags-errwarn=                  Treats warnings specified by tags t(%none, %all, ) as errors-fPIC                         Same as -KPIC-fast                         Optimize using a selection of options-fd                           Report old-style function definitions and declarations-features[=[,]]         Enable/disable C language features, = {[no%]extinl|[no%]typeof|[no%]extensions|[no%]conststrings}-flags                        Show this summary of compiler options-flteval[=]                Evaluation of floating point expressions, ={any|2}-fnonstd                      Initialize floating-point hardware to non-standard preferences-fns[={yes|no}]               Select non-standard floating point mode-fpic                         Same as -Kpic-fprecision=<br>
+<br>
+               Set FP rounding precision mode p(single, double, extended)-fround=                   Select the IEEE rounding mode in effect at startup-fsimple[=]                Select floating-point optimization preferences -fsingle                      Use single-precision arithmetic (-Xt and -Xs modes only)-fstore                       force floating pt. values to target precision on assignment-ftrap=                    Select floating-point trapping mode in effect at startup-g                            Compile for debugging-h                      Assign  to generated dynamic shared library-i                            Passed to linker to ignore any LD_LIBRARY_PATH setting-include                Include the contents of  before other files-keeptmp                      Keep temporary files created during compilation-l                      Link with library lib.a or lib.so-m32                          set 32-bit addressing model-m64                          set 64-bit addressing model-mc                           Remove duplicate strings from .comment section of output files-mr                           Remove all strings from .comment section of output files-mr,&quot;string&quot;                  Remove all strings and append &quot;string&quot; to .comment section-mt                           Specify options needed when compiling multi-threaded code-native                       Optimize for the host system (-xtarget=native)-nofstore                     Do not force floating pt. values to target precision on assignment-o                Set name of output file to -p                            Compile for profiling with prof-qp                           Compile for profiling with prof-s                            Strip symbol table from the executable file-shared                       Same as -G-v                            Do stricter semantic checking-w                            Suppress compiler warning messages-xCC                          Accept C++ style comments-xF[=[,]]               Compile for later mapfile reordering and data fragmentation, ={[no%]func|[no%]gbldata|%all|%none}-xM                           Generate makefile dependencies-xM1                          Generate makefile dependencies, but exclude /usr/include-xMD                          Generate makefile dependencies and compile at once-xMMD                         Generate makefile dependencies like -xMD, but excluding standard headers-xMF                    Specify output  for makefile dependencies dump-xMerge                       Merge data segment into text segment-xO                        Generate optimized code (n={1|2|3|4|5})-xP                           Print prototypes for function definitions-xaddr32[={yes|no}]           Generate binaries assuming the associated process is restricted to the lower 32bit address space-xalias_level[=]           Enable optimizations based on the specified alias_level                              ={any|basic|weak|layout|strict|std|strong}-xannotate[={yes|no}]         Annotate binaries for optimization and analysis-xarch=                    Specify target architecture instruction set-xautopar                     Enable automatic loop parallelization-xbuiltin[=]               When profitable inline, or substitute intrinsic functions for system functions, b={%all,%none}-xc99[=]                   Enable ISO C99 features, ={all,none,[no_]lib}-xcache=                   Define cache properties for use by optimizer-xchar[=]                  Treat type char as signed ( = s or signed) or unsigned ( = u or unsigned).                              ={s|signed|u|unsigned}-xchar_byte_order=         Specify multi-char byte order  (default, high, low)-xcheck[=[,]]           Generate runtime checks for error condition ={%all|%none|stkovf|no%stkovf|init_local|no%init_local}-xchip=                    Specify the target processor for use by the optimizer-xcode=                    Generate different code for forming addresses, ={pic13|pic32}-xcsi                         Allow C source code using non-ISO C compliant locales-xdebugformat=             Selects the format of debugging information, ={stabs|dwarf}-xdepend[={yes|no}]           Analyze loops for data dependencies-xdryrun                      The same as -###-xe                           Perform only syntax/semantic checking, no code generation-xhelp=                    Display on-line help information f(flags, readme)-xinline=                  Attempt inlining of specified user routines, ={%auto,,no%}-xinstrument=              Enable/disable instrumentation for race detection tool, =[no%]datarace-xipo[=]                   Enable optimization and inlining across source files, n={0|1|2}-xipo_archive=             Enable crossfile optimization including archive files                              ={none|readonly|writeback}-xjobs=                    Maximum number of components compiler will fork in parallel-xldscope=                 Indicates the appropriate linker scoping within the source program                              ={global|symbolic|hidden}-xlibmieee                    Force IEEE 754 return values for math routines in exceptional cases-xlibmil                      Inline selected libm math routines for optimization-xlibmopt                     Link with optimized math library-xlic_lib={sunperf}           Link in the Sun supplied performance libraries-xloopinfo                    Show loops that parallelized-xmaxopt=[off,1,2,3,4,5]      maximum optimization level allowed on #pragma opt-xmodel=                   Specify memory model for 64-bit programs                              ={small|kernel|medium}-xnolib                       Do not link with default system libraries-xnolibmil                    Cancel -xlibmil on command line-xnolibmopt                   Cancel -xlibmopt on command line-xnorunpath                   Do not build a runtime search path into the executable-xopenmp[=]                Enable OpenMP language extension, ={none|noopt|parallel}-xpagesize=                Controls the preferred page size for the stack and for the heap, a={4K|2M|4M|1G|default}-xpagesize_heap=           Controls the preferred page size for the heap, a={4K|2M|4M|1G|default}-xpagesize_stack=          Controls the preferred page size for the stack, a={4K|2M|4M|1G|default}-xparallel                    Perform parallel compilation-xpch=                     Enable precompiled headers.  Collect data for, or use existing, PCH file ={auto|autofirst|{collect,use}:[.cpch]}-xpchstop=              Specified include file marks end of initial common sequence of pre-processing directives for precompiled headers.-xpec[={yes|no}]              Generate a PEC binary-xpentium                     Generate code for the pentium processor-xpg                          Compile for profiling with gprof-xprefetch[=<br>
+<br>
+]              Specify instruction prefetch p (auto,no%auto,explicit,no%explicit)-xprefetch_auto_type=      Specify automatic indirect prefetch insertion for loops; =[no%]indirect_array_access-xprefetch_level[=]        Controls the aggressiveness of the -xprefetch=auto option (n={1|2|3})-xprofile=                 Collect data for a profile or use a profile to optimize ={{collect,use}[:<br>
+<br>
+],tcov}-xreduction                   Recognize reduction operations in parallelized loops-xregs=[,]              Specify the usage of optional registers-xrestrict[=]              Treat pointer valued function parameters as restricted f(%none,%all,)-xs                           Allow debugging without object (.o) files-xsfpconst                    Represent unsuffixed floating point constants as single precision-xspace                       Do not do optimizations that increase code size-xstrconst                    Place string literals into read-only data segment-xtarget=                  Specify target system for optimization-xtemp=                  Set directory for temporary files to -xthreadvar[=]             Control code generation for thread variables ={[no%]dynamic|[no%]stack|%all|%none}-xtime[=]                  Report the execution time for each compilation phase, ={1|2}-xtransition                  Emit warnings for differences between K&amp;R C and ANSI C-xtrigraphs[={yes|no}]        Enable|disable trigraph translation-xunroll=                  Enable unrolling loops  times where possible-xustr=                    Recognize sixteen-bit string literals, ={ascii_utf16_ushort|no}-xvector[=[,]]          automatic generation of calls to the vector library functions and/or the generation of the SIMD instructions.-xvpara                       Verbose parallelization warningsFor additional product information or for the name of a Sun softwarereseller, please call 1-800-786-7638, or (+1) 512-434-1511 (outside the US),or fax your request to (+1) 512-218-3866.For technical support, please contact your Sun software reseller for thename of an Authorized Service Provider.For more information, please browse <a href="http://docs.sun.comTo" target="_blank" rel="noopener">http://docs.sun.comTo</a> access the complete documentation set, go to the documentation index atfile:/opt/sunstudio12.1/docs/index.htmlDr. David Kirkby, Kirkby Microwave LtdDr David Kirkby Ph.D C.Eng MIETKirkby Microwave LtdRegistered office: Stokes Hall Lodge, Burnham Rd, Althorne, CHELMSFORD, Essex, CM3 6DT, United Kingdom.Registered in England and Wales as company number 08914892<a href="http://www.kirkbymicrowave.co.uk/Tel" target="_blank" rel="noopener">http://www.kirkbymicrowave.co.uk/Tel</a> 01621-680100 / +44 1621-680100</div>
+                    <div class="thread-nav"><a href="9412.html">&larr; Previous: open source 12-term VNA calibration library for re</a><a href="9414.html">Next: Re: open source 12-term VNA calibration library fo &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9412.html">
+                    <div class="message-subject">open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Scott Guthridge</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9413.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9414.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9415.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9416.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Scott Guthridge</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9417.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9418.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9419.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9420.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 23, 2018
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

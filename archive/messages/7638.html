@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNA Warmup - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/12/index.html">December</a> <span>/</span> Message #7638
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VNA Warmup</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> andyn1ksn</div>
+                            <div><strong>Date:</strong> December 04, 2012 at 11:38</div>
+                            <div><strong>Message:</strong> #7638</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Greetings N2PK VNA People!<br>
+Now that I have completed construction of my VNA and have done some playing around with it I have some questions relating to warmup and measurement drift.<br>
+<br>
+My VNA is built in the Hammond case suggested in Ivan&#x27;s BOM, with the board installed with the RF connectors on the top side and the main ICs on the bottom.<br>
+It is three slots from the bottom.<br>
+The case is not ventilated.<br>
+My lab/shack is in the basement and the air temperature is normally on the chilly side, especially in the winter (no heating vents).<br>
+I use myVNA and my initial experiments have been done using the option of that software which switches off the DDS chips when they are not in use.<br>
+I have switched on the unit, done a OSLT calibration, and then made some measurements with repeated scans.<br>
+At the upper frequencies the impedance traces change from what I assume are thermal effects.<br>
+And a calibration done without warmup will obviously lead to poor measurement results after the unit is warmed up.<br>
+Consequently, it looks like I need to let the VNA warm up for a period of time to attain a reasonably stable state, with the DDS chips switched on to run continually, then calibrate, then make measurements.<br>
+Question 1:<br>
+How long may I expect the warm up period to be?<br>
+The data with Paul&#x27;s Part 1 suggest at least 60 minutes, but it isn&#x27;t clear to me what his thermal management approach was.<br>
+Question 2:<br>
+If I leave the DDS chips on all the time (deselecting the myVNA option mentioned about), do I need to worry about how hot they get in my sealed case with them on the bottom side of the board?<br>
+I have ordered some small heat sinks for the DDS chips and the main oscillator.<br>
+They can be attached with thermal adhesive.<br>
+I figure that installing them will be easy (provided my board orientation stays as is) and can&#x27;t hurt.<br>
+I would guess that they work better if the chips were on the top side of the board, but on the other hand, with a sealed case they may just be adding thermal mass to the chips.<br>
+Questions 3a and 3b:<br>
+Should I bother to install the heat sinks?<br>
+If I do, how useful would it be to flip the board to have the chips on the top?<br>
+(Flipping involves a good bit of work, given how everything is currently connected to the front and back panels.)<br>
+Question 4:<br>
+Would the heat sinks quicken or slow the warm up time until the system is stable?<br>
+Thanks for any insight and experience you can provide on these questions.<br>
+<br>
+Best regards, Andy N1KSN</div>
+                    <div class="thread-nav"><a href="7637.html">&larr; Previous: Re: Woohoo!  My N2PK VNA is finished.</a><a href="7639.html">Next: Re: VNA Warmup &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7638.html">
+                    <div class="message-subject">VNA Warmup</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Dec 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7639.html">
+                    <div class="message-subject">Re: VNA Warmup</div>
+                    <div class="message-meta">
+                        <span class="author">Gary, WB9JPS</span> - Dec 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7640.html">
+                    <div class="message-subject">Re: VNA Warmup</div>
+                    <div class="message-meta">
+                        <span class="author">paul@n2pk.com</span> - Dec 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7641.html">
+                    <div class="message-subject">Re: VNA Warmup</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Dec 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7643.html">
+                    <div class="message-subject">Re: VNA Warmup</div>
+                    <div class="message-meta">
+                        <span class="author">andyn1ksn</span> - Dec 07, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

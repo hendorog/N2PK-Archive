@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA  HELP - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2004/index.html">2004</a> <span>/</span> <a href="../2004/12/index.html">December</a> <span>/</span> Message #77
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA  HELP</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> MR. DAVID M M HIRD</div>
+                            <div><strong>Date:</strong> December 22, 2004 at 14:19</div>
+                            <div><strong>Message:</strong> #77</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Sorry for the delay Paul but checked everything out on the board and have been running your software tonight . I first of all run your Debug program to check that the ADC was working properly and it was reporting ADC Over Range all the time until I brought the 12 Volts down to about<br>
+8 Volts and only then did everything start to work really properly for me.<br>
+When all of the readings started to show u volts I then stopped it and checked that the DDS chips were working by altering the frequency which they both were.<br>
+Then I check that the Oscillator was 148.34 Mhz and it was.<br>
+Then I calibrated the VNA<br>
+<br>
+ OPEN<br>
+ then<br>
+SHORT<br>
+then<br>
+LOAD 50 Ohms<br>
+Then I thought I would do a Reflection test which worked fine also.<br>
+I cannot remember the test I just done but I entered 3 Spot frequencies after calibrating the VNA and then up came a fabulous Smiths Chart but was unable to print the Chart out,, How do you do that Paul when its all on the screen.<br>
+So to me its all checking out all ok .<br>
+Thanks for your help Paul<br>
+Dave<br>
+<br>
+On Tue, 21 Dec 2004 17:24:45 +0000, you wrote:<br>
+<div class="quote"><br>
+&gt; &gt; &gt; &gt; &gt; &gt;Hi David, &gt;<br>
+</div><br>
+<br>
+re: &gt;<br>
+<br>
+<div class="quote"><br>
+&gt;Cialog ... it REPORTS ABORT DUE TO VNA ERROR  (DATA OVERFLOW) &gt;<br>
+</div><br>
+<br>
+I don&#x27;t know about W8WWV&#x27;s program, but if the something similar happens &gt;with one &gt;<br>
+of my programs, that would likely indicate a problem with your VNA. &gt;<br>
+<br>
+If so, I&#x27;d recommend that you check ALL of the DC voltages in your Detector &gt;per the &gt;<br>
+schematics in Part 2. Follow this note on Figure 2: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+In addition, if you connect the RF DDS to Detector RF In, there should &gt;be &gt;<br>
+approximately 1 VDC between U210 pins 6 &amp; 12, and also between &gt;<br>
+U230 pin 6 and U240 pin 6. My software will report an error if  &gt;the voltage &gt;<br>
+difference at the ADC inputs (pins 5 &amp; 6 of U260) exceeds +/-1.25 &gt;VDC &gt;<br>
+at any time. &gt;<br>
+<br>
+Also make sure that the ADC reference voltage is +2.5 VDC. &gt;<br>
+<br>
+Be careful not to short any pins while probing! &gt;<br>
+<br>
+-- &gt;<br>
+73, &gt;<br>
+Paul, N2PK &gt;<br>
+<br>
+See the N2PK VNA at: &gt;<br>
+<a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> (<a href="http://n2pk.com)" target="_blank" rel="noopener">http://n2pk.com)</a> &gt;<br>
+<div class="quote"><br>
+  &gt; &gt;<br>
+ &gt; &gt; &gt; &gt; &gt; &gt;Yahoo! Groups Sponsor &gt; &gt; &gt;  ADVERTISEMENT<br>
+  &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+ &gt; &gt;Yahoo! Groups Links<br>
+ &gt; &gt;To visit your group on the web, go to:<br>
+</div><br>
+<a href="http://groups.yahoo.com/group/N2PK-VNA/" target="_blank" rel="noopener">http://groups.yahoo.com/group/N2PK-VNA/</a> (<a href="http://groups.yahoo.com/group/N2PK-VNA/)" target="_blank" rel="noopener">http://groups.yahoo.com/group/N2PK-VNA/)</a><br>
+<div class="quote"><br>
+  &gt;To unsubscribe from this group, send an email to:<br>
+</div><br>
+N2PK-VNA-unsubscribe@yahoogroups.com (mailto:N2PK-VNA-unsubscribe@yahoogroups.com?subject=Unsubscribe)<br>
+<div class="quote"><br>
+  &gt;Your use of Yahoo! Groups is subject to the Yahoo! Terms of Service (<a href="http://docs.yahoo.com/info/terms/)." target="_blank" rel="noopener">http://docs.yahoo.com/info/terms/).</a> &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+</div><br>
+Email Address g4rvhh@... Radioham callsign<br>
+ G4RVH</div>
+                    <div class="thread-nav"><a href="76.html">&larr; Previous: Re: VNA  HELP</a><a href="78.html">Next: Re: VNA  HELP &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="59.html">
+                    <div class="message-subject">XP works Userport 1.0 !</div>
+                    <div class="message-meta">
+                        <span class="author">datosa2001</span> - Nov 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="63.html">
+                    <div class="message-subject">VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 18, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="64.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">brainerd@bmi.net</span> - Dec 18, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="65.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">g3sek</span> - Dec 19, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="66.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 19, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="67.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 20, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="68.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Dec 20, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="69.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="70.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="71.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Palle A. Andersen (OZ6YM)</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="72.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="73.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="74.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="75.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Peter Frenning, OZ1PIF</span> - Dec 21, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="76.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="77.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="78.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="79.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="80.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="81.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">brainerd@bmi.net</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="82.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="83.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="84.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 23, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="85.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Dec 23, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="86.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 23, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="89.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">MR. DAVID M M HIRD</span> - Dec 23, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="92.html">
+                    <div class="message-subject">Re: VNA  HELP</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 23, 2004
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

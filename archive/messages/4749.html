@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Question re Detector Differences - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/03/index.html">March</a> <span>/</span> Message #4749
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Question re Detector Differences</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> left@rogers.com</div>
+                            <div><strong>Date:</strong> March 29, 2009 at 16:29</div>
+                            <div><strong>Message:</strong> #4749</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Rick,   it is OK, offsets can differ, I&#x27;ve seen them being in the range 1 to 8mV. Small difference in 0.1% resistor pairs values is one of the factors. Also offset will drift with ambient temperature and frequency.Calibration routines will take care of that.<br>
+  Regards, Ivan VE3iVM  <br>
+--- On Sun, 3/29/09, Richard Stasiak  wrote: From: Richard Stasiak Subject: [N2PK-VNA] Question re Detector DifferencesTo: N2PK-VNA@yahoogroups.comReceived: Sunday, March 29, 2009, 3:56 PM<br>
+  I&#x27;ve been doing the final packaging on a V4.2 board and got around to some detailed checkouts after doing some shielding of the power supply and usb adaptor.<br>
+I checked out the two detectors using Paul, N2PK&#x27;s instructions, repeated at the end of this post.<br>
+I measure the following at the MC1496 Out1 and Out2 with the same LO oscillator feed (J120) connection to each detector:<br>
+NO RF in to detectors   Detector 1 differential voltage , Detector 2 differential voltage 0.0042, 0.0014<br>
+1 Mhz RF to detectors  Detector 1 differential voltage , Detector 2 differential voltage 1.038, 1.046<br>
+The outputs of the LT1677s follow the MC1496 outputs exactly.<br>
+Should I be troubleshooting the detector inputs to try and match the performance of the detectors or will the calibration routines in software take care of this?<br>
+Thanks for any help and 73<br>
+Rick ve3mm<br>
+ First, let me say that the detector gain from RF pk-pk to DC differential&gt; voltage is about one. So, given your 956 mVpp measurement&gt; Connect the LO DDS to the Detector #2 LO Input.&gt;&gt; Set the frequency of both DDSs to about 1 MHz.&gt;&gt; With the RF DDS connected directly (without the pad) to the Detector #2&gt; RF Input, measure the DC voltages at the MC1496 Out1 and Out2 nodes and&gt; also the LT1677 outputs. Each pair of differential voltages should be&gt; approximately 1.0 VDC. Each DC voltage should be approximately +3.6V and&gt; +2.6V.&gt;&gt; Then repeat the above measurements with the RF DDS disconnected from&gt; Detector #2. Both pairs of differential voltages should be under 10 mV&gt; and each voltage should be about +3.1V, as shown on my schematics.&gt;&gt; It&#x27;s best to use a 10 kohm<br>
+resistor in series with the DVM lead.&gt;&gt; If any of your measured voltages deviate significantly from the above,&gt; then there is likely a build error of some sort.&gt;&gt; You should also measure the RF DDS pk-pk when connected to the detector&gt; RF Input to see if it is still about 1Vpp. You can use a 10x Hi-Z scope&gt; probe with a short ground lead for this measurement assuming the probe&gt; has been properly compensated. If your measured Vpp is larger, then check&gt; to see if the 47.5 ohm termination resistor on the transformer secondary&gt; is either not present</div>
+                    <div class="thread-nav"><a href="4748.html">&larr; Previous: New VK3YC Photo Album has been added....</a><a href="4750.html">Next: SMA Connector Supplier from China &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4747.html">
+                    <div class="message-subject">Question re Detector Differences</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Stasiak</span> - Mar 29, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4749.html">
+                    <div class="message-subject">Re: Question re Detector Differences</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Mar 29, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

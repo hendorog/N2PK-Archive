@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Detector Problem - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/03/index.html">March</a> <span>/</span> Message #4716
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Detector Problem</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> hb9aqh</div>
+                            <div><strong>Date:</strong> March 16, 2009 at 16:27</div>
+                            <div><strong>Message:</strong> #4716</div>
+                        </div>
+                    </div>
+                    <div class="message-body">--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote:<br>
+<div class="quote"><br>
+&gt; &gt; Hi Carlo, &gt;<br>
+&gt; &gt; &gt; &gt; I recently finished building my dual detector VNA. Testing went well until I started testing transmission when Det#1 stopped working. &gt; &gt; Checking the voltages of the MC1496 showed that Vee and Bias are still ok but Out1 &amp; Out2 dropped from 3.08V to 1.4V. &gt; &gt; As the following stages are connected by 10k resistors I assume that 1496 went bad on its own. &gt; &gt; What I do not understand: &gt; &gt; &gt; &gt; 1). Paul&#x27;s software signals over range 1.25V for ADC1. If the Det1 output is 0, how can its ADC go over range? &gt; Try measuring the voltage at each LT1677 output to see &gt; if the differential voltage to the ADC is exceeding &gt; +/-1.25V. &gt; &gt; &gt; &gt; 2). Not being able to do any further testing with Paul&#x27;s single Det. software I installed Dave&#x27;s MyVnA and set all outputs to ADC2.<br>
+&gt; &gt;<br>
+</div><br>
+<br>
+ All went well till I switched to transmission. &gt; &gt;<br>
+<br>
+ Here again I got the over range message when connecting RF out to Det2 in but Det2 did not blow and the problem was cured by inserting a 10dB pad.<br>
+<div class="quote"><br>
+&gt; &gt;<br>
+</div><br>
+<br>
+ RFout is 956mVpp as measured on my scope with a feed through termination and corresponds well to the 1V that Paul gives in the schematic.<br>
+<div class="quote"><br>
+&gt; &gt; &gt; &gt; Probably Det1 comes back after getting a new IC<br>
+&gt;<br>
+&gt; It is extremely unlikely that the Detector #1 MC1496 was damaged in any<br>
+&gt; way by &gt; connecting it to the RF DDS. More likely, given your measurements so<br>
+&gt; far, is one &gt; or more bad solder joints. I would recommend a thorough inspection and more &gt; measurements before changing the module. &gt;<br>
+&gt; &gt; but what do I have to cure the over range problem? &gt;<br>
+&gt; First, let me say that the detector gain from RF pk-pk to DC differential &gt; voltage is about one. So, given your 956 mVpp measurement &gt; Connect the LO DDS to the Detector #2 LO Input. &gt;<br>
+&gt; Set the frequency of both DDSs to about 1 MHz. &gt;<br>
+&gt; With the RF DDS connected directly (without the pad) to the Detector #2 &gt; RF Input, measure the DC voltages at the MC1496 Out1 and Out2 nodes and &gt; also the LT1677 outputs. Each pair of differential voltages should be &gt; approximately 1.0 VDC. Each DC voltage should be approximately +3.6V and &gt; +2.6V. &gt;<br>
+&gt; Then repeat the above measurements with the RF DDS disconnected from &gt; Detector #2. Both pairs of differential voltages should be under 10 mV &gt; and each voltage should be about +3.1V, as shown on my schematics. &gt;<br>
+&gt; It&#x27;s best to use a 10 kohm resistor in series with the DVM lead. &gt;<br>
+&gt; If any of your measured voltages deviate significantly from the above, &gt; then there is likely a build error of some sort. &gt;<br>
+&gt; You should also measure the RF DDS pk-pk when connected to the detector &gt; RF Input to see if it is still about 1Vpp. You can use a 10x Hi-Z scope &gt; probe with a short ground lead for this measurement assuming the probe &gt; has been properly compensated. If your measured Vpp is larger, then check &gt; to see if the 47.5 ohm termination resistor on the transformer secondary &gt; is either not present, not connected, or an incorrect value. &gt;<br>
+&gt; You might also refer to Dave&#x27;s Debug Guide for additional info. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+</div><br>
+Hi Paul,<br>
+Many thanks for your advice. Now everything seems to be ok. In spite of the fact that I was reading 1kohm between +5V and Out1 on det1 after re soldering r240 Det1 came to life. And the over range on Det2 was cured by re soldering the 47.5ohm resistor. 73,<br>
+Carlo, HB9AQH / V21A</div>
+                    <div class="thread-nav"><a href="4715.html">&larr; Previous: Re: Detector Problem</a><a href="4717.html">Next: Re: Detector Problem &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4714.html">
+                    <div class="message-subject">Detector Problem</div>
+                    <div class="message-meta">
+                        <span class="author">hb9aqh</span> - Mar 15, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4715.html">
+                    <div class="message-subject">Re: Detector Problem</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 16, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4716.html">
+                    <div class="message-subject">Re: Detector Problem</div>
+                    <div class="message-meta">
+                        <span class="author">hb9aqh</span> - Mar 16, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4717.html">
+                    <div class="message-subject">Re: Detector Problem</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 16, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

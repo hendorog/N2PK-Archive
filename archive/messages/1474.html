@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reference Oscillator noise and A/D overflow - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/02/index.html">February</a> <span>/</span> Message #1474
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Reference Oscillator noise and A/D overflow</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> ve7it</div>
+                            <div><strong>Date:</strong> February 16, 2006 at 14:25</div>
+                            <div><strong>Message:</strong> #1474</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hello Group, I am just completing my n2pk analyzer (board from w8wwv) with 2440 fast a/d. To get the board running, I subbed a digikey p/n 300-8236-1-nd 150mhz oscillator module. This is a 3.3v+-10% device so I built a small adapter board and feed it from the 5v source through the 2 diode drops of a bav99 (with 0.1 bypass to gnd). It seems to have a high enough output to drive the dds chips (&gt;3vp-p). I dont have an easy way to determine what the phase noise is like. I did test the output using a radio service monitor and one interesting parameter was that the service monitor showed about 1.5khz of FM deviation (modulation sounded like noise instead of a steady carrier). Does anyone have a service monitor that they could check the output of the valpey-fisher oscillator with? My main use of the unit is for reflection measurements, so the phase noise should not be as much of an issue. One side effect that I am seeing is that around 10mhz using the T1-6T reflection bridge, I get both + and -OVF during calibration or operation.<br>
+I believe the board is working well as I have succeeded in getting measurements of my 3.5-4mhz loop that seemed to agree with other measurements on the antenna. I havent figured out the best way to deal with the overflow problem yet... my gut feel is that using an attenuator in the bridge return line would be better than using one in the rf source line.... any comments? Has anyone else seen A/D over range errors? One the overflow condition I see 2.9V on one LT1677 and 4.2 on the other (differential of 1.3v which is outside the spec&#x27;d range of +-1.25volts).<br>
+cheers Lawrence VE7IT</div>
+                    <div class="thread-nav"><a href="1473.html">&larr; Previous: VNA PCB artwork</a><a href="1475.html">Next: Re: Reference Oscillator noise and A/D overflow &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1474.html">
+                    <div class="message-subject">Reference Oscillator noise and A/D overflow</div>
+                    <div class="message-meta">
+                        <span class="author">ve7it</span> - Feb 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1475.html">
+                    <div class="message-subject">Re: Reference Oscillator noise and A/D overflow</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1476.html">
+                    <div class="message-subject">Re: Reference Oscillator noise and A/D overflow</div>
+                    <div class="message-meta">
+                        <span class="author">g0mrf@aol.com</span> - Feb 16, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Bringing up a new VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/09/index.html">September</a> <span>/</span> Message #6036
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Bringing up a new VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Brett Howard</div>
+                            <div><strong>Date:</strong> September 19, 2010 at 17:01</div>
+                            <div><strong>Message:</strong> #6036</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hrm.... Well I don&#x27;t see a change log from 5.1 to 5.2.<br>
+I&#x27;d thought that I saw something before but can&#x27;t seem to find it again.<br>
+Thats really frustrating that all your parts are on the board that won&#x27;t seem to come up...<br>
+Not sure what else to check...<br>
+Make sure you have good continuity from the D+ D- pins on the USB connector to the cypress IC perhaps...<br>
+~Brett (N7MG)<br>
+ On Sun, 2010-09-19 at 17:58 -0400, Bob Bownes wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+&gt; Board is a V5.1. &gt;<br>
+&gt; Pin 49 is 3.3v &gt;<br>
+&gt; 24mhz on pins 11/12 &gt;<br>
+&gt; R701/702 checked. &gt;<br>
+&gt; Just In Case, I ordered up a new board from Ivan, and after putting &gt; the micro, xtal, eeprom, and necessary resistors/caps on that board, &gt; it came right up, so I have no clue what is wrong with my V5.1 board.<br>
+&gt;<br>
+&gt; Going back to try to get the 5.1 board running or move components over &gt; to the 5.2 board is the question. I have most of them in stock as it &gt; is, save the silicon and oscillator, so it might make more sense just &gt; to move things. :/ &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; On Sun, Sep 19, 2010 at 5:19 PM, Brett Howard &gt;  wrote: &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ As soon as you plug it in windows should detect that there is &gt;<br>
+<br>
+ a device &gt;<br>
+<br>
+ there. Essentially the D+ and D- (USB data lines) being pulled &gt;<br>
+<br>
+ in a &gt;<br>
+<br>
+ specific direction tell the computer that a device is now on &gt;<br>
+<br>
+ the buss &gt;<br>
+<br>
+ and this signifies the speed at which to talk to this device.<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ If plugging the board into the computer doesn&#x27;t at least say &gt;<br>
+<br>
+ that there &gt;<br>
+<br>
+ is a new device that is failing to enumerate then the problem &gt;<br>
+<br>
+ is &gt;<br>
+<br>
+ earlier. &gt;<br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ I assume you&#x27;re using the latest 5.2 boards? I know Ivan has &gt;<br>
+<br>
+ mentioned &gt;<br>
+<br>
+ it before but if you have board version 5.0 there is a missing &gt;<br>
+<br>
+ ground &gt;<br>
+<br>
+ connection to pin 21.<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ I would also again measure the oscillation for 24Mhz on the &gt;<br>
+<br>
+ cypress &gt;<br>
+<br>
+ device at pints 11 and 12. &gt;<br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Couldn&#x27;t hurt to make sure your ground connection on pin 4 of &gt;<br>
+<br>
+ the USB &gt;<br>
+<br>
+ connector looks good. You&#x27;d mentioned that you were checking &gt;<br>
+<br>
+ all the &gt;<br>
+<br>
+ 3.3V pins and that would then mean that VBUS was coming in on &gt;<br>
+<br>
+ pin 1 of &gt;<br>
+<br>
+ the USB connector fine.<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Make sure to check pin 49 for 3.3V as well<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ I believe that just the Cypress chip should come up on its own &gt;<br>
+<br>
+ merit but &gt;<br>
+<br>
+ it couldn&#x27;t hurt to double check the values and installation &gt;<br>
+<br>
+ status of &gt;<br>
+<br>
+ R701 and R702.<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Sure hope we can get this thing alive! &gt;<br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ ~Brett (N7MG) &gt;<br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ On Sun, 2010-09-19 at 15:29 -0400, Bob Bownes wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; No luck. Replaced the microprocessor and the eeprom. the &gt;<br>
+</div><br>
+<br>
+ device still &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; fails to enumerate when I plug it in, so the driver &gt;<br>
+</div><br>
+<br>
+ installer can&#x27;t &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; find the right drivers for it. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Am I doing something fundamentally wrong here? I build the &gt;<br>
+</div><br>
+<br>
+ board, plug &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; it in, then install drivers from the &#x27;latest drivers&#x27; &gt;<br>
+</div><br>
+<br>
+ folders, &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; correct? &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; On Fri, Sep 10, 2010 at 9:30 AM, Bob Bownes &gt;<br>
+</div><br>
+<br>
+  wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Yup. New silicon due early next week. Will be laying out a &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; development/prototype board for testing as well. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; On 9/10/10, david529007  &gt;<br>
+</div><br>
+<br>
+ wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; Sounds like you are getting close to the stage of &gt;<br>
+</div><br>
+<br>
+ changing the &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; dilicon..... &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; --- In N2PK-VNA@yahoogroups.com, &quot;bownes&quot;  &gt;<br>
+</div><br>
+<br>
+ wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; Yep. Tried tying it to ground directly too. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; What is pin 20 supposed to tie to? &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  &gt;<br>
+</div><br>
+<br>
+ wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; ----- Original Message ----- &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; From: &quot;bownes&quot;  &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; To:  &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;. All the pins that need to be grounded seem to be. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; That includes the pin 21 ? &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="6035.html">&larr; Previous: Re: Bringing up a new VNA</a><a href="6037.html">Next: Re: Bringing up a new VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5999.html">
+                    <div class="message-subject">Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">bownes</span> - Sep 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6000.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 06, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6004.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6005.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6006.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6007.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6008.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6009.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6010.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Sep 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6022.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">bownes</span> - Sep 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6023.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6024.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">bownes</span> - Sep 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6027.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Sep 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6030.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6033.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6034.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6035.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6036.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6037.html">
+                    <div class="message-subject">Re: Bringing up a new VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 19, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

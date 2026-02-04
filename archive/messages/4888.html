@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Large Signal PA output impedance measurement - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/07/index.html">July</a> <span>/</span> Message #4888
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Large Signal PA output impedance measurement</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam Wetterlin</div>
+                            <div><strong>Date:</strong> July 24, 2009 at 06:25</div>
+                            <div><strong>Message:</strong> #4888</div>
+                        </div>
+                    </div>
+                    <div class="message-body">That article is intriguing, but I for one do not have a phase tuner. First an assumption: In measuring &quot;Large Signal&quot; parameters, you are trying to account for the effects of temperature by looking at the amp under actual operating conditions. That is what the article discusses. If instead you are thinking of &quot;large signal&quot; as meaning &quot;non-linear&quot;, so you are going to measure &quot;non-linear S22&quot;, then you&#x27;re looking for X parameters and should probably talk to Agilent.<br>
+Here&#x27;s a method to measure hot S22 or output impedance while keeping your equipment well isolated. If you attach two different loads (with impedances A and B) to an amp, then if my algebra is correct the output impedance of the amp is<br>
+<br>
+Zout=(1-S)*A*B/(SA-B),<br>
+where S it the (complex) ratio of the output voltage with B attached, to the output voltage with A attached. As an example with simple resistances, if a 50 ohm load (B) produces 110% of the voltage produced by a 40 ohm load (A), then the output impedance must be<br>
+ (1-1.1)*40*50/(1.1*40-50) = 33 ohms<br>
+The impedances of loads A and B can be determined by measuring their S11. Then you just need to determine S.<br>
+The ratio S can be determined as the ratio of two S21 measurements, one with A attached and one with B attached. This of course requires that you have access to the amp input (i.e. it not permanently wired internally to its signal source). The test signal goes into the amp (first attenuate it) and the response signal comes from the load, via a high impedance tap. For example, create a voltage divider from the load to ground with a 1-10K resistor and a 50 ohm resistor. That divided voltage is the DUT response signal; make sure it is small. The &quot;DUT&quot; is the attenuator+amp+load+divider. (To be really precise, you should determine impedances A and B as the load impedances in parallel with this divider, but if the divider impedance is high you can ignore this subtlety.)<br>
+If you calibrate your transmission measurement with load A in place, treating that arrangement as your &quot;Through&quot; connection, then S21 (expressed in real, imaginary form) measured with B in place will be the desired S in the above equation.<br>
+The equation then gives you Zout, from which you can calculate S22.<br>
+You want to use two loads that keep the amp at about the same temperature, since the effects of temperature are the reason you are measuring hot S22. Coming up with suitable loads for a very high power amp might be a trick. One load can be an antenna and the second can be created by somehow altering the antenna impedance. Maybe a squirrel on the antenna. Obviously, the loads need to meet the VSWR requirements of your amp. Highest precision requires loads with very different impedances, but you can probably get adequate accuracy without the two loads needing dramatically different impedances.<br>
+Sam W.<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Mark Marsden&quot;  wrote: &gt; &gt; Hi all &gt;<br>
+<div class="quote"><br>
+&gt; There was a question on here recently about large signal PA output impedance &gt; measurement (aka &quot;hot S22&quot;). &gt; The June 2009 Microwave Journal had an article on this subject. &gt;<br>
+&gt; I have made a copy of it, and its available for download (pdf 4.2MB) on &gt; <a href="http://www.g4axx.com/downloads.php" target="_blank" rel="noopener">http://www.g4axx.com/downloads.php</a><br>
+&gt;<br>
+&gt; Cheers,<br>
+&gt; Mark G4AXX &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="4887.html">&larr; Previous: Large Signal PA output impedance measurement</a><a href="4889.html">Next: Various VNA Configurations &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4887.html">
+                    <div class="message-subject">Large Signal PA output impedance measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Jul 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4888.html">
+                    <div class="message-subject">Re: Large Signal PA output impedance measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Jul 24, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

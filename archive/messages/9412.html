@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>open source 12-term VNA calibration library for review - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2018/index.html">2018</a> <span>/</span> <a href="../2018/05/index.html">May</a> <span>/</span> Message #9412
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>open source 12-term VNA calibration library for review</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Scott Guthridge</div>
+                            <div><strong>Date:</strong> May 21, 2018 at 01:58</div>
+                            <div><strong>Message:</strong> #9412</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I&#x27;ve posted code for an open source VNA calibration library here: <a href="http://www.rompromity.net/SRC/libvnacal.tgz." target="_blank" rel="noopener">http://www.rompromity.net/SRC/libvnacal.tgz.</a>  The library provides a programmer&#x27;s API to calculate error terms from calibration measurements, save the resulting calibration to a file, then later load the calibration back from a file and use it to correct VNA measurements.  Relatively soon, I plan to follow with a device library, calibration utility and measurement utility for the N2PK-VNA.If I can enlist a few reviewers, I would greatly appreciate any feedback on the documentation, example program and/or source code.To try it out on Linux, download the libvnacal.tgz file then run the commands below to unpack the source, run the built-in tests and run the example program.    tar -xvf libvnacal.tgz    cd libvnacal-0.0.0    make test    make plotWindows developers: the library was created primarily for Linux, but it uses only a few Posix specific functions (e.g. strdup, mkdir, stat, etc.) -- it may compile on Windows.  If you have a Windows C compiler and would try compiling the code, I&#x27;d like to know about any areas where compatibility is problematic.  I&#x27;ll try to fix any problems you report.  The library uses features from the C99 standard such as complex numbers, so you&#x27;ll need a C99 accepting compiler.  If you would like to get the source code in something other than &quot;tgz&quot; format, let me know -- I can send a zip.Thanks,Scott</div>
+                    <div class="thread-nav"><a href="9411.html">&larr; Previous: Re: Components/Parts for new V5.2 build</a><a href="9413.html">Next: Re: open source 12-term VNA calibration library fo &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9412.html">
+                    <div class="message-subject">open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Scott Guthridge</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9413.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9414.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9415.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9416.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Scott Guthridge</span> - May 21, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9417.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9418.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9419.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby</span> - May 22, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9420.html">
+                    <div class="message-subject">Re: open source 12-term VNA calibration library for review</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - May 23, 2018
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

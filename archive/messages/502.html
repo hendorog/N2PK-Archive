@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fw: [N2PK-VNA] What TRANS.exe data to Export? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/05/index.html">May</a> <span>/</span> Message #502
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Fw: [N2PK-VNA] What TRANS.exe data to Export?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> N3GO</div>
+                            <div><strong>Date:</strong> May 01, 2005 at 22:43</div>
+                            <div><strong>Message:</strong> #502</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hello again Paul;       Getting closer....<br>
+:-)   From: Paul Kiciak<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Sunday, May 01, 2005 2:17 PM<br>
+ Subject: Re: [N2PK-VNA] What TRANS.exe<br>
+<br>
+data to Export?<br>
+<br>
+Regarding rectangular vs polar transmission data format - I<br>
+<br>
+personallyfind polar to be generally more useful and output the data that<br>
+<br>
+way asa result. Certainly could output rectangular as well. I also find<br>
+<br>
+that|G|.dB to be more generally useful than<br>
+|G|. I<br>
+<br>
+personally do as well, however the VNA doesn&#x27;t measure in polar coordinates,<br>
+<br>
+so I thought it might provide better correlation to compare software with<br>
+<br>
+respect to an unconverted reference.<br>
+<br>
+Since Exeter has the ability to do polar as well, I&#x27;d recommend<br>
+<br>
+thatyou continue comparisons in that format vs some post-processingof<br>
+<br>
+either set of data which may introduce other errors.&gt; I suspect<br>
+<br>
+these errors may be due to the&gt;fact that you are using 32 bit precision<br>
+<br>
+in your calculations.No - they&#x27;re not.  I ONLY use double<br>
+<br>
+precision which is 64 bits,apparently just as in Exeter.I don&#x27;t<br>
+<br>
+recall saying otherwise anywhere.How did you get the impression I use<br>
+<br>
+32 bits?<br>
+  <br>
+ I thought I recalled talking to you about this<br>
+<br>
+some time ago on the phone. I though you mentioned that you were using a<br>
+<br>
+version of the Borland C compiler, and it offered 32 bit precision. I also<br>
+<br>
+inferred that to be correct since the data you output was limited to 6<br>
+<br>
+significant digits. <br>
+  <br>
+ The number of digits placed in files has nothing to do withunderlying<br>
+<br>
+calculation precision. It only reflects what I thoughtwould be generally<br>
+<br>
+useful.<br>
+  <br>
+ I agree... I made the incorrect assumption you used 32<br>
+<br>
+bit precision, and didn&#x27;t make any assumption on what degree you may<br>
+<br>
+have truncated the results. That makes me wrong on two counts... In which case<br>
+<br>
+two wrongs make a very wrong. LOL!&gt;If I get some<br>
+<br>
+time, I might try converting your data and run it&gt;through Exeter to see<br>
+<br>
+if the added calculation precision improves agreement&gt;between data in<br>
+<br>
+this.No point in doing this. As noted above, there is no<br>
+<br>
+&quot;added&quot;calculation precision in Exeter.<br>
+<br>
+That&#x27;s true, but that<br>
+<br>
+leaves the only option as hardware... If that&#x27;s true, then correlation<br>
+<br>
+between the calculations must be resolved.... So I went ahead and did this.<br>
+<br>
+It was a bit of a cumbersome task doing the format conversions, but the<br>
+<br>
+pay off was useful. It correlates quite favorably now... pretty much<br>
+<br>
+consistent with the truncated data precision, so there is no software<br>
+<br>
+issue. The same inputs provide essentially the same output.<br>
+<br>
+  <br>
+<br>
+  |G|<br>
+<br>
+  &lt;G<br>
+<br>
+  GdB<br>
+<br>
+Max<br>
+<br>
+ 4.8E-05<br>
+<br>
+ 0.07<br>
+<br>
+ 0.0300<br>
+<br>
+Min<br>
+<br>
+ -4.7E-05<br>
+<br>
+ -0.09<br>
+<br>
+ -0.0265<br>
+<br>
+Mean<br>
+<br>
+ 6.2E-06<br>
+<br>
+ 0.00<br>
+<br>
+ 0.0014<br>
+   Will<br>
+<br>
+you have any comparative data using a commercial VNA?<br>
+<br>
+ <br>
+     I had no plans for doing this<br>
+<br>
+since this has already been done rather extensively. The calculations<br>
+<br>
+generally correlate to better than 4 decimal places on magnitude, and 2<br>
+<br>
+decimal places on phase when I duplicate the hardware setup up precisely,<br>
+<br>
+and collect data immediately following each<br>
+<br>
+respective calibration. I got this down to where I can collect data<br>
+<br>
+inside of 30 seconds post cal, and thought a three degree phase<br>
+<br>
+difference near the zero crossing seemed unlikely to be<br>
+<br>
+hardware. The above exercise pretty much squashes that theory. Since the<br>
+<br>
+measurements correlate to pretty much the same as the<br>
+<br>
+software, testing with other varieties of VNA&#x27;s seems rather<br>
+<br>
+pointless, with the differences being clouded by the ambiguities in the<br>
+<br>
+accuracy of the calibration standards, and the differences in the<br>
+<br>
+calibration parasitic models used. If these could be resolved, then the<br>
+<br>
+comparison would reduce to the correlation limits of the software....<br>
+<br>
+which is pretty much where we are now. The rest is simply 1) use NIST<br>
+<br>
+tracable cal standards, 2) pad the ports as much as you can comfortably<br>
+<br>
+allow with high quality 50 ohm broadband terminations, 3) allow an<br>
+<br>
+adequate reserve of VNA warmup time, 4) perform the cal and test in a well<br>
+<br>
+controlled temperature environment, 5) use high quality cables and adapters,<br>
+<br>
+6) torqued to manufacturers specs. 7) test the DUT immediately after<br>
+<br>
+calibration, 8) repeat the test to verify self correlation. Or... you can do<br>
+<br>
+like I do... and be delighted with 0.1 dB and half a degree of accuracy and<br>
+<br>
+simply don&#x27;t bust your rump trying to calibrate NIST. :-)<br>
+<br>
+ <br>
+     DC drift is<br>
+<br>
+virtually zero for the minute or less following a cal<br>
+<br>
+sequence, and I&#x27;ve padded the source by 20 dB, so I doubt it&#x27;s a<br>
+<br>
+thermal issue.<br>
+<br>
+     The only ambiguity that<br>
+<br>
+remains is likely hardware related. Your software runs faster than 7 CPS<br>
+<br>
+with the 2440, but there&#x27;s no indication of the speed it&#x27;s running.<br>
+<br>
+What is the default speed in your software when you detect the 2440? I can set<br>
+<br>
+this to anything I wish with Exeter, so I can match it to your speed and<br>
+<br>
+repeat the test. That way, I can match the sampling rate, ADC setup<br>
+<br>
+time, number of averages, etc. Maybe errors are being introduced<br>
+<br>
+because one is sampling faster than the other and not enough settling time is<br>
+<br>
+being allocated near the noise floor. If they&#x27;re both set identical, the<br>
+<br>
+hardware should behave equivalently for both tests, and I should yield good<br>
+<br>
+correlation even near the zero crossings.<br>
+<br>
+ <br>
+ 73<br>
+  <br>
+ Gary,  N3GO</div>
+                    <div class="thread-nav"><a href="501.html">&larr; Previous: Re: What TRANS.exe data to Export?</a><a href="503.html">Next: Re: Fw: [N2PK-VNA] What TRANS.exe data to Export? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="502.html">
+                    <div class="message-subject">Fw: [N2PK-VNA] What TRANS.exe data to Export?</div>
+                    <div class="message-meta">
+                        <span class="author">N3GO</span> - May 01, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="503.html">
+                    <div class="message-subject">Re: Fw: [N2PK-VNA] What TRANS.exe data to Export?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 02, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Win98SE - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/05/index.html">May</a> <span>/</span> Message #5736
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Win98SE</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> david529007</div>
+                            <div><strong>Date:</strong> May 25, 2010 at 19:08</div>
+                            <div><strong>Message:</strong> #5736</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Harold<br>
+Ok - this one below is the USB interface. The product ID is 1004. This means that the drivers have failed to load correctly so the VNA application will never find te hardware as this is the hardware ID of the board before the drivers are loaded. It has however been found correctly. I can&#x27;t remember the logging details for drivers under W98 (will need to look) but the next thing to do is to check if the drivers are there at all. Please search for the file &#x27;ezusb.sys&#x27; and &#x27;n2pkvld.sys&#x27; - they should be somewhere in the windows subdirectory. Also run USBconfigure, go to the setup tab and click on &#x27;find devices&#x27; - if you get an empty list then the drivers are not being found, otherwise you should get an entry in the list something like &#x27;ezusb-0&#x27;<br>
+Port3 Device connected Device descriptor bcdUSB:<br>
+ 0x0200 bDeviseClass:<br>
+0xFF bDeviceSubClass: 0xFF bDeviceProtocol: 0xFF bMaxPacketSize0: 0x40 (64) idVendor:<br>
+0x0547 (Anchor Chips Inc) idProduct:<br>
+0x1004 bcdDevice:<br>
+0x0001 iManufacturer:<br>
+0x00 iProduct:<br>
+0x00 iSerialNumber:<br>
+0x00 bNumConfigurations: 0x01<br>
+<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;w4zcb&quot;  wrote: &gt; &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ First, a low level check. Are the drivers being located? Download USBview.exe from the files area of the group. Run it. Does the VNA USB interface show up? Look for either an unknown device or the USB adapter. If you plug in or unplug the adapter then you must use the &#x27;refresh&#x27; option on the menu bar. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Dave &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ OK, USBView says; (After I figured out it wasn&#x27;t one of your files) &gt;<br>
+<br>
+ Two lines &gt;<br>
+<br>
+ top line Roothub &gt;<br>
+<br>
+ Port1 No device connected &gt;<br>
+<br>
+ Port 2 No device connected &gt;<br>
+<br>
+ Port3 Device connected &gt;<br>
+<br>
+ Device descriptor &gt;<br>
+<br>
+ bcdUSB:<br>
+ 0x0200 &gt;<br>
+<br>
+ bDeviseClass:<br>
+0xFF &gt;<br>
+<br>
+ bDeviceSubClass: 0xFF &gt;<br>
+<br>
+ bDeviceProtocol: 0xFF &gt;<br>
+<br>
+ bMaxPacketSize0: 0x40 (64) &gt;<br>
+<br>
+ idVendor:<br>
+0x0547 (Anchor Chips Inc) &gt;<br>
+<br>
+ idProduct:<br>
+0x1004 &gt;<br>
+<br>
+ bcdDevice:<br>
+0x0001 &gt;<br>
+<br>
+ iManufacturer:<br>
+0x00 &gt;<br>
+<br>
+ iProduct:<br>
+0x00 &gt;<br>
+<br>
+ iSerialNumber:<br>
+0x00 &gt;<br>
+<br>
+ bNumConfigurations: 0x01 &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ ConnectionStatus: DeviceConnected &gt;<br>
+<br>
+ Current Config Value: 0x00 &gt;<br>
+<br>
+ Device Bus Speed: Full &gt;<br>
+<br>
+ Device Address:<br>
+0x02 &gt;<br>
+<br>
+ Open Pipes:<br>
+0 &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Bottom Line RootHub &gt;<br>
+<br>
+ Port1 DeviceConnected &gt;<br>
+<br>
+ Port2 DeviceConnected &gt;<br>
+<br>
+ Port3 Device connected &gt;<br>
+<br>
+ Port1 is my memory stick &gt;<br>
+<br>
+ Port3 is my scanjet &gt;<br>
+<br>
+ Port2 USB Composite Device &gt;<br>
+<br>
+ Device Descriptor &gt;<br>
+<br>
+ bcdUSB:<br>
+ 0x0110 &gt;<br>
+<br>
+ bDeviceClass:<br>
+0x00 &gt;<br>
+<br>
+ bDeviceSubClass: 0x00 &gt;<br>
+<br>
+ bDeviceProtocol: 0x00 &gt;<br>
+<br>
+ bMaxPacketSize0: 0x08 (8) &gt;<br>
+<br>
+ idVendor:<br>
+0x0518 (EzKEY Corp.) &gt;<br>
+<br>
+ idProduct:<br>
+0x0001 &gt;<br>
+<br>
+ iSerialNumber:<br>
+0x00 &gt;<br>
+<br>
+ bNumConfigurations: 0x01 &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ ConnectionStatus: DeviceConnected &gt;<br>
+<br>
+ Current Config Value: 0x01 &gt;<br>
+<br>
+ DeviceBusSpeed:<br>
+Low &gt;<br>
+<br>
+ DeviceAddress:<br>
+0x03 &gt;<br>
+<br>
+ OpenPipes:<br>
+2 &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Endpoint Descriptor: &gt;<br>
+<br>
+ bEndpointAddress: 0x81 &gt;<br>
+<br>
+ TransferType:<br>
+Interrupt &gt;<br>
+<br>
+ wMaxPacketSize:<br>
+0x0008 (8) &gt;<br>
+<br>
+ bInterval:<br>
+0x0A &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ Endpoint Descriptor: &gt;<br>
+<br>
+ bEndpointAddress: 0x00 &gt;<br>
+<br>
+ Transfer Type:<br>
+Control &gt;<br>
+<br>
+ wMaxPacketSize:<br>
+0x0507 (1287) &gt;<br>
+<br>
+ bInterval:<br>
+0x82 &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ You&#x27;ll notice that this is all written in Greek. (Yahsu) and since USBView doesn&#x27;t allow cut and paste, comes to you at great expense to the Government. &gt;<br>
+<br>
+ (Mrs Johnson didn&#x27;t raise a clerk typist) &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ W4ZCB &gt;</div>
+                    <div class="thread-nav"><a href="5735.html">&larr; Previous: Detector 2 problems</a><a href="5737.html">Next: Re: Detector 2 problems &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5711.html">
+                    <div class="message-subject">Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5712.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5713.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5714.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5715.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5717.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5718.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5719.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5720.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5721.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5722.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5723.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5725.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Jim Miller</span> - May 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5726.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - May 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5729.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5730.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5731.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Jay Cox</span> - May 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5732.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5734.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - May 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5736.html">
+                    <div class="message-subject">Re: Win98SE</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - May 25, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

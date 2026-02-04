@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: AD9951? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/04/index.html">April</a> <span>/</span> Message #1667
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: AD9951?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 14, 2006 at 02:28</div>
+                            <div><strong>Message:</strong> #1667</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Jim,     Let me expand a bit on VNA dynamic range<br>
+and DDS spurs.   VNA dynamic range generally depends on the ADC<br>
+conversion rate. The 110-120 dB dynamic range occurs at the<br>
+slowest ADC conversion rate and it decreases to about 90<br>
+dB at the fastest ADC conversion rate.<br>
+  I see two possible ways in which DDS spurs can<br>
+decrease<br>
+these dynamic range<br>
+numbers.   One way is if the spur frequency is present at<br>
+both RF and LO DDS outputs and of sufficient<br>
+amplitude at BOTH DDSs to create a synchronous signal at the detector<br>
+output that is comparable to the desired signal<br>
+outputs.   Referring to the DDS numbers on pg 13 in Part 1<br>
+of my docs,<br>
+significant synchronous<br>
+detection below 45 MHz is pretty tough to get since each spurious signal is lower<br>
+than -50 dBc for (inverted) aliases and -70 dBc for<br>
+other spurii and the synchronous detector output would<br>
+be lower than the product of the two amplitudes. That would be<br>
+lower than -100 dBc for inverted aliases and lower than<br>
+-140 dBc for other spurii.   The other way DDS spurii can decrease VNA dynamic<br>
+range is by non-synchronous detected outputs - for<br>
+example, when a response to an RF DDS spur is within the<br>
+detector bandwidth which, in turn, is centered on the desired test<br>
+frequency.   The net effect in this case is that the spurious<br>
+output will &#x27;modulate&#x27; the desired output in<br>
+time-varying fashion which is best observed by repetitive<br>
+sweeping.   In my Part 1, pg 8, there is a description<br>
+of the strong 49.45 MHz inverted alias, which corresponds to<br>
+the DDS 55555555h tuning<br>
+word. With the &#x27;slow&#x27;<br>
+detector, that spur results in worst-case +/-0.2<br>
+dB uncertainty in transmission magnitude, or about<br>
++/-1.0 degree uncertainty in<br>
+phase,<br>
+  In a<br>
+similar test with the fast detector running at its<br>
+fastest conversion<br>
+rate, the amplitude and phase uncertainties<br>
+were essentially the same. The main difference is that the<br>
+ frequency<br>
+window wherein the spur is &#x27;visible&#x27; is<br>
+widened from<br>
+several Hz to several kHz due primarily to the<br>
+wider ADC<br>
+bandwidth.   Inverted aliases are special cases that I<br>
+check for in my software. My software checks the user<br>
+requested test frequencies against inverted aliases and allows<br>
+the user to change those frequencies, or employ data<br>
+averaging, or simply use the frequencies originally<br>
+specified.   As seen from the uncertainty numbers above<br>
+though, most users<br>
+won&#x27;t typically<br>
+need to modify the test frequencies. Since the spur response isn&#x27;t synchronous, averaging<br>
+can also<br>
+further reduce the response.   Of course, testing a very narrowband device, such<br>
+as a crystal filter with its center frequency within the VNA<br>
+detector bandwidth of a relatively large DDS spur, could<br>
+potentially magnify the measured uncertainties. One option<br>
+would be to run the detector at its slowest rate to get Hz<br>
+type BWs that in turn will reduce the errors for most all DUTs.<br>
+Another option would be data averaging.   But, if reducing detector bandwidth or data<br>
+averaging are unacceptable for some reason, then reducing DDS spurs would seem to be the only recourse.   In real DUT testing, I have yet to see my<br>
+software report that DDS inverted aliases were in range to<br>
+potentially cause errors, so this has been a non-issue for me so<br>
+far.<br>
+  73, Paul</div>
+                    <div class="thread-nav"><a href="1666.html">&larr; Previous: Re: AD9951?</a><a href="1668.html">Next: Re: AD9951? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1660.html">
+                    <div class="message-subject">AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">mdgolfbum</span> - Apr 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1661.html">
+                    <div class="message-subject">Re: AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1662.html">
+                    <div class="message-subject">Re: AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">Jim Miller</span> - Apr 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1664.html">
+                    <div class="message-subject">Re: AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1666.html">
+                    <div class="message-subject">Re: AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">Jim Miller</span> - Apr 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1667.html">
+                    <div class="message-subject">Re: AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 14, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1668.html">
+                    <div class="message-subject">Re: AD9951?</div>
+                    <div class="message-meta">
+                        <span class="author">Robert McGwier</span> - Apr 14, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

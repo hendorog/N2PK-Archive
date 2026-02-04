@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VP VFAC570BL - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/12/index.html">December</a> <span>/</span> Message #6891
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VP VFAC570BL</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Tom Bruhns</div>
+                            <div><strong>Date:</strong> December 01, 2011 at 22:19</div>
+                            <div><strong>Message:</strong> #6891</div>
+                        </div>
+                    </div>
+                    <div class="message-body">FWIW, if anyone wants a Vectron VC400 series PECL TC/VC/XO at 95MHz,<br>
+<br>
+ 100MHz or 102.4MHz, I have quite a few I&#x27;ve removed from boards that<br>
+<br>
+ should be good.  They run on 5V, and have a single-ended PECL output<br>
+<br>
+ on which you need to put a DC return to ground (resistor).  They are<br>
+<br>
+ thru-hole parts, 4 pins on the spacing of a 14-pin 0.300&quot; wide DIP<br>
+<br>
+ part.  I don&#x27;t seem to have the phase noise specs here at home, but<br>
+<br>
+ I believe these are a bit better than the values listed in the VC400<br>
+<br>
+ data sheet.  The temp compensation on this series isn&#x27;t outstanding,<br>
+<br>
+ but OK...but with the voltage control input, you can lock them to an<br>
+<br>
+ oven reference if you&#x27;re of a mind to.  Sorry they aren&#x27;t a bit<br>
+<br>
+ higher frequency!  I&#x27;ll be happy to share them for the cost of<br>
+<br>
+ postage.  If enough people ask, I&#x27;ll probably set up a test fixture<br>
+<br>
+ to make sure they at least oscillate.  Oh, and it helps phase noise<br>
+<br>
+ to insure that the power supply is really clean.  Does everyone<br>
+<br>
+ already know about Wenzel&#x27;s circuit/article on finessing power<br>
+<br>
+ supply noise at www.techlib.com?<br>
+<br>
+Cheers,<br>
+<br>
+ Tom -- K7ITM<br>
+<br>
+ On 12/1/2011 8:09 PM, Sam wrote:<br>
+<br>
+ <br>
+<br>
+ To those who happen across one of these oscillators:<br>
+<br>
+After a few long drawn out years, I finally finished my<br>
+<br>
+ dual detector 4.1 VNA. Not wanting to kludge in the 3.3V<br>
+<br>
+ regulator on the 4.1 board, I found on Ebay as per<br>
+<br>
+ someone&#x27;s posting a VFAC570BL, for only a five-spot. Gee!<br>
+<br>
+ what a deal! It looked exactly like the regular<br>
+<br>
+ oscillator, so I bought a couple!<br>
+<br>
+I slapped it in, even though it&#x27;s only 125 MHz, and it<br>
+<br>
+ worked. After awhile, though, I noticed that the thing was<br>
+<br>
+ way noisy. Gee, I thought these Valpeies were supposed to<br>
+<br>
+ be quiet on the phase noise.<br>
+<br>
+So, after several futile noisy cal attempts, and a bunch<br>
+<br>
+ of thought, I hunted the data sheet.<br>
+<br>
+Guess what I found:<br>
+<br>
+ The L on the end of the VFAC570BL part number means it&#x27;s<br>
+<br>
+ designed for a 3.3V power supply, not 5V, although it will<br>
+<br>
+ work at 5V. But then it&#x27;s way noisy with massive jitter.<br>
+<br>
+ Consequentially, the DDS puts out lots of noise, rendering<br>
+<br>
+ the VNA almost useless.<br>
+<br>
+So if you happen across one of these Valpey oscillators,<br>
+<br>
+ figure that you will need to build the 3.3V regulator<br>
+<br>
+ section.<br>
+<br>
+That&#x27;s my only major glitch so far,<br>
+<br>
+73&#x27;s<br>
+<br>
+ Sam<br>
+<br>
+ W3IHM</div>
+                    <div class="thread-nav"><a href="6890.html">&larr; Previous: VP VFAC570BL</a><a href="6892.html">Next: I&#x27;d like a parts kit; who else would? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6890.html">
+                    <div class="message-subject">VP VFAC570BL</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Dec 01, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6891.html">
+                    <div class="message-subject">Re: VP VFAC570BL</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Dec 01, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

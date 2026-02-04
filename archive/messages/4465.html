@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re:  - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/01/index.html">January</a> <span>/</span> Message #4465
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: </h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> January 13, 2009 at 15:24</div>
+                            <div><strong>Message:</strong> #4465</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dan<br>
+&quot;Is the USB interface still a dumb bit banging interface, as opposed to a microprocessor with a USB handle?&quot;<br>
+of COURSE not ! That would be way too slow to be of practical use.<br>
+Normally I would say &quot;read the documentation&quot; but in summary if it<br>
+helps, a message structure is defined whereby a 15 (ish) byte mesage<br>
+is sent to the USB controller chip containing a request. That request<br>
+may in one operation set both DDSes and perform one or more ADC<br>
+conversions concurrently on both ADCs, returing to the PC a single<br>
+response with the set of readings. Double buffering is used to stack<br>
+up instructions and block the caller thread to ensure CPU resources<br>
+are not wasted. The double buffering allows the USB controller chip<br>
+to move on to the next request without waiting for the calling PC to<br>
+digest the results of the previous one.<br>
+Look ahead processing is also used. If the USB controller is waiting<br>
+for an ADC conversion to complete, it has a peek at the next<br>
+instruction. If it sees that it starts with setting the DDS chips,<br>
+then it will execute the DDS setting with the exception of pulsing<br>
+FQUD. This it will do as soon as it sees that the ADC conversion has<br>
+completed. Therefore the only overhead between successive data points<br>
+is the time it takes the controller to read the ADC conversion and<br>
+start the ADC going again.<br>
+The overlap features may be disabled if you are going for extreme<br>
+noise performance.<br>
+The interface also has commands to do a frequency sweep<br>
+automatically, to do a low level set of IO ports for diagnostics and<br>
+to set switch and attenuator lines. It will also automatically handle<br>
+switching for RFIV modes.<br>
+If you want to know more about the USB interface you need to read the<br>
+USB interface guide here: <a href="http://g8kbb.roberts-family-home.co.uk/html/usb_interface.html" target="_blank" rel="noopener">http://g8kbb.roberts-family-home.co.uk/html/usb_interface.html</a> if you want to know about timing use the quick start guide not the<br>
+timing data from the above link - I have not updated it yet.<br>
+Dave<br>
+ --- In N2PK-VNA@yahoogroups.com, Dan Wahl  wrote: &gt; &gt; Dave, &gt; Thanks for the response, it will take some time to digest<br>
+the &quot;quick<br>
+<div class="quote"><br>
+&gt; start guide&quot; woow. &gt; Is the USB interface still a dumb bit banging interface, &gt; as opposed to a microprocessor with a USB handle? &gt; Is there an on-air rag chew for the VNA topic? It would be fun &gt; to actually have a conversation with the group. &gt; Dan, NO1SE &gt;<br>
+&gt; g8kbb wrote: &gt; &gt; Hi Dan &gt; &gt; &gt; &gt; there is already a USB interface for the N2PK VNA - look in the<br>
+&gt; &gt; files area &gt; &gt; &gt; &gt; If you want to know about performance of parallel under XP get a<br>
+&gt; &gt; copy of the myVNA quickstart guide - there is a section there<br>
+</div><br>
+with<br>
+<div class="quote"><br>
+&gt; &gt; timing data for both USB and parallel &gt; &gt; &gt; &gt; Dave &gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, Dan Wahl  wrote: &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; Hello, &gt; &gt;&gt; &gt; &gt;&gt; I have only followed a few of these emails over the past months,<br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; so please &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; accept my apology if the following questions have been asked<br>
+</div><br>
+prior. &gt; &gt;&gt; I have just recently ordered a VNA circuit board from Ivan<br>
+VE3IVM,<br>
+<div class="quote"><br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; and I &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; am acquiring parts. &gt; &gt;&gt; &gt; &gt;&gt; After exploring much of the documentation and viewing the<br>
+</div><br>
+example<br>
+<div class="quote"><br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; VNA builds &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; I am curious about the limits on the VNA data acquisition speed. &gt; &gt;&gt; &gt; &gt;&gt; My question is: &gt; &gt;&gt; To what extent is the acquisition rate dependent on the<br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; performance of<br>
+&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; the parallel &gt; &gt;&gt; port bit-banging and the limits of the Windows operation system?<br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; In<br>
+&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; particular &gt; &gt;&gt; I will be using WinXP. &gt; &gt;&gt; &gt; &gt;&gt; I speculate that having an on-board microprocessor to control<br>
+</div><br>
+the<br>
+<div class="quote"><br>
+&gt; &gt;&gt; acquisition and then &gt; &gt;&gt; communicate with the OS via USB or 802.3 as a web server may be<br>
+</div><br>
+an<br>
+<div class="quote"><br>
+&gt; &gt;&gt; improvement. &gt; &gt;&gt; &gt; &gt;&gt; Is this an old idea that has been discussed? &gt; &gt;&gt; &gt; &gt;&gt; Cheers! &gt; &gt;&gt; Dan, NO1SE &gt; &gt;&gt; &gt; &gt;&gt; --<br>
+&gt; &gt;&gt; --------------------------------------------------------------- &gt; &gt;&gt; Daniel Wahl, (dan) &gt; &gt;&gt; Electrical Engineer, UW-Madison PSL &gt; &gt;&gt; 3725 Schneider Drive, Stoughton WI 53589 &gt; &gt;&gt; 608-877-2265; fax 608-877-2201 &gt; &gt;&gt; --------------------------------------------------------------- &gt; &gt;&gt; &quot;Approach the easy as though it were difficult, and the<br>
+</div><br>
+difficult,<br>
+<div class="quote"><br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; as &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; though it were easy. The first, lest overconfidence make you<br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; careless, and &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; the second, lest faint-heartedness make you afraid.&quot;<br>
+</div><br>
+--Baltasar<br>
+<div class="quote"><br>
+&gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; Gracian, &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt;&gt; The Art of Worldly Wisdom &gt; &gt;&gt; --------------------------------------------------------------- &gt; &gt;&gt; &quot;mailto:dwahl@&quot; &gt; &gt;&gt; &gt; &gt;&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; --<br>
+&gt; --------------------------------------------------------------- &gt; Daniel Wahl, (dan) &gt; Electrical Engineer, UW-Madison PSL &gt; 3725 Schneider Drive, Stoughton WI 53589 &gt; 608-877-2265; fax 608-877-2201 &gt; --------------------------------------------------------------- &gt; &quot;Approach the easy as though it were difficult, and the difficult,<br>
+</div><br>
+as &gt; though it were easy. The first, lest overconfidence make you<br>
+careless, and &gt; the second, lest faint-heartedness make you afraid.&quot;<br>
+--Baltasar<br>
+Gracian, &gt; The Art of Worldly Wisdom &gt; --------------------------------------------------------------- &gt; &quot;mailto:dwahl@...&quot; &gt;</div>
+                    <div class="thread-nav"><a href="4464.html">&larr; Previous: Re: myVNA 0.4</a><a href="4466.html">Next: Re: myVNA 0.4 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4451.html">
+                    <div class="message-subject">myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4452.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Jan 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4453.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4454.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Jan 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4455.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4456.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Jan 12, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4457.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 12, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4458.html">
+                    <div class="message-subject">Re: myVNA v0.40 now avalable</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jan 12, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4459.html">
+                    <div class="message-subject"></div>
+                    <div class="message-meta">
+                        <span class="author">Dan Wahl</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4460.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4461.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">Dan Wahl</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4465.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4467.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4469.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">Dan Wahl</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4470.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4471.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">Dan Wahl</span> - Jan 13, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4472.html">
+                    <div class="message-subject">Re: </div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 14, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

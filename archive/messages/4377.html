@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attenuation of Crystal Test Fixture - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/12/index.html">December</a> <span>/</span> Message #4377
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Attenuation of Crystal Test Fixture</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> kerrypwr</div>
+                            <div><strong>Date:</strong> December 27, 2008 at 20:41</div>
+                            <div><strong>Message:</strong> #4377</div>
+                        </div>
+                    </div>
+                    <div class="message-body">My mathematics skills are limited; my education only included the rudiments of arithmetic and, at my age, I will never catch-up.<br>
+Can someone please help with this simple (to others) problem?<br>
+I want to use the VNA &amp; MyVNA for crystal measurements; I have constructed a test fixture as per the very good paper by Jack Smith K8ZOA;<br>
+<a href="http://www.cliftonlaboratories.com/Documents/Crystal%20Motional%20Parameters.pdf" target="_blank" rel="noopener">http://www.cliftonlaboratories.com/Documents/Crystal%20Motional%20Parameters.pdf</a><br>
+My fixture has an identical impedance-transforming attenuator on each side; the specs are 50 ohms/9.05 ohms from generator to crystal and 9.05 ohms/50 ohms from crystal to output.<br>
+Each attenuator has 15dB of attenuation.<br>
+The &quot;odd&quot; impedance of 9.05 ohms (measured) is because precision resistors are impossible for me to get; some time playing with an on-line min-loss calculator produced this value which can be built with &quot;ordinary&quot; resistor values (Shunt at 50-ohm end; 270 ohms, series resistor 56 ohms &amp; shunt at 9.05-ohm end; 10 ohms.<br>
+This gives 47dB RL at each end).<br>
+Now I have to determine the stray C of this fixture, ie the C across the crystal socket pins.<br>
+Smith did it by measuring insertion loss with no crystal installed but he doesn&#x27;t tell dumboes like me how he did the calculations to derive reactance from the loss-in-dB figure.<br>
+I have tried hard to work it out from first principles but I got lost.<br>
+So; there are the fixture specs.<br>
+Test conditions;<br>
+Frequency 12 MHz (I&#x27;m testing 12 MHz crystals).<br>
+Input (50 ohms) 9.3dBm.<br>
+Output (into 50 ohms) with crystal socket shorted; -20dBm.<br>
+Output (into 50 ohms) with crystal socket open; -55.5dBm.<br>
+Loss through C of open socket is, therefore, 35.5dB.<br>
+How do I convert the 35.5dB loss to a value in ohms?<br>
+I&#x27;m OK on the maths for reactance from then-on; it&#x27;s just the basic problem that has beaten me.<br>
+ Thanks in advance for any help; I imagine that this problem will be trivial to many of you.<br>
+Kerry VK2TIL.</div>
+                    <div class="thread-nav"><a href="4376.html">&larr; Previous: Re: Debugging v4.2 board</a><a href="4378.html">Next: Re: Attenuation of Crystal Test Fixture &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4377.html">
+                    <div class="message-subject">Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4378.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Dec 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4379.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4380.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Dec 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4381.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4387.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4388.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4389.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4390.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">ron</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4391.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4392.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Maxwell</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4393.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4394.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4395.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Stasiak</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4404.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 31, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4409.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Dec 31, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4431.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">WB6TPU</span> - Jan 05, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4443.html">
+                    <div class="message-subject">Re: Attenuation of Crystal Test Fixture</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Jan 08, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

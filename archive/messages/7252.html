@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Homebrew VNAs:  a proposal - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/02/index.html">February</a> <span>/</span> Message #7252
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Homebrew VNAs:  a proposal</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> February 25, 2012 at 20:25</div>
+                            <div><strong>Message:</strong> #7252</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Tom,<br>
+not sure which microprocessors you mean, but it has to be available and<br>
+documentation for it available. I see no value in selecting a chip which is<br>
+cheap but proprietory one, require exotic compilers or development tools or<br>
+licensing, or sold in 1000&#x27;s. Also there has to be a way to upgrade the<br>
+firmware.in the hardware. In the N2pK VNA topology this is not required<br>
+because all updates for the USB chip are handled by the USB driver on the PC<br>
+side.<br>
+Regards, Ivan<br>
+ ----- Original Message -----<br>
+From: &quot;Tom Bruhns&quot;  To:  Sent: Saturday, February 25, 2012 2:22 PM Subject: [N2PK-VNA] Homebrew VNAs: a proposal<br>
+<div class="quote"><br>
+ &gt; Hi all, &gt; &gt; As I&#x27;ve gotten into the project of making some modifications to the &gt; existing N2PK VNA design, I find that some things go easily, and some &gt; things are frustrating to me.<br>
+</div><br>
+The most frustrating thing is that, for &gt; pretty much any significant hardware change I make that involves an &gt; interface to the software, I find that the software has to change to &gt; accommodate it.<br>
+That&#x27;s because the software has to control things in &gt; the VNA at a very low level; it has to write to DDS registers, for &gt; example, so it has to know about the particular DDS chips you are using. &gt; &gt; That leads me to a proposal for future homebrew VNA development work. &gt; I&#x27;d like to see a standard set of registers defined that can control all &gt; the things that need to go on in a full-featued VNA.<br>
+Those registers &gt; would be accessed by the host software in a uniform way, so that the &gt; host software wouldn&#x27;t have to know what hardware it was talking to. &gt; There could be a need for the software to know what features the VNA &gt; actually implemented, out of the full set, but that can be through a &gt; query to the VNA:<br>
+what do you support?<br>
+As cheap as modern &gt; microprocessors are, it wouldn&#x27;t cost much at all to put that sort of &gt; functionality into the VNA hardware, and it would mean that you could &gt; use any compatible VNA with any software package that followed the<br>
+<div class="quote"><br>
+&gt; standard. &gt; &gt; I&#x27;m envisioning a set of registers like start frequency, stop frequency, &gt; number of points, settling time per point, detector bandwidth, a &quot;start &gt; scan now,&quot; trigger source, ...<br>
+</div><br>
+I could see the VNA responding to things &gt; like &quot;max frequency?&quot;, &quot;min frequency?&quot; and things like that so the &gt; software knows what the VNA&#x27;s capabilities are.<br>
+I&#x27;m also envisioning &gt; that the VNA would save the data for a scan in a file that the software &gt; could then read, and the software would have a way to know when new data &gt; was available.<br>
+Some VNAs might have the capability to apply a &gt; calibration, and others might only be able to supply &quot;raw&quot; data. &gt; &gt; By hiding the details of the VNA hardware from the software, it becomes &gt; much easier to make modifications to both the software and the hardware, &gt; to improve performance or achieve other goals.<br>
+The main cost is the &gt; added software effort for the VNA itself, with the small cost of a more &gt; capable processor (though I have to say that I can get a processor with &gt; plenty of capability to handle something like this for actually less &gt; than the USB interface processor in the current N2PK/USB design costs). &gt; &gt; Comments and discussion welcome, of course. &gt; &gt; Cheers, &gt; Tom &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="7251.html">&larr; Previous: Re: Homebrew VNAs:  a proposal</a><a href="7253.html">Next: Re: Homebrew VNAs:  a proposal &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7246.html">
+                    <div class="message-subject">Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7248.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7251.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Dave Hills</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7252.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7253.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Evgeny</span> - Feb 25, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7254.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">EA4DEC</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7255.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7257.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7258.html">
+                    <div class="message-subject">Re: Homebrew VNAs:  a proposal</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 26, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

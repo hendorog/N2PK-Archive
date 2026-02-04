@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Part 2 Figure 10, PSU fuse blowing - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/04/index.html">April</a> <span>/</span> Message #2534
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Part 2 Figure 10, PSU fuse blowing</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> brian_ve7jkz</div>
+                            <div><strong>Date:</strong> April 15, 2007 at 18:36</div>
+                            <div><strong>Message:</strong> #2534</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Looks like I&#x27;m there Paul. I did some standalone tests on Q2, D5 and<br>
+R8. Initially I left D5 as the 1N4732 and varied R8 but found it<br>
+difficult to get repeatably consistent results so I left R8 at 100<br>
+ohms and tried different zeners.<br>
+Several 1N4732s all put Q2 Vbe around 0.58V. Some old 1N750As put Q2<br>
+Vbe around 0.5V, and some 1N5230BTs around 0.42V. So I used a<br>
+1N5230BT. With R8 at 100 ohms.<br>
+I&#x27;ve had the psu running for about 10 hours with no problems. Every<br>
+couple of hours I subjected it to several on/off cycles from the psu<br>
+that supplies it with 14V and everything is just fine. No more Pico<br>
+11 fuses blowing.<br>
+Thanks again Paul, and now it&#x27;s on with populating and testing the<br>
+main board. With cataract surgery in one weeks time I may not get it<br>
+finished for a while but it&#x27;s well underway.<br>
+Brian VE7JKZ<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, &quot;brian_ve7jkz&quot;  wrote: &gt; &gt; Hi Paul: &gt;<br>
+<div class="quote"><br>
+&gt; It certainly looks like the 5V over-voltage circuit is acting too<br>
+&gt; soon. Testing the D5, R8, Q2 combination alone the current drawn is<br>
+&gt; approx 7mA at 4.9V, 35mA at 5.0v, 60mA at 5.07V, 150mA at 5.1V,<br>
+</div><br>
+300mA<br>
+<div class="quote"><br>
+&gt; at 5.14V and 500mA or so at 5.2V. &gt;<br>
+&gt; So yes, the ov circuit is acting much earlier than it should. I&#x27;ll<br>
+</div><br>
+do<br>
+<div class="quote"><br>
+&gt; some component selection and do another soak test, this time using<br>
+</div><br>
+a<br>
+<div class="quote"><br>
+&gt; 3AG size fast acting 0.5A fuse and see how it goes before putting<br>
+</div><br>
+in<br>
+<div class="quote"><br>
+&gt; another pico type. &gt;<br>
+&gt; Thanks for your very helpful comments. &gt;<br>
+&gt; 73, Brian VE7JKZ &gt;<br>
+ &gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+</div><br>
+<br>
+ wrote: &gt; &gt; &gt; &gt; Hi Brian, &gt; &gt;<br>
+<div class="quote"><br>
+&gt; &gt; Tolerance on the 4.7V zener diode could explain &gt; &gt; your higher than expected Vbe numbers. The main &gt; &gt; thing here is to verify that the 5V OV circuit isn&#x27;t &gt; &gt; conducting appreciable current at about +5.1V but &gt; &gt; is conducting at least 0.5A at +5.5V to maximize &gt; &gt; protection of the expensive and difficult to &gt; &gt; replace DDS modules. Change R8 or D5 if needed &gt; &gt; to make this happen. &gt; &gt;<br>
+&gt; &gt; --<br>
+&gt; &gt; 73,<br>
+&gt; &gt; Paul, N2PK &gt; &gt;<br>
+&gt; &gt; See the N2PK VNA at: &gt; &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="2533.html">&larr; Previous: Re: Part 2 Figure 10, PSU fuse blowing</a><a href="2535.html">Next: T1-6T bridge Assembly &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2527.html">
+                    <div class="message-subject">Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">brian_ve7jkz</span> - Apr 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2528.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2529.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2530.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">brian_ve7jkz</span> - Apr 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2531.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 13, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2532.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2533.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">brian_ve7jkz</span> - Apr 14, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2534.html">
+                    <div class="message-subject">Re: Part 2 Figure 10, PSU fuse blowing</div>
+                    <div class="message-meta">
+                        <span class="author">brian_ve7jkz</span> - Apr 15, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N2PK VNA USB adapter update - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/12/index.html">December</a> <span>/</span> Message #2321
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>N2PK VNA USB adapter update</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Richard Stasiak</div>
+                            <div><strong>Date:</strong> December 23, 2006 at 10:37</div>
+                            <div><strong>Message:</strong> #2321</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hello group;This is a update on my experience with Dave&#x27;s G8KBB&#x27;s usb adapter, software and drivers.  First a little background.  I have a dual/ fast detector vna with a built in bridge and a parallel port connection for the computer.  I built Dave&#x27;s usb adapter in a separate box that plugged into the parallel port on the rear of the vna, thinking that I would be able to easily switch between parallel and usb to be able to be flexible on which computer to use.  ie, a Win98 machine and the parallel port for Paul N2PK dos programs and a WinXP machine and USB connection for Exeter use.  I was not able to do this because of some nuances in Daves USB port assignments and programming of the FX2 chip in the USB adapter. I successfully used the vna for the last couple of months only with the usb adapter.However, Dave recently has completed a rework of his drivers and port assignments and has posted the latest information on his website.<a href="http://uk.geocities.com/g8kbb@.../newfile.htmI" target="_blank" rel="noopener">http://uk.geocities.com/g8kbb@.../newfile.htmI</a> reworked the connections in my usb adapter to Dave&#x27;s latest specs and reverted the wiring in the VNA back to original N2PK specs.  There is one exception to the standard N2PK specification:  I have used pin 13 of the DB25 parallel port to bring a vna 5 volt power on signal (through a 10 kohm resistor) out to usb adapter. Paul N2PK suggested this pin assignment in an email to me.  A paste from this email is copied here: &gt; 1) Has a convention been established for pin connections for the the<br>
+<div class="quote"><br>
+&gt; USB PortB Bit6 VNA Power Detect signal on the db25? As I recall, this line looks for a +5V level from one of the VNA power supplies. Assuming so, any of the unused inputs per my doc at:  could be assigned. I suppose DB25, pin 13 is as good as any for this. It&#x27;s probably a good addition even for parallel port apps. I was hesitant to assign one initially as I didn&#x27;t want to run out of port I/Os. But it now appears that inbound won&#x27;t be a problem and outbound has now been max&#x27;d out. I then installed Dave&#x27;s latest USB FX2 drivers and DLL&#x27;s for Exeter.   I have now completed testing of both parallel port and usb port control of the vna with the latest modifications and everything is ok.  I now have the flexibility that I was trying to achieve. My vna can now be connected to a parallel port or to a usb port with no physical changes other than connecting or disconnecting the usb adapter and selecting which computer to use, based on my needs at the time.  Great work Dave and thanks for your help, Paul.Happy holidays to all.73Rick ve3mm<br>
+</div></div>
+                    <div class="thread-nav"><a href="2320.html">&larr; Previous: Re: Assembly Query</a><a href="2322.html">Next: Re: USB Group buy - update &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

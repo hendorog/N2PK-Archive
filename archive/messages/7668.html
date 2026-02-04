@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Why my noise floor going up for high frequencies? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2013/index.html">2013</a> <span>/</span> <a href="../2013/01/index.html">January</a> <span>/</span> Message #7668
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Why my noise floor going up for high frequencies?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> January 14, 2013 at 10:45</div>
+                            <div><strong>Message:</strong> #7668</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Pavel,<br>
+You then should check the DDS amplitude levels. In Signal Generator mode set both RF and LO DDS to 1MHZ and use a scope. The RF DDS should output about 1v p-p into 50 ohm scope input. Each of the LO DDS shoulders should output about 0.5v p-p into high impedance scope input (assuming the LO DDS is wired to the detectors which present 50 Ohm to the LO DDS, so switch the scope input to high impedance). At 60 Mhz i&#x27;d think the amplitudes should be about twice as lower.<br>
+Regards, Ivan<br>
+ On Jan 14, 2013, at 12:07, &quot;un7lg&quot;  wrote:<br>
+<div class="quote"><br>
+&gt;<br>
+&gt; Thanks Ivan, &gt;<br>
+&gt; I did it as it described and shown on picture in the beginning of the Guide on page 9. &gt; -Harmonic Suppression Mode &gt; -Fundamental &gt; -4 Samples(CDS) &gt;<br>
+&gt; Is that a right place? &gt;<br>
+&gt; I can see &quot;CDS Mode&quot; text at the bottom status bar in myVNA after setup completed. &gt;<br>
+&gt; Calibration was done under Transmission Mode. &gt; All initial setup was done as it set in Annex A-Common Configuration. &gt;<br>
+&gt; I try to find explanation: &gt;<br>
+&gt; Could it be a quality of a Load calibration standard (not finished yet with a shield as per AE1S design)? &gt; Could it be a cable/connector quality? &gt; Does locations of all cables inside the enclosure influence the result? &gt; Could be a noise from power supply or laptop(I tried 2 different laptops with the same result)? &gt;<br>
+&gt; Pavel &gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, Ivan Makarov<br>
+</div><br>
+wrote: &gt;&gt;<br>
+<div class="quote"><br>
+&gt;&gt; Pavel, &gt;&gt;<br>
+&gt;&gt; Turn on CDS 4 samples mode and calibrate/measure again. Search the Quick Start Guide if do not know where to find the setting. &gt;&gt;<br>
+&gt;&gt; Regards, &gt;&gt; Ivan &gt;&gt;<br>
+&gt;&gt; On Jan 14, 2013, at 10:58, &quot;un7lg&quot;<br>
+</div><br>
+wrote: &gt;&gt;<br>
+<div class="quote"><br>
+&gt;&gt;&gt; HI, &gt;&gt;&gt;<br>
+&gt;&gt;&gt; I just first time used my new VNA yesterday. I am a new user of this wonderful device and a new one in a VNA world. &gt;&gt;&gt; NOw, I have to learn how to use it. &gt;&gt;&gt;<br>
+&gt;&gt;&gt; I used open connectors to measure a noise floor and have it going from -120 db to -110 db on 40MHz and than fast to -90 db between 40 and 60 MHz. &gt;&gt;&gt;<br>
+&gt;&gt;&gt; What could be the reason for this? &gt;&gt;&gt; I can see that it should be flat from 0 to 60Mhz. &gt;&gt;&gt;<br>
+&gt;&gt;&gt; Thanks, &gt;&gt;&gt; Pavel VA6AM &gt;&gt;&gt;<br>
+&gt;&gt;&gt;<br>
+&gt;&gt;&gt;<br>
+&gt;&gt;&gt; ------------------------------------ &gt;&gt;&gt;<br>
+&gt;&gt;&gt; Yahoo! Groups Links &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; ------------------------------------ &gt;<br>
+&gt; Yahoo! Groups Links &gt;<br>
+&gt;<br>
+&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7667.html">&larr; Previous: Re: Why my noise floor going up for high frequenci</a><a href="7669.html">Next: Re: Why my noise floor going up for high frequenci &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7665.html">
+                    <div class="message-subject">Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">un7lg</span> - Jan 14, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7666.html">
+                    <div class="message-subject">Re: Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 14, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7667.html">
+                    <div class="message-subject">Re: Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">un7lg</span> - Jan 14, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7668.html">
+                    <div class="message-subject">Re: Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 14, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7669.html">
+                    <div class="message-subject">Re: Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">Miguel Angel</span> - Jan 20, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7670.html">
+                    <div class="message-subject">Re: Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jan 21, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7675.html">
+                    <div class="message-subject">Re: Why my noise floor going up for high frequencies?</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jan 27, 2013
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: xtal measurement - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/07/index.html">July</a> <span>/</span> Message #7520
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: xtal measurement</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Glen</div>
+                            <div><strong>Date:</strong> July 23, 2012 at 06:09</div>
+                            <div><strong>Message:</strong> #7520</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Dave,   Thanks<br>
+for the explanation!  If the reflection measurements do not work out when<br>
+the filter is built, I will redo all the measurements after<br>
+I build a transmission jig.   73&#x27;s   Glen<br>
+K4KV  <br>
+<br>
+ -----Original Message-----From:<br>
+<br>
+N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com]On Behalf Of<br>
+<br>
+david529007Sent: Sunday, July 22, 2012 6:44 AMTo:<br>
+<br>
+N2PK-VNA@yahoogroups.comSubject: [N2PK-VNA] Re: xtal<br>
+<br>
+measurement <br>
+<br>
+ The simulate button takes the computed equivalent circuit values and<br>
+<br>
+generates a simulation of the response that would be obtained by ideal<br>
+<br>
+measurement of that crystal. It then overlays the computed values on the<br>
+<br>
+displayed, measured trace.The refine button is important. The software<br>
+<br>
+uses the measured data points to compute an approximation of the crystal<br>
+<br>
+parameters without interpolation. To get a closer result, click the refine<br>
+<br>
+button.If you do not have a transmission jig, a simple but cruder<br>
+<br>
+approach is to use reflection mode. Just solder a small socket onto the back<br>
+<br>
+of an SMA - keep it short &amp; small to avoid too much in the way of<br>
+<br>
+parasitics then just connect it to the reflection<br>
+<br>
+bridge.Dave--- In N2PK-VNA@yahoogroups.com, &quot;Glen&quot;<br>
+<br>
+ wrote:&gt;&gt; Roderick,&gt; &gt; Thanks<br>
+<br>
+again. In this post to the group, FOLKS it is important that you select<br>
+<br>
+&#x27;Equivalent Circuit&#x27; in the Display section!&gt; &gt; I am not sure<br>
+<br>
+what the Simulate button does. There is also a Refine button. The log file and<br>
+<br>
+autonumber feature are&gt; great for this purpose. I soldered on all 30<br>
+<br>
+xtals and scanned each one. The software computes all the parameters&gt;<br>
+<br>
+you need, then, when you hit Log Scan (or whatever it really says) it puts a<br>
+<br>
+number along with the record.&gt; &gt; I, obviously, recorded that<br>
+<br>
+number on top of each xtal.&gt; &gt; The xtals were very close in Lm<br>
+<br>
+and Cm. They only variance was in Q and frequency. The Q varied by 10%,<br>
+<br>
+and&gt; the frequency was from 9.000040 to 9.000270. Only two out of 30<br>
+<br>
+were &#x27;bad&#x27; with their Q being much lower than&gt; the rest.&gt;<br>
+<br>
+<div class="quote"><br>
+&gt; I think the 13db attenuator switch I added will help when I scan the<br>
+</div><br>
+<br>
+filters themselves.&gt; &gt; 73&#x27;s and thanks again.&gt; &gt;<br>
+<br>
+Glen K4KV&gt; &gt; -----Original Message-----&gt; From: N2PK-VNA@yahoogroups.com<br>
+<br>
+[mailto:N2PK-VNA@yahoogroups.com]On<br>
+<br>
+Behalf Of RW Mail List&gt; Sent: Thursday, July 19, 2012 5:51 PM&gt;<br>
+<br>
+To: N2PK-VNA@yahoogroups.com&gt;<br>
+<br>
+Cc: Glen&gt; Subject: Re: [N2PK-VNA] Re: xtal measurement&gt; &gt;<br>
+<br>
+<div class="quote"><br>
+&gt; &gt; &gt; Hi Glen,&gt; &gt; Itâs been a while since<br>
+</div><br>
+<br>
+I made my crystal filter. In myVNA, make sure you select âEquivalent<br>
+<br>
+Circuitsâ under âDisplay optionsâ. I used reflection mode with two small<br>
+<br>
+sockets on the connector on the bridge to plug in each crystals. I used the<br>
+<br>
+same type of connector that I made my SOL calibration standards with, that<br>
+<br>
+then keeps the calibration plane in the correct position for each crystal. I<br>
+<br>
+saved each crystal parameters in the âLog Fileâ filename.csv and sorted<br>
+<br>
+and printed the crystal parameters in OpenOffice spreadsheet. Tomâs DG8SAQ<br>
+<br>
+VNWA software also has a crystal analyser but Iâve never used it.&gt;<br>
+<br>
+<div class="quote"><br>
+&gt; I then used one of the online filter design calculators to design my<br>
+</div><br>
+<br>
+crystal filter. Youâll find them if you do a âGoogle searchâ. &gt;<br>
+<br>
+<div class="quote"><br>
+&gt; Roderick Wall, vk3yc.&gt; &gt; From: Paul Kiciak &gt;<br>
+</div><br>
+<br>
+Sent: Thursday, July 19, 2012 11:41 PM&gt; To: N2PK-VNA@yahoogroups.com &gt;<br>
+<br>
+Cc: Glen &gt; Subject: Re: [N2PK-VNA] Re: xtal measurement&gt;<br>
+<br>
+<div class="quote"><br>
+&gt; &gt; Hi Glen,&gt; &gt; &gt;My problem is, the scan is<br>
+</div><br>
+<br>
+beautiful, I just do not know what to read.&gt; &gt; What you need<br>
+<br>
+from the crystal measurements to design filters&gt; and the like are the<br>
+<br>
+four generally used parameters: Lm, Rm, Cm,&gt; and Co.&gt; &gt;<br>
+<br>
+Dave&#x27;s myVNA program will provide those parameters.&gt; &gt; You might<br>
+<br>
+also look for QST, QEX, and Communications Quarterly&gt; for articles on<br>
+<br>
+crystal filter design and crystal measurements.&gt; There are several good<br>
+<br>
+articles by W7ZOI, W7AAZ, and others.&gt; &gt; 73,&gt; Paul<br>
+<br>
+N2Pk&gt; &gt; &gt; No virus found in this message.&gt; Checked<br>
+<br>
+by AVG - www.avg.com&gt; Version: 2012.0.1913 / Virus Database: 2437/5141<br>
+<br>
+- Release Date: 07/19/12&gt; &gt; No virus found in this<br>
+<br>
+message.&gt; Checked by AVG - www.avg.com&gt; Version: 2012.0.1913 /<br>
+<br>
+Virus Database: 2437/5141 - Release Date: 07/19/12&gt;</div>
+                    <div class="thread-nav"><a href="7519.html">&larr; Previous: Re: Handheld VNA with touchscreen Graphic display</a><a href="7521.html">Next: Re: xtal measurement &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7499.html">
+                    <div class="message-subject">xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jul 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7500.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7501.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jul 18, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7502.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jul 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7503.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jul 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7504.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Jul 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7505.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jul 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7506.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">RW Mail List</span> - Jul 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7507.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jul 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7508.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Jul 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7509.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7516.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jul 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7520.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jul 23, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7521.html">
+                    <div class="message-subject">Re: xtal measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jul 23, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

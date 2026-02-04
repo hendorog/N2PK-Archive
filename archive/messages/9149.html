@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: A N2PK mod with acceptable performance to 50Hz - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2016/index.html">2016</a> <span>/</span> <a href="../2016/12/index.html">December</a> <span>/</span> Message #9149
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: A N2PK mod with acceptable performance to 50Hz</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> boblarkin02</div>
+                            <div><strong>Date:</strong> December 08, 2016 at 20:49</div>
+                            <div><strong>Message:</strong> #9149</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi to Bill C and Izico -   I just  wanted to jump back in  with data on the 100 uF Chip Caps, as promised.  I ended up with Yageo CC1210MKX5R7BB107 (DK 311-2052-1-ND) which are 1210 packages and about the same height (thickness) as width (2.5 mm).  Thanks Izico for posting the measurements on the Murata part.  What I saw was similar in most but not all respects.  The frequency region just above series resonance was different---more below on that.In summary, they are amazing parts providing a high capacity with a series inductance of around 0.5 nH at 60 MHz.  This low inductance was measured to hold up into the GHz range,  I repeated Izico&#x27;s direct |Z| measurement with the N2PK VNA and was able to get credible results.  But as Izico pointed out, measuring Rs around 0.002 Ohms, or lower, is subject to major error.  So I switched to measuring transmission with the cap shunted across a 50-Ohm line.  This makes the measurement much easier.  The picture, <a href="http://www.proaxis.com/~boblark/DoubleShunt100uF.jpg" target="_blank" rel="noopener">http://www.proaxis.com/~boblark/DoubleShunt100uF.jpg</a> shows the test fixture.  Two parallel caps are shown, but only one of these was in place for the data listed here.  The double caps worked as expected, though. The gif <a href="http://www.proaxis.com/~boblark/SingleShunt100uF2.gif" target="_blank" rel="noopener">http://www.proaxis.com/~boblark/SingleShunt100uF2.gif</a> tells most of the story.  At 50 KHz, we can find the capacity value as 85 uF, with little error from assuming a series inductance of 1 nH.  In simulation, 85 uF produces an insertion loss of 56 dB, as observed.  This cap is series resonant (85 uF and what must actually be 1.2 nH) at 500 kHz.  At that point, the insertion loss is 82.5 dB corresponding to a series  resistance of 0.002 Ohms.  This should be it, a simple model of three series components, 85 uF, R-0.002 Ohms and L=1.2 nH.But, that doesn&#x27;t fit well at 60 MHz.  At that frequency, the only component that has a real effect is the inductance.  The observed 43 dB insertion loss is 6 or 7 dB lower than the above model would predict, but consistent with a series inductance of 0.49 nH.  In fact above a MHz or two, the half nH value is generally consistent with the measured data.  This was true for several different caps.  I do not know how the cap is constructed, but the VNA plot shows, at about 1 MHz, that there is a shift in the insertion loss and phase curves. This and other measurements suggest that there are several parallel resonances in this area that may correspond to unequal internal parallel capacity values.  I have not tried to deduce what the details might be, but internal to the little cap, there would seem to be more than a simple parallel plate parallel structure.I see a hint of this effect in the Murata curves, but not nearly so obvious as the Yageo curves.  This anomaly probably has no importance in using the caps.  It remains a very low impedance throughout the entire region.  But, it is still interesting!A second curve,  <a href="http://www.proaxis.com/~boblark/SingleShunt100uf.gif" target="_blank" rel="noopener">http://www.proaxis.com/~boblark/SingleShunt100uf.gif</a> taken with a HP 8714B VNA, shows the response up into the GHz range.  The cap continues to correspond to a simple 0.5 nH model.  I also did hand measurements down to 20 Hz, assuming that parasitics were not changing the apparent C.  Interestingly, the C value increased at low frequencies, going higher than the marked 100 uF value for 100 Hz or lower.  Capacitor experts must know what this means!  I had no method to accurately determine series resistance at these low frequencies.Bob  W7PUA</div>
+                    <div class="thread-nav"><a href="9148.html">&larr; Previous: Re: N2PK-VNA</a><a href="9150.html">Next: Re: A N2PK mod with acceptable performance to 50Hz &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9101.html">
+                    <div class="message-subject">A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Nov 29, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9102.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [4 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 29, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9103.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [4 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Nov 30, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9104.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 30, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9105.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Nov 30, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9106.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 30, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9107.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 30, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9108.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [4 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Nov 30, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9109.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 01, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9110.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [4 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 01, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9111.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Dec 01, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9112.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Izico Chang</span> - Dec 01, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9113.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Izico Chang</span> - Dec 01, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9114.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9115.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Peter Reilley</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9116.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9117.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Peter Reilley</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9118.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Peter Reilley</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9119.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9120.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9121.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9122.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Izico Chang</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9123.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Izico Chang</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9124.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Peter Reilley</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9125.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Izico Chang</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9126.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Izico Chang</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9127.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Peter Reilley</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9130.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9131.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">ripvanham</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9132.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">left</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9133.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Dr. David Kirkby (Kirkby Microwave Ltd)</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9134.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">ripvanham</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9135.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9136.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9137.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 02, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9138.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">boblarkin02</span> - Dec 03, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9139.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Carver</span> - Dec 03, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9140.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9141.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9142.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [2 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9143.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9144.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz [2 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">izicoc</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9146.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9147.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">arfghans</span> - Dec 04, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9149.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">boblarkin02</span> - Dec 08, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9150.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">boblarkin02</span> - Dec 08, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9151.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">Claudio Girardi</span> - Dec 09, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9152.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Dec 09, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9153.html">
+                    <div class="message-subject">Re: A N2PK mod with acceptable performance to 50Hz</div>
+                    <div class="message-meta">
+                        <span class="author">boblarkin02</span> - Dec 09, 2016
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

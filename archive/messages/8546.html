@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: 2nd detector - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/12/index.html">December</a> <span>/</span> Message #8546
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: 2nd detector</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> jehancocy</div>
+                            <div><strong>Date:</strong> December 05, 2014 at 13:43</div>
+                            <div><strong>Message:</strong> #8546</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thomas, yes, thank you as I was thinking about the reference as well as DUT ports as well.I guess what I don&#x27;t understand is that when I look at the doc, and I&#x27;ll admit that I could be overlooking it, it seems that the 2nd detector is not coupled directly to the reference, at least not internally which is better for flexibility.  So referring to the connection doc on <a href="http://www.makarov.ca/download/vna/v5/Board%20v5%20connection%20diagram.pdf" target="_blank" rel="noopener">http://www.makarov.ca/download/vna/v5/Board%20v5%20connection%20diagram.pdf</a> I just see two detectors coupled back to the system board.Normally I use my VNA as in the following:VNA RF out --&gt; reflection bridge or directional coupler  filter, amp, etc, --------------&gt; VNA detector one inputso if I wanted to couple the second detector to either of these test setups, would I use another directional coupler?  This is hard to explain with ascii drawings:VNA RF out ---- +----&gt; DC/RLB &lt;--- VNA detector one input                          ^              ^                           |               |VNA det one ---+              +----- DUTIgnore the directional arrows as they don&#x27;t apply to signal flow.  Does the software handle or illustrate the setups?</div>
+                    <div class="thread-nav"><a href="8545.html">&larr; Previous: Re: 2nd detector</a><a href="8547.html">Next: 75 Ohm systems &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8544.html">
+                    <div class="message-subject">2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">jehancocy</span> - Dec 05, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8545.html">
+                    <div class="message-subject">Re: 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">Thomas S. Knutsen</span> - Dec 05, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8546.html">
+                    <div class="message-subject">Re: 2nd detector</div>
+                    <div class="message-meta">
+                        <span class="author">jehancocy</span> - Dec 05, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

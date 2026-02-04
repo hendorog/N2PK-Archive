@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNWA + N2PK VNA install on Windows 7 64 bit.... - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/11/index.html">November</a> <span>/</span> Message #6374
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNWA + N2PK VNA install on Windows 7 64 bit....</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> R Wall</div>
+                            <div><strong>Date:</strong> November 25, 2010 at 20:03</div>
+                            <div><strong>Message:</strong> #6374</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob and Brett,   When I built my W3NQN filters I used Bob Henderson 5b4agn P C Boards and<br>
+used Bob’s capacitance values that he has worked out for his boards. I built<br>
+each BPF in their own box and used connectors instead of relays. The board can<br>
+take either.   <a href="http://www.5b4agn.net/" target="_blank" rel="noopener">http://www.5b4agn.net/</a>   I ordered good quality capacitors from Tab Components using Bob’s<br>
+capacitance values:   <a href="http://www.tabmica.co.uk/page7.html" target="_blank" rel="noopener">http://www.tabmica.co.uk/page7.html</a>   The beauty of doing it this way is that you don’t have to find good high<br>
+voltage capacitors and mix them to make up values to resonate the three<br>
+resonators. You only need to tune the inductance by changing the turn spacing on<br>
+the inductors. I did have to take one turn off one of the series tuned resonator<br>
+(L2) for one band. Bob has indicated that over 100 BPFs have been made using his<br>
+boards.<br>
+   Kitsandparts have sets of Toroids and the<br>
+circuits:   <a href="http://www.kitsandparts.com/" target="_blank" rel="noopener">http://www.kitsandparts.com/</a>   To tune the BPF, 1st assembled the two end<br>
+parallel tuned resonators at the ports (L1 and L3). Connect the N2PK VNA via a<br>
+3k3ohm resistor to the 50ohm tap of the tuned circuit and tuned for resonance.<br>
+Then assemble the series tuned resonator (L2) between the two 50ohm taps.<br>
+Shorted the 50ohm taps (short both port connectors with a wire across the relay<br>
+pads) so that each end of the series tuned circuit are now connected together<br>
+via GND. This stops the Parallel Tuned resonators from affecting the<br>
+tuning.  Placed a coupling link through one of the inductors (L2) and<br>
+connect the link to the N2PK VNA and tuned for resonance. Where would I be<br>
+without my N2PK VNA.   Roderick Wall, vk3yc.      <br>
+From: Bob Kellogg<br>
+Sent: Friday, November 26, 2010 12:34 PM To: N2PK-VNA@yahoogroups.com<br>
+Subject: Re: [N2PK-VNA] Re: VNWA + N2PK VNA install on Windows 7 64<br>
+bit....    <br>
+ Please continue this great thread! (perhaps with a different title<br>
+subject)I just resurrected my VNA with the USB port for the purpose<br>
+of designing some QRP versions of W3NQN&#x27;s filters. So, any info will be<br>
+helpful to me!Best Wishes,Bob Kellogg, AE4ICGreensboro,<br>
+NCProlably, not nececelery - Benny HillOn 11/25/2010 8:17 PM, Brett<br>
+Howard wrote: &gt; I was building the filters in accordance with Paul&#x27;s<br>
+ latest plans. Paul is &gt; a really nice guy and quite fun to talk with about<br>
+ how he does these things &gt; but he&#x27;s a very busy man. But essentially he<br>
+ lets you know his plans but a &gt; lot of times you can&#x27;t get the same C<br>
+ values and what not... Also you can&#x27;t &gt; get the same voltage ratings of<br>
+ that which he has. So you have to fudge &gt; things and come up with the<br>
+ right cap values. &gt;&gt; My tuning procedure was as<br>
+ follows: &gt;&gt; I&#x27;d first build the first and last tanks in the filter.<br>
+ I&#x27;d then tune these &gt; by using an MFJ-259B with a loop of wire. I&#x27;d run a<br>
+ single turn through the &gt; L in the first tank and then tune it for<br>
+ resonance at the intended frequency &gt; - a fudge factor. Ed mentions these<br>
+ fudge factors in his design. For &gt; example the one i remember still off<br>
+ the top of my head is that you tune for &gt; 7.04Mhz for 40 meters rather<br>
+ than 7.15Mhz... I&#x27;d then repeat this process &gt; to resonate the last<br>
+ tank. &gt;&gt; then I&#x27;d insert the middle tank and get close on some of<br>
+ the filters you &gt; have to put in a vari-cap and tune for a 3 peak RL. Then<br>
+ you pull the &gt; vari-cap off and measure it and build a series parallel<br>
+ combination of caps &gt; to get that value. You of course need to ensure that<br>
+ you have enough &gt; voltage rating for the filter when building this cap as<br>
+ its carrying lots of &gt; RF current. Anyway I&#x27;d then install this capacitor<br>
+ in place and I&#x27;d be &gt; close. I&#x27;d then install the top cover to account for<br>
+ lid effects and I&#x27;d &gt; adjust the turns on the middle inductor in order to<br>
+ maximize RL for the &gt; intended band. Once this was done if it was one of<br>
+ the Cauer designs I&#x27;d go &gt; to an IL plot and tune the notches. I will<br>
+ state that using the MFJ-259B to &gt; resonate the middle tanks before you<br>
+ installed them would help to save time &gt; by getting them close before you<br>
+ were trying to tune the whole system. &gt;&gt; I&#x27;m glossing over a lot<br>
+ and talking in assumption that people here are &gt; fairly familiar with the<br>
+ W3NQN designs. If I&#x27;m being overly vague let me &gt; know and I can help to<br>
+ clarify and answer questions. &gt;&gt; ~Brett (N7MG)&gt;&gt; On<br>
+ Wed, Nov 24, 2010 at 11:02 PM, Paul Kiciak<br>
+wrote: &gt;&gt;&gt;&gt;&gt;&gt;&gt; Hi<br>
+ Brett, &gt;&gt;&gt;&gt; No I just used a RL measurement... Then used the<br>
+ IL measurement to make &gt;&gt; sure that any notches were in proper<br>
+ locations and do a final verification. &gt;&gt;&gt;&gt;&gt;&gt;<br>
+ Please elaborate on your filter tuning procedure using<br>
+RL. &gt;&gt;&gt;&gt; Mainly I&#x27;m wondering if you tuned to a &#x27;template&#x27; RL<br>
+ generated from some &gt;&gt; filter design/simulation program or if, instead,<br>
+ you simply tuned for &gt;&gt; best RL over the filter<br>
+ passband. &gt;&gt;&gt;&gt; 73,&gt;&gt; Paul<br>
+ N2PK &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;<br>
+<br>
+No virus found in this<br>
+message.Checked by AVG - www.avg.comVersion: 10.0.1170 / Virus<br>
+Database: 426/3278 - Release Date:<br>
+11/25/10</div>
+                    <div class="thread-nav"><a href="6373.html">&larr; Previous: Re: VNWA + N2PK VNA install on Windows 7 64 bit...</a><a href="6375.html">Next: Commissioning Issues &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6260.html">
+                    <div class="message-subject">Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6261.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6262.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6263.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6264.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6265.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6266.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6267.html">
+                    <div class="message-subject">Here&#x27;s my problem</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6268.html">
+                    <div class="message-subject">Re: Here&#x27;s my problem</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6270.html">
+                    <div class="message-subject">Re: Here&#x27;s my problem</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6274.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6275.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6276.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6277.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6278.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6279.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6280.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6281.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6282.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6283.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6284.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6286.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">mstangelo@comcast.net</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6287.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6288.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6289.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6290.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">mstangelo@comcast.net</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6291.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6292.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6293.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6294.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6295.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6296.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6297.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">mstangelo@comcast.net</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6299.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6300.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6301.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6302.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6303.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">chinaspp2000</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6304.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Maxwell</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6305.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 09, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6307.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6308.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Miroslav Ivan</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6309.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6310.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6311.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Miroslav Ivan</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6312.html">
+                    <div class="message-subject">Re: Here&#x27;s my problem</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6313.html">
+                    <div class="message-subject">Re: Here&#x27;s my problem</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Nov 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6316.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6321.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6322.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6323.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6324.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6327.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6329.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6330.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6331.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Charlie Mazoch</span> - Nov 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6332.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Nov 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6333.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">bownes</span> - Nov 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6334.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Nov 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6335.html">
+                    <div class="message-subject">N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6336.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Nov 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6338.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Nov 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6339.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6340.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Nov 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6341.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6342.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6343.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6344.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6345.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6346.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6347.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6348.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">大辟 难</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6349.html">
+                    <div class="message-subject">Re: Hi~This is my N2PK VNA~</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6351.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6352.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Nov 22, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6353.html">
+                    <div class="message-subject">Re: N2PK VNA with WB6DHW board</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 22, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6354.html">
+                    <div class="message-subject">VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 22, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6355.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Nov 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6356.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">bownes</span> - Nov 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6357.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6358.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 23, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6359.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6361.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6362.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6363.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6364.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6365.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6366.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6367.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6368.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6369.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6370.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6371.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6372.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6373.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Kellogg</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6374.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Nov 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6378.html">
+                    <div class="message-subject">Re: VNWA + N2PK VNA install on Windows 7 64 bit....</div>
+                    <div class="message-meta">
+                        <span class="author">Dubovsky, George</span> - Nov 29, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

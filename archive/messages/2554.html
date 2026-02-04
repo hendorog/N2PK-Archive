@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: DDS Synchonization - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/05/index.html">May</a> <span>/</span> Message #2554
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: DDS Synchonization</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> hb9aqh</div>
+                            <div><strong>Date:</strong> May 06, 2007 at 16:12</div>
+                            <div><strong>Message:</strong> #2554</div>
+                        </div>
+                    </div>
+                    <div class="message-body">--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote:<br>
+<div class="quote"><br>
+&gt; &gt; Hi Carlo, &gt;<br>
+&gt; &gt; What is the reason for synchronizing the two DDS? &gt; &gt; &gt; &gt; Referring to eq.1 in the n2pk_vna_pt- &gt; &gt; &gt; &gt; 1_ver_verC.pdf Paul states that: &gt; &gt; &quot;The absolute phase values for öRF and öLO are arbitrary &gt; &gt; since the reference for time is not specified.&quot; &gt; &gt; And: &gt; &gt; &quot;Note also that, in this configuration, absolute relative &gt; &gt; phase between the RF and LO DDSs is not at all important. &gt; &gt; Only the ability to precisely phase shift one DDS is critical to &gt; &gt; accuracy.&quot; &gt; &gt; &gt;<br>
+&gt; My VNA converts the RF input signal down to a DC voltage that<br>
+</div><br>
+ depends<br>
+<div class="quote"><br>
+&gt; on the magnitude of the detector RF input signal and the relative &gt; phase of the RF input with respect to the LO input. All of this &gt; requires that the RF and LO signals are at the same frequency and &gt; can be repeatably set to the same relative phase. To do this, the &gt; two DDSs must be synchronized. &gt;<br>
+&gt; The calibration methods establish absolute phase for impedance in &gt; reflection and the phase of gain or loss in transmission. &gt;<br>
+&gt; The first quote above was ONLY intended to convey the lack of a &gt; time reference, and NOT that PHI(RF) and PHI(LO) can vary DURING &gt; the measurement which is what would occur if the DDSs were not &gt; synchronized for each program to the same frequency. &gt;<br>
+&gt; The context for the second quote is different and doesn&#x27;t refer &gt; equation 1 as does the first quote. The second quote refers to &gt; what I call &quot;sequential quadrature&quot;. In &quot;sequential quadrature&quot;, &gt; the LO DDS is first programmed to &quot;0 degrees&quot; and then to &quot;90<br>
+</div><br>
+ degrees&quot;<br>
+<div class="quote"><br>
+&gt; with data readings collected at each of these two LO DDS phases. &gt;<br>
+&gt; This change in phase by 90 degrees in ONE PATH is MUCH more accurate &gt; than could ever be achieved by trying to maintain a 90 degree phase &gt; difference over a wide frequency range between TWO paths, which is &gt; done in some other VNAs. &gt;<br>
+&gt; While sequential quadrature is slower in terms of data collection, &gt; it is, in large measure, what accounts for the very good accuracy &gt; of the N2PK VNA when compared to commercial VNAs. Keeping the<br>
+</div><br>
+ detector(s)<br>
+<div class="quote"><br>
+&gt; linear, which includes the method for accounting for offset, over<br>
+</div><br>
+ the<br>
+<div class="quote"><br>
+&gt; specified range of input signals is also significant to accuracy. I<br>
+</div><br>
+ spent<br>
+<div class="quote"><br>
+&gt; a lot of design time on detector linearity and offset stability. &gt;<br>
+&gt; &gt; Therefore the absolute phase difference between the &gt; &gt; two signals will vary with frequency. &gt;<br>
+&gt; That&#x27;s right, but the calibration is done at each test frequency so &gt; these phase changes are accounted for. &gt;<br>
+&gt; If interpolation is used, the frequency steps must be small enough &gt; so that the phase changes are approximated linearly dependent on the &gt; two calibration frequencies that bound the test frequency. More &gt; sophisticated interpolation algorithms can even account for limited &gt; curvatures of phase vs frequency around the two bounding calibration &gt; frequencies as well, which permits greater frequency steps. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+</div><br>
+<br>
+Hi Paul,<br>
+many thanks for your quick reply. Now I think to understand it!<br>
+73, Carlo HB9AQH</div>
+                    <div class="thread-nav"><a href="2553.html">&larr; Previous: Re: N2PK vector network analyzer - for sale</a><a href="2555.html">Next: Re: need a pcb for vna &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2549.html">
+                    <div class="message-subject">DDS Synchonization</div>
+                    <div class="message-meta">
+                        <span class="author">hb9aqh</span> - May 06, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2550.html">
+                    <div class="message-subject">Re: DDS Synchonization</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2554.html">
+                    <div class="message-subject">Re: DDS Synchonization</div>
+                    <div class="message-meta">
+                        <span class="author">hb9aqh</span> - May 06, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA 50 kHz Lower Frequency Limit - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/12/index.html">December</a> <span>/</span> Message #4282
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA 50 kHz Lower Frequency Limit</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Bob Hagenbach</div>
+                            <div><strong>Date:</strong> December 01, 2008 at 11:29</div>
+                            <div><strong>Message:</strong> #4282</div>
+                        </div>
+                    </div>
+                    <div class="message-body">&quot;The data was measured unterminated from the bridge DUT port.<br>
+This would include the RF DDS, transformer, filter, my SMA RF switch and the T1-6T bridge.&quot;I would not be surprised if the SMA RF switch is causing a problem. It would be interesting to look at the distortion at the output of the transformer first. If the SMA RF switch is not causing distortion problems then the culprit is the transformer.My use would be to measure audio cables and amplifiers for frequency response from 1 KHz to 20 MHz. This application does not require a large signal going into the cable or audio devise. So reducing the output level so the transformer does not saturate would be OK. Does anyone else have the ability to look at the sine wave output of the transformer with a scope and maybe a THD meter or spectrum analyzer with different amplitude signals going<br>
+into the transformer? This will show the maximum level at different frequencies that a transformer can handle and still give a sine wave out.Bob HagenbachLargo, Fl --- On Mon, 12/1/08, Mike Collins  wrote:From: Mike Collins Subject: [N2PK-VNA] Re: VNA 50 kHz Lower Frequency LimitTo: N2PK-VNA@yahoogroups.comDate: Monday, December 1, 2008, 9:42 AM<br>
+<br>
+<div class="quote"><br>
+ &gt; 1. Are you measuring distortion at the bridge output or &gt;<br>
+</div><br>
+<br>
+DUT port? &gt;<br>
+<div class="quote"><br>
+&gt; 2. Is there a 50 ohm termination either internal or external &gt;<br>
+</div><br>
+<br>
+to the HP audio analyzer? &gt;<br>
+<div class="quote"><br>
+&gt; 3. Does this include the distortion from the RF DDS &gt;<br>
+</div><br>
+<br>
+transformer or did you drive the T1-6T bridge from &gt;<br>
+<br>
+a low distortion 1 Vpp sine wave source capable of &gt;<br>
+<br>
+driving 50 ohms? &gt;<br>
+<div class="quote"><br>
+&gt; If your data includes the RF DDS distortion, then it would be &gt; interesting to see your data for the RF DDS only when terminated &gt; in 50 ohms.<br>
+</div><br>
+Good points Paul,<br>
+The data was measured unterminated from the bridge DUT port.<br>
+This would include the RF DDS, transformer, filter, my SMA RF switch and the T1-6T bridge.<br>
+Not sure I want to tear into my VNA to get on the RF DDS output(s) and probably need something to convert the current outputs/impedance transformation.<br>
+I&#x27;ll leave that for some other time.<br>
+Repeating the measurements on the VNA RF DDS output (including VNA onboard transformer, filter and my SMA RF switch) and terminated into 50 ohms: freq<br>
+<br>
+%distortion 100k<br>
+ .06% 90k<br>
+<br>
+.06% 80k<br>
+<br>
+.06% 70k<br>
+<br>
+.07% 60k<br>
+<br>
+.09% 50k<br>
+<br>
+.16% 40k<br>
+<br>
+.37% 30k<br>
+ 1.08% 20k<br>
+ 3.89% 10k<br>
+20.53%<br>
+Adding the T1-6T bridge back in and leaving the 50 ohm termination on the DUT port: freq<br>
+<br>
+%distortion 100k<br>
+ .07% 90k<br>
+<br>
+.07% 80k<br>
+<br>
+.08% 70k<br>
+<br>
+.09% 60k<br>
+<br>
+.14% 50k<br>
+<br>
+.27% 40k<br>
+<br>
+.65% 30k<br>
+ 1.77% 20k<br>
+ 5.67% 10k<br>
+22.14%<br>
+73,<br>
+Mike Collins<br>
+ KF4BQ</div>
+                    <div class="thread-nav"><a href="4281.html">&larr; Previous: Re: VNA 50 kHz Lower Frequency Limit</a><a href="4283.html">Next: How to measure Balun&#x27;s and un-un transformers &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4170.html">
+                    <div class="message-subject">VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4251.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4252.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4253.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4254.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4255.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4257.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4258.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Nov 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4267.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4268.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4269.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4270.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4271.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4273.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4275.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4276.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Mike Collins</span> - Nov 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4277.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Dec 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4278.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4279.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4280.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Mike Collins</span> - Dec 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4281.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4282.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Dec 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4309.html">
+                    <div class="message-subject">Re: VNA 50 kHz Lower Frequency Limit</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 08, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

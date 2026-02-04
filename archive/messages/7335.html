@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: An Easy Casing for the N2PK RF I-V single channel Testhead - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/03/index.html">March</a> <span>/</span> Message #7335
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: An Easy Casing for the N2PK RF I-V single channel Testhead</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Brett Howard</div>
+                            <div><strong>Date:</strong> March 31, 2012 at 04:23</div>
+                            <div><strong>Message:</strong> #7335</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Shoot I just noticed that this design takes in 12VDC as well...  Guess that complicates the cable I&#x27;ll need to make a little more.  Perhaps I&#x27;ll make a cable that is captured and permanently affixed to the test head that has 2 APP connections on it.  One that is swapped so that it will only plug into the VNA GPIO port and then one that is put together in a standard fashion and can plug into my DC supply.  I&#x27;ve also got some LI-PO batteries with APP connectors on them for use with portable transceivers that I could take with me if I was going to need to use the VNA with the RF-IV head in a place where APP DC supplies wouldn&#x27;t be present...<br>
+Again any thoughts that will send me down a better path are always VERY welcomed.Thanks~Brett (N7MG) On Sat, Mar 31, 2012 at 3:18 AM, Brett Howard  wrote:<br>
+Well I&#x27;m about to attempt the build of the RF-IV test head. I&#x27;ve gotten some good use out of the N2PK VNA as it stands with the T1-6T test head and I&#x27;d like to take some measurements of some Balun&#x27;s choking impedance.  (Not sure how to take this measurement yet but I think that having the RF-IV test head will be helpful).  It looks like things can be done without it by looking at this:<br>
+ <a href="http://www.bnk.com/w0qe/Measuring_High_Z_with_VNA.htmlBut" target="_blank" rel="noopener">http://www.bnk.com/w0qe/Measuring_High_Z_with_VNA.htmlBut</a> I&#x27;ve already bought the RF-IV head PCB from Ivan so its only right that i build the thing up...<br>
+ I&#x27;ve ordered the Hammond enclosure recommended by OZ7OU and I plan on using the Emerson connector mentioned earlier in this thread:<a href="http://search.digikey.com/scripts/DkSearch/dksus.dll?WT.z_header=search_go&amp;lang=en&amp;site=us&amp;keywords=J998-ND&amp;x=0&amp;y=0" target="_blank" rel="noopener">http://search.digikey.com/scripts/DkSearch/dksus.dll?WT.z_header=search_go&amp;lang=en&amp;site=us&amp;keywords=J998-ND&amp;x=0&amp;y=0</a><br>
+ these are longer than needed but it&#x27;ll give me plenty of room to set things off in the middle of the box...Anyway I noticed that OZ7OU added shields over the transformers in his build...  How necessary is that?  I&#x27;ve seen that Paul recommends a shorted turn around the core and Ivan&#x27;s board has nice grounded pads on the board to help facilitate doing that quite easily.  I&#x27;m hoping that will be enough...  Especially considering that Ivan&#x27;s board places these two transformers a decent distance apart (hrm...  Now that I think about it at these frequencies they&#x27;re really not that far apart)...<br>
+ Anyway when I designed my VNA I had planned for allowing it to be powered via USB or via an external DC supply.  To support the possibility of doing an external DC supply I have a bulkhead APP connector in the box.  However since USB powering provides the full dynamic range I&#x27;ve never spent the time to hook wires to that APP connector.  My plan now is to use that APP connector as the GPIO to switch the RF-IV head.  Anyone have any other thoughts or issues this may cause?  I do plan on reversing the APP so that standard DC leads won&#x27;t mate with it.  The cable i make and keep in my VNA case will be the only cable that will mate with it.<br>
+ Finally I fitted the front of my VNA with high quality bulk head BNC connectors.  It makes it nice to have the T1-6T test head fit on directly and quickly but this test head isn&#x27;t setup to allow for clean alignment.  I plan on making some as short as possible LMR240 pigtails with BNC-M on one end and RA SMA on the other.  Then I can simply set the VNA on the desk with the RF-IV test head in front of it and the two pigtails should just barely reach.  Finally I&#x27;ll probably need to come up with a way to get from SMA to clip leads for measuring balun&#x27;s.  Also once I&#x27;ve got clip leads I&#x27;m not sure what I&#x27;ll want to do for calibration standards...<br>
+ Any thoughts or help on improving success with the RF-IV build and/or measuring choking impedance as well as other information about Balun&#x27;s would be greatly appreciated.  The main end goal is to build and learn more about Balun&#x27;s and to have the equipment to test them in the future.<br>
+ Thanks all~BrettOn Sun, Mar 13, 2011 at 8:26 AM, Kurt Poulsen  wrote:<br>
+<br>
+ <br>
+<br>
+ Hi PaulThank you for the input, it requires a but study of the latest version of the VNWA and my USB interface which is a commercial version I bought from ??? in Rumania or Hungary or somewhere down there (long time ago and I need to find the documentation). However it uses the same chip as G8KBB and WB6DHW.<br>
+ Best 73 de Kurt <br>
+ Fra: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] På vegne af Paul Kiciak<br>
+ Sendt: 12. marts 2011 07:49Til: N2PK-VNA@yahoogroups.comCc: Kurt PoulsenEmne: Re: SV: [N2PK-VNA] An Easy Casing for the N2PK RF I-V single channel Testhead<br>
+    Hi Kurt, <br>
+ Well, I use USB but the simulates the LPT1 so I suppose you mean the new version with embedded USB<br>
+ I think the USB adapter that you are using has the pin availablefor the 2nd control function but I&#x27;m not sure. I am assuming you are using one of the two Dave&#x27;s (G8KBB and WB6DHW)<br>
+<br>
+USB PCBs and converting that to a DB25 so that your VNA can use either USB or PAR ports - yes? If that is so, then I think the problem is getting a pin assigned in theDB25 that could be used with the USB adapter attached but not cause<br>
+ problems when the PAR port is connected instead other than, of course,that the 2nd control function wouldn&#x27;t function with PAR.I have never looked at that problem to see if there is a solution.<br>
+ 73,Paul N2PK</div>
+                    <div class="thread-nav"><a href="7334.html">&larr; Previous: An Easy Casing for the N2PK RF I-V single channel </a><a href="7336.html">Next: Re: An Easy Casing for the N2PK RF I-V single chan &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6595.html">
+                    <div class="message-subject">An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt</span> - Mar 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6596.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6598.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6599.html">
+                    <div class="message-subject">SV: [N2PK-VNA] An Easy Casing for the N2PK RF I-V single channel Tes</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6600.html">
+                    <div class="message-subject">SV: [N2PK-VNA] An Easy Casing for the N2PK RF I-V single channel Tes</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6601.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] An Easy Casing for the N2PK RF I-V single channel</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6602.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] An Easy Casing for the N2PK RF I-V single channel</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Mar 13, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7334.html">
+                    <div class="message-subject">An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7335.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7336.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7337.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7338.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7339.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7340.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7341.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7342.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7343.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7344.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7345.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7346.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7347.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Mar 31, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7349.html">
+                    <div class="message-subject">Re: An Easy Casing for the N2PK RF I-V single channel Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">u4gh</span> - Apr 01, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

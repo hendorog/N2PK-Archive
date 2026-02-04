@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: First steep with my VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/02/index.html">February</a> <span>/</span> Message #6510
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: First steep with my VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> February 05, 2011 at 12:44</div>
+                            <div><strong>Message:</strong> #6510</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Franck, N2PK VNA converts input frequency down to DC, and the system DC errors build<br>
+up, such as DC offset drift of the frequency mixer and buffer amplifiers.<br>
+CDS is a sampling techniques that zeroizes these errors. The price you pay<br>
+is increase in sweep time, as at each frequency point the signal is sampled<br>
+twice.<br>
+To understand what LLC is you can read this nice brief overview from AE1S:<br>
+<a href="http://blog.kotarak.net/2009/12/n2pk-vna-llc-calibration-standard.html" target="_blank" rel="noopener">http://blog.kotarak.net/2009/12/n2pk-vna-llc-calibration-standard.html</a><br>
+Not sure what you question was in regards to &quot;Skip ISO&quot;. In general, that<br>
+means skipping the Isolation calibration step during transmission<br>
+calibration with the RF DDS and Detector Input disconnected. If you do not<br>
+need to measure your device under test loss down to very low levels, you can<br>
+skip Isolation calibration step to save time.<br>
+And try connecting your 10.7 MHz<br>
+filter to the VNA via 10dB attenuators and<br>
+see if this helps.<br>
+Regards, Ivan VE3iVM<br>
+ ----- Original Message -----<br>
+From: &quot;hecker_e&quot;  To:  Sent: Saturday, February 05, 2011 1:50 PM Subject: [N2PK-VNA] Re: First steep with my VNA<br>
+<div class="quote"><br>
+ &gt; Bonjour Franck &gt; &gt; 1)CDS is an abbreviation for &quot;correlated double sampling&quot;, it eliminates<br>
+&gt; detector drift issues (you may search in this reflector to learn more) &gt; just switch it on and don`t care at the moment of your current knowledge<br>
+&gt; of VNAs &gt; &gt; 2) LLC is &quot;low loss capacitor calibration&quot; and assumes you know the Q-data<br>
+&gt; of such a high quality capacitor &gt; you don`t need this at the beginning, just skip any of these calibrations<br>
+&gt; and use normal ones until you are more familiar with a VNA &gt; &gt; Salus, Eric &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;franck&quot;  wrote: &gt;&gt; &gt;&gt; &gt;&gt; Hi alls, &gt;&gt; &gt;&gt; My VNA is finish and installed , ubs drivers ok, alls power supply are &gt;&gt; ok. &gt;&gt; &gt;&gt; Software is myvna0.55. &gt;&gt; &gt;&gt; I have some problems , please can you help me? &gt;&gt; &gt;&gt; 1&gt; what is CDS mode ? &gt;&gt; &gt;&gt; 2&gt; when I calibrate, I ve LLC data not valide, what is LLC? can you tell &gt;&gt; me if my calib is correct: &gt;&gt; &gt;&gt; Data summary cal  &gt;&gt; &gt;&gt; 3&gt; in the doc page 10, CDS skip ISO steep, I have never seen this &gt;&gt; dialogue box ??? &gt;&gt; &gt;&gt; 4&gt; After calib, I try to mesured a 10.7 Mhz filter + - 3 mhz bandwide, I &gt;&gt; ve connected it directly my filter to the RF OUT and DET1, but &gt;&gt; impossible to have correcte mesure. &gt;&gt; &gt;&gt; Sorry, for alls questions, but I am a newby in VNA word, and the langage &gt;&gt; is an other difficulty. &gt;&gt; &gt;&gt; Best 73 Franck F1SSF &gt;&gt; &gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="6509.html">&larr; Previous: Re: First steep with my VNA</a><a href="6511.html">Next: Re: First steep with my VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6508.html">
+                    <div class="message-subject">First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">franck</span> - Feb 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6509.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Feb 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6510.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6511.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6512.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6513.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 06, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6514.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 06, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6515.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 06, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6516.html">
+                    <div class="message-subject">Re: First steep with my VNA [2 Attachments]</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 06, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6517.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 07, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6518.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 07, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6519.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 07, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6520.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6521.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 08, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6522.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 08, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6527.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">F1SSF_Franck</span> - Feb 09, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6528.html">
+                    <div class="message-subject">Re: First steep with my VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 10, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6535.html">
+                    <div class="message-subject">Looking for a source for ATC 100B capacitors for LLC calibration sta</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6536.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Wilson Caselli</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6537.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6538.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6539.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6540.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6541.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6542.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6543.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6544.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6545.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6546.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6547.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6548.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6549.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6550.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Jarmo</span> - Feb 16, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6551.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6552.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6553.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6554.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6555.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6556.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6557.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Maxwell</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6558.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6559.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6560.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">kevcav</span> - Feb 17, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6561.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Feb 18, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6562.html">
+                    <div class="message-subject">Re: Looking for a source for ATC 100B capacitors for LLC calibration</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Feb 18, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

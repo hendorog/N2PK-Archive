@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: T1-6T bridge hack - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/11/index.html">November</a> <span>/</span> Message #2196
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: T1-6T bridge hack</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> November 06, 2006 at 23:45</div>
+                            <div><strong>Message:</strong> #2196</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Sam,<br>
+please take a look at the test setup diagram , hopefully it will answer some of your questions.<br>
+<a href="http://www.makarov.ca/vna_bridge_hack.htm" target="_blank" rel="noopener">http://www.makarov.ca/vna_bridge_hack.htm</a><br>
+ As a comment to the diagram, the DC voltage readings were taken from the log detectors outputs A and B, then a simple math (substruction) was done by the scope and displayed on the screen. A little spreadsheet on the PC completed the job by dividing the resultant value by the detector slope figure ( 50mV/dB in this case ).<br>
+The detector used was ADI 8364 chip based which had 2 matched channels on a single chip with<br>
+65dB or something of the dynamic range each. The chip could do the difference A-B right on the die, but I let the scope to do the math.<br>
+I &#x27;ve updated the charts on my web page and verified the results by bypassing the log detector and feeding 2 RF signals to the scope&#x27;s A and B channels. The RMS voltage was measured for different combinations of open/short/load at several spot frequencies and the manual calculation then done that confirmed the chart validity. In particular, the 5MHz spot was checked and 46.+ dB of directivity confirmed. The RMS values in V<br>
+were as follows<br>
+Condition<br>
+<br>
+ Reference channel<br>
+<br>
+ Bridge channel ------------------------------------------------- Open<br>
+<br>
+0.449<br>
+<br>
+ 0.108 Load<br>
+<br>
+ 0.439<br>
+<br>
+ 0.000347<br>
+If it is still better than commercial bridge, it is probably time to buy the rights to manufacture T1-6Ts ;o)<br>
+I also had a chance to run Open/Short comparison for the balun-ed bridge and found little difference in 5 to 160MHz range ( less then 1dB). Will post the chart later.<br>
+Of a greater concern is your #2. How that one can be tested?<br>
+Regards, Ivan VE3iVM<br>
+ ----- Original Message ----- From: &quot;Sam Wetterlin&quot;  To:  Sent: Monday, November 06, 2006 11:35 AM Subject: [N2PK-VNA] Re: T1-6T bridge hack<br>
+<div class="quote"><br>
+ &gt; Ivan &gt; &gt; Nice article.<br>
+</div><br>
+I have a couple questions and thoughts: &gt; &gt; 1.<br>
+Is your directivity graph scale accurate as an absolute measure, &gt; or just relative (i.e. comparing the two lines)?<br>
+It seems odd that at &gt; low MHz frequencies both designs beat the directivity of commercial &gt; directional couplers, which are tested right at their leads without &gt; any external traces/components/solder blobs, etc.<br>
+In fact they both &gt; have appear to have better specs than most 50-ohm loads, and errors in &gt; the &quot;50-ohm&quot; DUT impedance has a direct impact on directivity. &gt; &gt; 2. The ultimate directivity of the bridge depends on how it functions &gt; with the load presented by the VNA.<br>
+I believe the flux-coupled &gt; transformer&#x27;s directivity is largely immune to minor load variations, &gt; but the transmission line transformer&#x27;s directivity is sensitive to &gt; load.<br>
+Since the load is another transformer (with typical return loss &gt; below 30), this could have a significant effect on the ultimate &gt; directivity. &gt; &gt; 3. The other critical measurement is the match between open and load &gt; response.<br>
+Since the transformer essentially subtracts the voltages at &gt; two voltage dividers, one with a 50 ohm bottom leg and the other with &gt; the DUT, a lot of issues with source and load impedance get masked &gt; when the DUT is exactly 50 ohms.<br>
+The acid test is whether the open &gt; and load reflections match (at least in magnitude).<br>
+This may not be &gt; much of an issue below 60MHz, but can become a killer at higher &gt; frequencies.<br>
+In essence, this test measures whether the bridge &gt; presents a 50 ohm impedance to the DUT--Maybe your equipment can &gt; directly measure that impedance. &gt; &gt; I have tested similar bridges with actual baluns, which generally work &gt; well across a broad frequency range but without being spectacular at &gt; the lower end.<br>
+Maybe it turns out that the T1-6T is actually a better &gt; balun than the official baluns.<br>
+You mentioned that the T1-6T, unlike &gt; actual baluns, has a center tap.<br>
+Curiously, the specs on transformers &gt; seem to improve when they have a center tap (even if you don&#x27;t use &gt; it), so maybe the same is true when they are used as baluns. &gt; &gt; Sam Wetterlin &gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt; &gt; &gt; Hello all, &gt; &gt; &gt; &gt; I&#x27;ve just posted an article about how to get yourself extra &gt; 2db/minute of &gt; &gt; the bridge directivity. &gt; &gt; &gt; &gt; <a href="http://www.makarov.ca/vna_bridge_hack.htm" target="_blank" rel="noopener">http://www.makarov.ca/vna_bridge_hack.htm</a> &gt; &gt; &gt; &gt; Regards, &gt; &gt; Ivan &gt; &gt; VE3iVM &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="2195.html">&larr; Previous: Re: T1-6T bridge hack</a><a href="2197.html">Next: Re: T1-6T bridge hack &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2184.html">
+                    <div class="message-subject">T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2188.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2189.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2190.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2191.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2192.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2193.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2194.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2195.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2196.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2197.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2198.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2199.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2200.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2205.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2207.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2208.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2209.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2210.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 14, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2213.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">w1kilofoxtrot</span> - Nov 15, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

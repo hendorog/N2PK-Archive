@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: How to measure attenuation of choke on coax - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/06/index.html">June</a> <span>/</span> Message #4837
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: How to measure attenuation of choke on coax</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Wes Stewart</div>
+                            <div><strong>Date:</strong> June 08, 2009 at 14:32</div>
+                            <div><strong>Message:</strong> #4837</div>
+                        </div>
+                    </div>
+                    <div class="message-body">If I may add a few cents.<br>
+Measurements such as this seldom, if ever, represent the real world, i.e. the source and load Z that the device will see.<br>
+But they do provide a &quot;figure of merit&quot; and a means to compare devices.<br>
+For highly dissipative ferrite chokes where the Z is predominatively real, the comparison is more valuable.<br>
+When I was still employed, at one point in my career I did a lot of measurements on feed-through filters and capacitors.<br>
+There were Mil-specs for doing this and they always specified a 50-ohm environment, although the filters were typically used in power filtering applications where neither the source or load Z&#x27;s were known.<br>
+Often the specs were further meaningless in that the circuit designers of something like an X-band radar would specify that the attenuation of a DC feed-thru filter at 10 GHz had to be so many dB, simply because 10 GHz was running around in his system.<br>
+Another pitfall is the belt and suspenders approach where the thinking is, if some&#x27;s good, more&#x27;s better, and filters are cascaded, without considering that one reactive device becomes the source Z for the other and vice-versa.<br>
+Again, if the Z is predominately resistive then the attenuation can be additive, but if they are highly reactive, as Paul points out, analysis is in order.<br>
+Wes<br>
+N7WS<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Jack, &gt; &gt; &gt; The purpose of<br>
+the common mode choke is to reduce the amount of noise &gt; &gt; that rides over<br>
+the coax shield and is coupled into the antenna. &gt; &gt; That may be some people&#x27;s purpose but generally what I see that people &gt; are interested in reducing the common mode currents on the feedline &gt; that may distort the antenna&#x27;s radiation pattern and also to keep those &gt; RF currents out of the station equipment and avoid RF burns, feedback, &gt; and other undesirable effects. &gt; &gt;<br>
+<div class="quote"><br>
+&gt;...I measure loss as well as Z in the set up. &gt; &gt;<br>
+</div><br>
+From your description, it sounds like you measure loss with some &gt; relatively &gt; low driving and load impedances like 50 ohms or so. &gt; &gt; The problem is that a real antenna system may not have has such low &gt; impedances &gt; for its common mode currents. Sometimes the impedances behind common &gt; mode currents in an antenna feedline where a choke might be placed can be &gt; thousands of ohms. &gt; &gt; So, without similar impedances in the end-use application and the test &gt; system, loss measurements serve little purpose and the measured complex &gt; impedance and a modeling program is then the more useful approach. &gt; &gt; -- &gt; 73, &gt; Paul, N2PK &gt; &gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;</div>
+                    <div class="thread-nav"><a href="4836.html">&larr; Previous: Re: How to test Input/Output impedance of crystal </a><a href="4838.html">Next: Re: myVNA v0-45 application now available - oops &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4824.html">
+                    <div class="message-subject">How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">paul_van_dam_pa7ul</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4825.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4826.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4827.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4828.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4829.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4830.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">paul_van_dam_pa7ul</span> - Jun 07, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4837.html">
+                    <div class="message-subject">Re: How to measure attenuation of choke on coax</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Jun 08, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

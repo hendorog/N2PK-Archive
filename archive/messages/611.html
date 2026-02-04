@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Using VNA to measure crystal parameters - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/08/index.html">August</a> <span>/</span> Message #611
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Using VNA to measure crystal parameters</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Pete G0TLE</div>
+                            <div><strong>Date:</strong> August 15, 2005 at 11:58</div>
+                            <div><strong>Message:</strong> #611</div>
+                        </div>
+                    </div>
+                    <div class="message-body">--- In N2PK-VNA@yahoogroups.com, Wes Stewart  wrote:<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; --- Pete G0TLE <br>
+</div><br>
+<br>
+ wrote: &gt;<br>
+<div class="quote"><br>
+&gt; &gt; Does anyone have experience of measuring crystal &gt; &gt; motional parameters?<br>
+ &gt; &gt; I would be interested to hear from anyone who can &gt; &gt; recommend a<br>
+&gt; &gt; procedure for doing this using the N2PK VNA. I can &gt; &gt; see how to measure<br>
+&gt; &gt; C0 and Rs, but I am not sure of the best approach &gt; &gt; for measuring Lm and<br>
+&gt; &gt; Cm. &gt; &gt;<br>
+&gt; Pete, &gt;<br>
+&gt; I have yet to use the N2PK analyzer for this purpose, &gt; but before I retired, I measured thousands of crystals &gt; using an HP3577 and software I wrote. &gt;<br>
+&gt; There are two possibilities for making the basic &gt; measurements: as a one-port impedance or, as a &gt; two-port network. &gt;<br>
+&gt; In this country, at least in the military world, the &gt; controlling document for crystal measurements was &gt; MIL-C-3098, which in its latest revisions referenced &gt; the Electronic Industries Association, standard &gt; EIA-512, &quot;Standard Methods For Measurement Of The &gt; Equivalent Electrical Parameters Of Quartz Crystal &gt; Units.&quot;<br>
+</div><br>
+This document describes both methods as &gt; acceptable.<br>
+An additional document that is often &gt; referenced is &quot;Measurement Of Quartz Crystal Unit &gt; Parameters By Zero Phase Technique In A Pi-Network.&quot;<br>
+<div class="quote"><br>
+&gt; This later technique was strictly a two-port &gt; transmission method. &gt;<br>
+&gt; My choice was to measure the crystals as a one-port, &gt; using a reflection bridge and the usual OSL &gt; calibration, often using OSL standards constructed in &gt; empty crystal packages.<br>
+</div><br>
+I&#x27;ve even extended the test &gt; port into a temperature chamber using the standards at &gt; the end of the test cables. &gt;<br>
+<div class="quote"><br>
+&gt; My software (written in HP-Basic running on HP9800 &gt; series computers) always measured the parameters at &gt; series resonance, even when the crystal was specified &gt; at anti-resonance. (More on this below) &gt;<br>
+&gt; Because the software was somewhat universal, it had to &gt; look for the basic resonant frequency and then &quot;zoom &gt; in&quot; on it.<br>
+</div><br>
+Once a rough estimate of frequency was &gt; known, a frequency well removed was used to determine &gt; the shunt capacitance.<br>
+Often this had a spec &gt; requirement and needed to be measured for that reason, &gt; but it is always a good idea to know this value anyway &gt; as shall be explained. &gt;<br>
+<div class="quote"><br>
+&gt; A true series RLC circuit will have minimum R and zero &gt; phase shift at the resonant frequency.<br>
+</div><br>
+Unfortunately, &gt; the shunt capacitance of a crystal modifies this &gt; situation and minimum R and zero phase do not occur at &gt; exactly the same frequency.<br>
+One is then left with the &gt; decision of what constitutes the resonant frequency: &gt; minimum R, zero phase (reactance), or minimum &gt; impedance.<br>
+If you know the shunt capacitance, then it &gt; can be &quot;resonated out&quot; by mathematically adding the &gt; equivalent of an equal shunt inductive reactance. &gt;<br>
+<div class="quote"><br>
+&gt; In the HP3577 this could all be done internally using &gt; the &#x27;trace math&#x27; function.<br>
+</div><br>
+After this correction is &gt; made you get a nice pair of R +jX traces with minimum &gt; R and zero X occurring at the same, series resonant &gt; frequency.<br>
+Now you can use the property that very &gt; close to resonance, the reactance change is linear &gt; with respect to frequency.<br>
+Finding the slope of this &gt; line will yield the motional inductance, without the &gt; necessity of locating the +/- 45 degree points, which &gt; BTW unless corrected for shunt capacitance will be in &gt; error. &gt;<br>
+<div class="quote"><br>
+&gt; Lm<br>
+</div><br>
+=<br>
+deltaX<br>
+/<br>
+4 * pi * delta f &gt;<br>
+<div class="quote"><br>
+&gt; So ESR is measured directly, the motional inductance &gt; is calculated as above and knowing the inductance, the &gt; motional capacitance can be calculated as well.<br>
+</div><br>
+The &gt; shunt capacitance was previously determined so there &gt; you have it. &gt;<br>
+<div class="quote"><br>
+&gt; In the event that you need to know the so called &gt; parallel (anti) resonant frequency with a specified &gt; load capacitance the usual method given in the &gt; literature is to physically add a series capacitor of &gt; the correct value.<br>
+</div><br>
+Why series&quot; you ask when the spec &gt; is for parallel capacitance.<br>
+In these low impedance &gt; test circuits, the generator (VNA) appears in series &gt; with the network.<br>
+Adding a series capacitor is almost &gt; the same as connecting it directly in parallel with &gt; the crystal, as the only error is the additional &gt; 50-ohm resistance of the generator.<br>
+At the very high &gt; anti-resonant impedance this error is negligible. &gt;<br>
+<div class="quote"><br>
+&gt; Adding a physical load capacitor is fraught with &gt; sources of error. First the fixturing has to &gt; accommodate this and second, as anyone who has built a &gt; VCXO or VXO knows, the frequency is very- sensitive &gt; to the series capacitance, which places a very &gt; stringent requirement on the capacitor tolerance. &gt;<br>
+&gt; There is a simple way around this and to my knowledge &gt; I am the first one to actually use this idea.<br>
+</div><br>
+One &gt; simply measures the crystal parameters as above &gt; without the capacitor and then &quot;adds it&quot; &gt; mathematically. &gt;<br>
+<div class="quote"><br>
+&gt; Wes<br>
+</div><br>
+N7WS &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; __________________________________________________ &gt; Do You Yahoo!? &gt; Tired of spam?<br>
+</div><br>
+Yahoo! Mail has the best spam protection around<br>
+<div class="quote"><br>
+&gt; <a href="http://mail.yahoo.com" target="_blank" rel="noopener">http://mail.yahoo.com</a><br>
+</div><br>
+ Wes,<br>
+Thanks for the comprehensive and very helpful advice.<br>
+Preliminary<br>
+results using your technique for a 9MHz crystal I have to hand yield:<br>
+C0=4.2pF Rs = 13.4 Ohms fs = 8997.3525kHz slope dx/df = 0.19290 ohms/Hz Lm = 15.4mH Cm = 20.3fF Q = 65,000<br>
+These look to be about the right ball park and accord reasonably with<br>
+my estimates from the transmission method (see separate reply to<br>
+Paul).<br>
+Paul&#x27;s technque is very easy to using his DOS software.<br>
+ Your&#x27;s works great with Exeter.<br>
+I say the results are preliminary (a) because I only just finished<br>
+checkout of my VNA board and don&#x27;t have a proper set of cal standards<br>
+yet, which means that any results should be heavily treated with<br>
+great caution!! and (b) I compensated for C0 in determining fs, but<br>
+not in calculating the slope.<br>
+When I have time I&#x27;ll produce a quick spreadsheet to do the<br>
+compensation and calculate the motional parameters automatically.<br>
+If<br>
+I get really keen I might order up a copy of the Mil Std!<br>
+73<br>
+Pete G0TLE</div>
+                    <div class="thread-nav"><a href="610.html">&larr; Previous: Transformers for VNA</a><a href="612.html">Next: V-F OSC  OCT 10 Order &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="605.html">
+                    <div class="message-subject">Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="606.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="607.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="608.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="609.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="611.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 15, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="617.html">
+                    <div class="message-subject">Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Aug 17, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

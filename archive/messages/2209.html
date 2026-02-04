@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: T1-6T bridge hack - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/11/index.html">November</a> <span>/</span> Message #2209
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: T1-6T bridge hack</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> November 13, 2006 at 23:51</div>
+                            <div><strong>Message:</strong> #2209</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I took a look at Ivan&#x27;s bridge hack in simulation (again as it turns out).<br>
+The hack doesn&#x27;t perform as well as the original below about 1 MHz.<br>
+I had forgotten that I had considered the &#x27;rotated&#x27; or balun arrangement, as in Ivan&#x27;s hack, when I was originally designing the T1-6T bridge. But I recalled it when I saw the plot of directivity and open-short vs frequency from 10 kHz to 1 MHz - both of which are poorer for the hack.<br>
+In particular, the directivity for the hack increases with frequency over this range starting at only 9 dB at 10 kHz, 21 dB at 50 kHz, and 47 dB at 1 MHz.<br>
+The original bridge directivity is essentially flat, typically in excess of 60 dB, over the 10 kHz - 1 MHz frequency range.<br>
+There are also much smaller differences in open-short insertion loss where the original bridge performs slightly better in this frequency range.<br>
+For the original, the bridge insertion loss with an open and a short DUT load have the same trend with frequency where they are opposite with the balun or hack arrangement. So, they tend to cancel in the open-short difference with the original bridge and they add with the hack.<br>
+So at 10 kHz, the open-short insertion loss is -0.7 dB for the original bridge and +1.8 dB for the hack.<br>
+However, performance below 1 MHz may not be an issue when the bridge is used in other non-VNA applications where the improved directivity above 10 MHz of Ivan&#x27;s hack is what&#x27;s being sought.<br>
+Also for non-VNA usage above 1 MHz, replacing the T1-6T transformer with a T1-1T may provide further performance improvements. When I have time, I&#x27;ll build and test one.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2208.html">&larr; Previous: Re: T1-6T bridge hack</a><a href="2210.html">Next: Re: T1-6T bridge hack &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2184.html">
+                    <div class="message-subject">T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2188.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2189.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2190.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2191.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2192.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2193.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2194.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2195.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2196.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2197.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2198.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2199.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2200.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 07, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2205.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2207.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2208.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2209.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 13, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2210.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 14, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2213.html">
+                    <div class="message-subject">Re: T1-6T bridge hack</div>
+                    <div class="message-meta">
+                        <span class="author">w1kilofoxtrot</span> - Nov 15, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

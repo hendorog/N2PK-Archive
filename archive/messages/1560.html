@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA as a Spectrum Analyzer (SA) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/03/index.html">March</a> <span>/</span> Message #1560
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA as a Spectrum Analyzer (SA)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 19, 2006 at 12:24</div>
+                            <div><strong>Message:</strong> #1560</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Wes,<br>
+I&#x27;ve attached your e-mail below as non-members can&#x27;t post to this<br>
+Yahoogroup. By all means, feel free to sign yourself, Rick, and Roger up!<br>
+My e-mail was in response to some recent postings regarding the possibility of using my VNA design as a spectrum analyzer. I did some testing and<br>
+determined that it was plausible for a sinusoid but certainly not enough to<br>
+demonstrate that it was generally accurate. The intent (mine anyway) would be to make NO<br>
+changes other than driving the detectors differently, as noted.<br>
+My testing was limited by the fact that I have one &#x27;slow&#x27; LTC2410 and<br>
+one &#x27;fast&#x27; LTC2440 detector in my dual detector VNA. As noted, two fast ADC detectors would be needed for more meaningful experiments. I do have a simple test<br>
+program that might also be of interest to potential software developers in deciding whether it was worth the software development effort.<br>
+The LTC2440 ADC in my fast detectors has a digital BW ranging from a few<br>
+Hz to 3.4 kHz depending on the conversion rate selected (ten possible). So<br>
+that means that 3.4 kHz max BW, as you say, would be too narrow for many apps.<br>
+Increasing the interval between frequencies in a sweep risks missing frequency components.<br>
+My detectors are essentially mixers to DC or, in this case, slowly time<br>
+varying enough hopefully so that the nearly simultaneous measurement of both vector components yields a good approximation to the incoming waveform fourier<br>
+component at any given frequency.<br>
+With a +4 dBm max input, the detector linearity is quite good (less then<br>
+0.04 dB compression as I recall) so IM shouldn&#x27;t be too bad, but it hasn&#x27;t been<br>
+measured in that way.<br>
+SA Dynamic range at the fastest ADC conversion rate should be 80-90 db<br>
+depending on the LO level reduction needed to keep spurious harmonic mixing down.<br>
+Yes, IIP3 measurements and general correlation to test results from aa<br>
+known good spectrum analyzer would be highly desirable.<br>
+My DDSs are AD9851s, so the spurs will be higher than the AD9854.<br>
+My attention must be devoted to the design of an S-Parameter Test Set<br>
+for the VNA (as VNA). So, interesting as this potential SA application may be, I<br>
+just don&#x27;t have the time for it. But perhaps the dialog will spur another&#x27;s interest.<br>
+--<br>
+73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a><br>
+Wes Hayward wrote:<br>
+<div class="quote"><br>
+&gt; Hi Paul, et al, &gt; &gt; I can&#x27;t tell if this is a proposal (a white paper, if you will) or<br>
+&gt; reports on an experiment.<br>
+</div><br>
+<br>
+In any case, it could be a really<br>
+<div class="quote"><br>
+&gt; interesting instrument.<br>
+</div><br>
+<br>
+ Rick Campbell and I have discussed the<br>
+<div class="quote"><br>
+&gt; virtues of direct conversion instruments and this is one example of<br>
+&gt; that.<br>
+</div><br>
+<br>
+Also, there were some combination network analyzer/spectrum<br>
+<div class="quote"><br>
+&gt; analyzer instruments on the market at one time.<br>
+</div><br>
+ I don&#x27;t know how<br>
+<div class="quote"><br>
+&gt; well they functioned. &gt; &gt; The example you gave was for a 3 kHz RBW.<br>
+</div><br>
+ That is a nice level for<br>
+<div class="quote"><br>
+&gt; many measurements, but much more narrow than is used for most<br>
+&gt; measurements.<br>
+</div><br>
+<br>
+I find that most of the work that I do is at wider<br>
+<div class="quote"><br>
+&gt; RBW and that I only switch down when needed.<br>
+</div><br>
+<br>
+ With a 100 kHz RBW,<br>
+<div class="quote"><br>
+&gt; you should be able to push the sweep rate up quite a bit, which I<br>
+&gt; guess just means taking larger frequency steps.<br>
+</div><br>
+ Perhaps you will run<br>
+<div class="quote"><br>
+&gt; into a limit on how fast you can process the data with your digital<br>
+&gt; hardware.<br>
+</div><br>
+<br>
+I doubt it though. &gt; &gt; In a conventional spectrum analyzer you are going into a mixer with<br>
+<div class="quote"><br>
+&gt; your signals.<br>
+</div><br>
+ If you use high level mixers that are carefully low<br>
+<div class="quote"><br>
+&gt; passed at the input and have sufficient LO power, you should be able<br>
+&gt; to keep both the 2nd and 3rd order IMD down to expected levels.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; These are all measurable performance parameters.<br>
+</div><br>
+<br>
+I was going after<br>
+<div class="quote"><br>
+&gt; 3rd order performance in the analyzer we built.<br>
+</div><br>
+<br>
+But the ADC is an<br>
+<div class="quote"><br>
+&gt; unknown.<br>
+</div><br>
+<br>
+I have no idea what the IMD might be like, but my gut<br>
+<div class="quote"><br>
+&gt; feeling is that it could be bad.<br>
+</div><br>
+<br>
+That would encourage one to do a<br>
+<div class="quote"><br>
+&gt; first conversion with a pair of mixers with matched (to each other)<br>
+&gt; filters to go down to an IF, perhaps with more matched filters to<br>
+&gt; finally hit the ADCs.<br>
+</div><br>
+<br>
+This scheme would give you inputs for VHF/UHF<br>
+<div class="quote"><br>
+&gt; network analysis as well as spectrum analysis.<br>
+</div><br>
+ The DR would probably<br>
+<div class="quote"><br>
+&gt; degrade close in as you begin to be limited by the ADC IMD.<br>
+</div><br>
+<br>
+I guess<br>
+<div class="quote"><br>
+&gt; you need to build the system that you have proposed and measure IIP3. &gt; &gt; While it is always fun to dump things like sine and square waves into<br>
+&gt; a spectrum analyzer just to see that the classic Fourier series<br>
+&gt; numbers do come out as expected, it is often more informative to do<br>
+&gt; measurements of IIPn to evaluate the nonlinearities in the front end. &gt; &gt; As far as the DDS spurs go, you are probably in good shape.<br>
+</div><br>
+ The<br>
+<div class="quote"><br>
+&gt; chips you are using are so terribly clean that they should not have<br>
+&gt; too many spurs that will get in the way.<br>
+</div><br>
+<br>
+I seem to remember you<br>
+<div class="quote"><br>
+&gt; were using the AD9854 or something of that sort.<br>
+</div><br>
+<br>
+You may also be<br>
+<div class="quote"><br>
+&gt; able to do additional clean up with vcos that track the DDS.<br>
+</div><br>
+<br>
+You<br>
+<div class="quote"><br>
+&gt; are already talking of restricted sweep rates, so you could use a vco<br>
+&gt; that is wrapped in a narrow loop to get some stellar clean up.<br>
+</div><br>
+ The<br>
+<div class="quote"><br>
+&gt; vco range of 1 to 50<br>
+</div><br>
+at once would complicate things! &gt; &gt; All in all, a good idea.<br>
+ I don&#x27;t know if we can say that it is &quot;the<br>
+<div class="quote"><br>
+&gt; answer&quot; right away.<br>
+</div><br>
+ However, I would urge you to go ahead with an<br>
+<div class="quote"><br>
+&gt; experimental analyzer. &gt; &gt; Hey, I hope you don&#x27;t mind if I add Rick and son Roger to this list.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; They would both find it interesting. &gt; &gt; 73, Wes<br>
+</div></div>
+                    <div class="thread-nav"><a href="1559.html">&larr; Previous: Re: VNA as a Spectrum Analyzer (SA)</a><a href="1561.html">Next: [Fwd: Re: VNA as a Spectrum Analyzer (SA)] &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1557.html">
+                    <div class="message-subject">VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1558.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1559.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1560.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 19, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1563.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 20, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1921.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1923.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1924.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1925.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

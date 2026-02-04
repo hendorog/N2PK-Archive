@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Can&#x27;t install VNA4Win - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/04/index.html">April</a> <span>/</span> Message #3363
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Can&#x27;t install VNA4Win</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Chuck Hutton</div>
+                            <div><strong>Date:</strong> April 13, 2008 at 12:58</div>
+                            <div><strong>Message:</strong> #3363</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Dave –<br>
+<br>
+  <br>
+ Yes, I’m the admin and also I’m the only account on the system so no possibility of forgetting who I am.<br>
+<br>
+ <br>
+ I indeed was trying to register comdlg32.ocx into the VNA4Win directory which – for what it’s worth – is in the Program Files folder.<br>
+<br>
+ <br>
+ The version of the ocx is signed in 2000 and (while old) seems to be the newest version around.<br>
+<br>
+ <br>
+ I did indeed omit a digit in the error code : it’s 8002801. The small amount of information I found doesn’t tell me anything.<br>
+<br>
+ <br>
+<br>
+ <br>
+ I do see in MSDN that a handful of people have reported this problem with VB6 apps and Vista . Many seem due to not having the ocx at all as Vista<br>
+doesn’t distribute it or the VB run time files. Some have my problem: they are trying to register it manually and it fails. I was unable to find any clear explanations of how to manually register it if you are trying the normal registration method and getting the above error.<br>
+<br>
+ <br>
+ So: I’m still unable to register the ocx. I also tried putting it in windows\system32 and giving all users permission to do anything to the file. No cigar. No more ideas, either.<br>
+<br>
+ <br>
+<br>
+ <br>
+ Thanks anyhow –<br>
+<br>
+ <br>
+ Chuck<br>
+<br>
+ <br>
+<br>
+ From:<br>
+N2PK-VNA@yahoogroups.com [mailto:<br>
+N2PK-VNA@yahoogroups.com ] On Behalf Of g8kbb Sent: Sunday, April 13, 2008 12:24 AM To: N2PK-VNA@yahoogroups.com Subject: [N2PK-VNA] Re: Can&#x27;t install VNA4Win<br>
+<br>
+ <br>
+<br>
+ There have been several postings on this to msdn. Most seem to<br>
+indicate that it should work.<br>
+If you do not have administrator rights it will fail.<br>
+I&#x27;m assuming that you are trying to register it in the local install<br>
+directory? If not try that<br>
+The version of this activeX control in the installer is a very old<br>
+version - might be an idea to try it with a later version<br>
+Finally, the error code listed (800281) - is that correct?<br>
+Dave<br>
+--- In N2PK-VNA@yahoogroup s.com, Ian White GM3SEK  wrote:<br>
+<div class="quote"><br>
+&gt; &gt; chutton12000 wrote: &gt; &gt; &gt; &gt;I know this isn&#x27;t a VNA problem but still the right people are on &gt; &gt;this list so.... &gt; &gt; &gt; &gt;When I install the newest VNA4Win on my new Vista<br>
+</div><br>
+ machine, it<br>
+<div class="quote"><br>
+&gt; &gt;complains that the ocx comdlg32 is not registered. When I try to &gt; &gt;register it via regsrv32, I get an error message that it could not &gt; &gt;register it with the error number 800281. &gt; &gt; &gt; &gt;I see that there are some dll&#x27;s and comdlg32.ocx in the &gt; &gt;installation. I guess I am supposed to put them in an particular &gt; &gt;place, etc. and maybe register them with a certain regsrv32 flag? &gt; &gt; &gt; &gt;I see nothing in the manual or in the archived group messages about &gt; &gt;this. &gt; &gt; &gt; &gt;Anyone know what the issue is? &gt; &gt; &gt; Unfortunately the program authors are not &quot;the right people&quot; for<br>
+</div><br>
+ this<br>
+<div class="quote"><br>
+ &gt; one, as neither of us has Vista . &gt;<br>
+&gt; Can anyone else help Chuck, please? &gt;<br>
+&gt;<br>
+&gt; --<br>
+&gt;<br>
+&gt; 73 from Ian GM3SEK &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3362.html">&larr; Previous: Re: VNA PS</a><a href="3364.html">Next: Re: Can&#x27;t install VNA4Win &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3359.html">
+                    <div class="message-subject">Can&#x27;t install VNA4Win</div>
+                    <div class="message-meta">
+                        <span class="author">chutton12000</span> - Apr 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3360.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Apr 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3361.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3363.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win</div>
+                    <div class="message-meta">
+                        <span class="author">Chuck Hutton</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3364.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3365.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win (solved - partially)</div>
+                    <div class="message-meta">
+                        <span class="author">chutton12000</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3367.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win (solved - partially)</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3368.html">
+                    <div class="message-subject">Re: Can&#x27;t install VNA4Win (solved - partially)</div>
+                    <div class="message-meta">
+                        <span class="author">Chuck Hutton</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3369.html">
+                    <div class="message-subject">Re: Solved: Installation under Vista</div>
+                    <div class="message-meta">
+                        <span class="author">Chuck Hutton</span> - Apr 13, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring a balun - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/03/index.html">March</a> <span>/</span> Message #5630
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring a balun</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 28, 2010 at 02:50</div>
+                            <div><strong>Message:</strong> #5630</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob,<br>
+<div class="quote"><br>
+ &gt; I am not sure how to use a VNA to measure a balun because one side of<br>
+&gt; a balun is balanced and the other side is unbalanced.<br>
+</div><br>
+ Depends on what you want to measure.<br>
+If insertion loss, then you can put two identical baluns back to back using their balanced ends, measure the insertion loss, and divide by two for one.<br>
+If return loss or SWR, just put a resistor across the balanced end and measure reflection for the unbalanced side.<br>
+You may also treat one unbalanced terminal and the two balanced terminals as a three port network with respect to the ground unbalanced terminal. Then measure the three-port S-parameters, and then convert them to get what you want. Some baluns tho can&#x27;t have their balanced terminals connected to ground, so this three-port technique probably doesn&#x27;t work for them.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="5629.html">&larr; Previous: Measuring a balun</a><a href="5631.html">Next: Re: Measuring a balun &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5629.html">
+                    <div class="message-subject">Measuring a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Mar 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5630.html">
+                    <div class="message-subject">Re: Measuring a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5631.html">
+                    <div class="message-subject">Re: Measuring a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Mar 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5637.html">
+                    <div class="message-subject">Re: Measuring a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Mar 29, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

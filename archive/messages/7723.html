@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: missing reference channel - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2013/index.html">2013</a> <span>/</span> <a href="../2013/04/index.html">April</a> <span>/</span> Message #7723
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: missing reference channel</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 02, 2013 at 12:09</div>
+                            <div><strong>Message:</strong> #7723</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Wolfgang,<br>
+Welcome to the group!<br>
+You have hit on a topic for which I am LONG overdue in providing info with respect to its only semi-documented support in G8KBB&#x27;s myVNA program. This is no fault of Dave&#x27;s as his software and its documentation is fine. The fault is mine in that I need to describe the hardware that supports &quot;reference mode&quot;.<br>
+Before that tho, a little history:<br>
+The reference channel that is common in commercial VNAs is not essential to absolutely correct VNA calibration. I chose not to implement one early on to provide the simplest and cheapest hardware.<br>
+The main utilities of a reference channels are two-fold. One is, as you say, to minimize the effects of drift. The other is to utilize a very useful property of a two-way resistive power splitter.<br>
+The useful property is that, if one leg of the power splitter is used for the reference channel, then its magnitude ALWAYS represents the incident signal on that port independent of the load impedance.<br>
+There is one drawback however in that the source impedance is no longer Zo or generally 50 ohms as it is more like 83 ohms. If there is no padding between the splitter and the DUT, then the source match is not very good.<br>
+This too isn&#x27;t significant as long as the reference is used for both A/R and B/R. However there is a performance hit for measuring the reference and the best performance is obtained by measuring only the &#x27;reflected&#x27; parameters from one or both ports of a 2-port. S11 and related parameters are still all fine without the &#x27;incident&#x27; but S21 and related parameters that depend on a good source match without a reference measurement will suffer. Padding must be used in this case to regain the accuracy.<br>
+You can read more about non-reference measurements in my Part 1 PDF as I recall. There is also another PDF that compares cal techniques.<br>
+Later, after I added the second detector to the base design, I also started thinking about making improvements with respect to drift which, BTW, isn&#x27;t too bad by most standards as I also spent a LOT of time in the hardware design trying to minimize it.<br>
+The first two upgrades were &quot;Harmonic Suppression&quot; as I call it and also the RFIV test head to accurately measure impedances that differ drastically from Zo (50 ohms).<br>
+I highly recommend &quot;Harmonic Suppression&quot;, especially for transmission as 2 and more phase samples eliminates the effect of detector offset drift which is a common feature to all direct conversion schemes.<br>
+RFIV takes multiplexed samples of DUT voltage and current and forms their complex ratio, which is an impedance, as the measured parameter.<br>
+But RFIV can only be used for S11, not S21.<br>
+After learning of the somewhat unique properties of 2-way resistive power splitters, I modified an RFIV test head to become a &quot;reference mode&quot; test head. The DUT voltage sensor was replaced with a reference channel sensor using a power splitter.<br>
+The reference mode test head is almost as good as an RFIV test head for high impedances but not low impedances.<br>
+The main advantage of the reference mode test head is improved drift characteristics mainly related to the RF DDS source level drift.<br>
+Dave&#x27;s myVNA program has supported reference mode for some time now. The problem is that I have been negligent in documenting its hardware. There are only a handful of users who can use reference mode. I will try to correct that as soon as possible but other demands on my time may delay that further.<br>
+Hopefully this much serves as an overview and also a preview of what&#x27;s to come.<br>
+73, Paul N2PK</div>
+                    <div class="thread-nav"><a href="7722.html">&larr; Previous: missing reference channel</a><a href="7724.html">Next: Re: Replacing 74AC74SC (U130) &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7722.html">
+                    <div class="message-subject">missing reference channel</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Apr 02, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7723.html">
+                    <div class="message-subject">Re: missing reference channel</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 02, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8836.html">
+                    <div class="message-subject">Re: missing reference channel</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Oct 24, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8837.html">
+                    <div class="message-subject">Re: missing reference channel [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 24, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8838.html">
+                    <div class="message-subject">Re: missing reference channel</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Oct 24, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8839.html">
+                    <div class="message-subject">Re: missing reference channel [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Oct 24, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8840.html">
+                    <div class="message-subject">Re: missing reference channel</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8842.html">
+                    <div class="message-subject">Re: missing reference channel</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 31, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

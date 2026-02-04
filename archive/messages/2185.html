@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: USB firmware update - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/11/index.html">November</a> <span>/</span> Message #2185
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: USB firmware update</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> November 05, 2006 at 20:31</div>
+                            <div><strong>Message:</strong> #2185</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dave,<br>
+Will this affect simultaneous ADC conversion on request, such as intentionally asking 2 ADCs to sample at a time when taking transmission/reflection measurements and such?<br>
+Ivan VE3iVM<br>
+ ----- Original Message ----- From: &quot;g8kbb&quot;  To:  Sent: Sunday, November 05, 2006 5:41 AM Subject: [N2PK-VNA] Re: USB firmware update<br>
+<div class="quote"><br>
+ &gt; Hi &gt; &gt; The spurious conversion is a one off event when switching. The only &gt; impact as far as I can see would be in the unnatural situation of &gt; one fast and one slow ADC, not doing conversions on both ADCs at the &gt; same time but alternating conversions from ADC1 then 2 then back &gt; again. &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+</div><br>
+<br>
+ wrote: &gt; &gt; &gt; &gt; Hi Dave, &gt; &gt; &gt; &gt; &gt; This is &gt; &gt; &gt; not quite as clean as two clock lines, as spurious conversions &gt; on the &gt; &gt; &gt; second ADC (if present) are caused when converting on the other &gt; ADC &gt; &gt; &gt; but this has no practical impact I believe. &gt; &gt; Are the spurious conversions in this level just the ones that occur &gt; &gt; during switches between &quot;in-use&quot; ADCs or are they continuous? &gt; &gt; &gt; &gt; An &quot;in-use&quot; ADC means one whose data is being used by the program. &gt; &gt; &gt; &gt; As we have discussed, it is still possible with a common ADC clock &gt; &gt; to reduce the spurious conversions to the single conversion that &gt; &gt; occurs ONLY during switching between &quot;in-use&quot; ADCs. &gt; &gt; &gt; &gt; Even that single spurious conversion is unlikely to cause noise &gt; &gt; problems during actual data collection because the result of the &gt; single &gt; &gt; spurious conversion would be discarded. &gt; &gt; &gt; &gt; It is also unlikely that ANY of this affects a two-PCB VNA since &gt; the ADCs &gt; &gt; are on different PCBs. SO far experimentally, I have found no &gt; difference &gt; &gt; of &quot;in-use&quot; ADC readings in my two-PCB VNA whether continuous &gt; spurious &gt; &gt; conversions occur or not. &gt; &gt; &gt; &gt; I haven&#x27;t performed this test on Ivan&#x27;s single PCB that contains &gt; both &gt; &gt; detectors to see if the continuous spurious conversions affect the &gt; &gt; &quot;in-use&quot; ADC readings. If they do, then the code changes that &gt; reduce the &gt; &gt; continuous spurious conversions to the single one between ADC &gt; switches &gt; &gt; should solve that problem. &gt; &gt; &gt; &gt; -- &gt; &gt; 73, &gt; &gt; Paul, N2PK &gt; &gt; &gt; &gt; See the N2PK VNA at: &gt; &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="2184.html">&larr; Previous: T1-6T bridge hack</a><a href="2186.html">Next: Re: USB firmware update &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2179.html">
+                    <div class="message-subject">USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2180.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2181.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2182.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2183.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2185.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2186.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2187.html">
+                    <div class="message-subject">Re: USB firmware update</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Nov 06, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

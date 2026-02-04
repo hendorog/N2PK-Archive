@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring Q - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/03/index.html">March</a> <span>/</span> Message #1607
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring Q</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 29, 2006 at 01:26</div>
+                            <div><strong>Message:</strong> #1607</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Ivan,<br>
+<div class="quote"><br>
+ &gt; Paul, &gt; &gt; you mentioned you were measuring Q of the coils. Would you mind<br>
+&gt; sharing your &gt; experience with us as to how to set up such tests properly, and may be<br>
+&gt; share &gt; tips, limitations, and the observations you&#x27;ve made. I think many people &gt; here would love to learn from your experience in this particular area of &gt; testing. &gt; &gt; Thks, &gt; Ivan<br>
+</div><br>
+ I generally simply use my ReflR (real time) numeric data display program<br>
+and a female SMA soldered to a piece of copper-clad that is large enough to accommodate the inductor under test. The SMA is identical to my cal stds so, using my cal std stray values, that combination eliminates the SMA from the DUT and leaves everything beyond it as the DUT - in this, an inductor soldered between the center pin of the SMA and the copper-clad.<br>
+Generally my end-use condition is over a ground-plane, so the test<br>
+configuration mimics that.<br>
+The VNA must be powered on AND the DDSs must be programmed to get their power dissipation up at the test level. I generally cal the VNA at a single frequency for inductor Q.<br>
+If I&#x27;ve just powered the VNA on, I&#x27;ll bring the ReflR program to the first cal prompt and let it sit for at least an hour to stabilize.<br>
+If the VNA has been powered and DDSs running at some HF frequency for some time, this time at the test frequency can be minimal. But there<br>
+IS a slight dependency of DDS power dissipation on DDS frequency so, for very<br>
+high-Q inductors, it pays to have the DDSs programmed at the test frequency for<br>
+a while prior to the calibration.<br>
+I ALWAYS cal just before testing an inductor for Q! There is generally<br>
+too much drift to use stored calibrations for isolated inductor Q based on<br>
+reflection measurements. Note that the inductance isn&#x27;t very sensitive to drift.<br>
+The main problem is with small Rs in Q = w*L/Rs while w*L is very large - the<br>
+measured Rs and, hence, Q is very sensitive to drift. (w = 2*pi*F)<br>
+For example, let&#x27;s say we have an inductor with Q = 300. For simplicity,<br>
+let&#x27;s also assume that w*L = 300. Then Rs = 1 ohm. The return loss for this load is<br>
+only 0.0094 dB - less than 0.01 dB. Obviously it takes very little drift<br>
+and/or errors to cause significant error in measured Q at this level.<br>
+DDS amplitude control is important in this measurement and I would<br>
+really be concerned and want to look closely at that if the VNA +5 VDC were USB<br>
+powered with no local regulation.<br>
+Another measurement option is to also use the capacitor(s) planned for<br>
+the resonant circuit. First measure the isolated inductor inductance. Then measure<br>
+the series combination of the inductor and the capacitor. That impedance magnitude<br>
+will generally be quite low near resonance and Rs will not be as sensitive to<br>
+drift. Inductor Q is generally much lower than capacitor Q (but not always!), so Rs can generally be attributed to the inductor. In any case, unloaded tank<br>
+Q can be roughly approximated by w*L/Rs.<br>
+As noted in my previous e-mail, it&#x27;s also possible to use a series LC as<br>
+a shunt element across a 50-ohm line and perform a transmission measurement. The<br>
+L is the DUT and C can either be part of the DUT or a known high-Q (variable)<br>
+capacitor. The capacitor is adjusted to achieve a transmission null and the Rs is more<br>
+accurately determined from that null depth. In this measurement configuration, Rs<br>
+is dependent on VNA dynamic range which will generally not be a factor, rather than<br>
+return loss errors in the reflection measurement. I have used this test<br>
+configuration on occasion.<br>
+--<br>
+73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="1606.html">&larr; Previous: Re: New board layout - dual detector</a><a href="1608.html">Next: Re: Measuring Q &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1601.html">
+                    <div class="message-subject">Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 28, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1607.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 29, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1608.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 29, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1612.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 29, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1613.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 29, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1615.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Michael Rubitschka</span> - Mar 29, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1616.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Syahrizal Salleh</span> - Mar 30, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1617.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 30, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1618.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 30, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1619.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 30, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1620.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Michael Rubitschka</span> - Mar 30, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1624.html">
+                    <div class="message-subject">Re: Measuring Q</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 31, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

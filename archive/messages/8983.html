@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N2PK VNA as back-end to Scotty&#x27;s MSA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2016/index.html">2016</a> <span>/</span> <a href="../2016/02/index.html">February</a> <span>/</span> Message #8983
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>N2PK VNA as back-end to Scotty&#x27;s MSA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> wbuesser</div>
+                            <div><strong>Date:</strong> February 17, 2016 at 10:54</div>
+                            <div><strong>Message:</strong> #8983</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hello,I am thinking about using the N2PK-VNA as &quot;backend&#x27; to Scotty&#x27;s MSA in VNA-Mode in order to benefit from nice features like correlated double-sampling for an improved dynamic-range and a better phase-accuracy in particular on the wider frequency range of Scotty&#x27;s architecture.The basic-idea is to use Scotty&#x27;s MSA as transverter and have the N2PK-VNA operate as vector-voltmeter at the fixed second-IF of 10.7MHz.Now the thing is that Scotty&#x27;s archictecture uses different &#x27;frequency compositions&#x27; for the RX and TX-path, which I figure is a good approach in order to avoid IFs and Images to leak through. But as a conecquence there is no 10.7MHz INPUT to the TX to which the RX-IF would be locked. Scotty rather GENERATES a 10.7MHz refernce signal in the TX, to which the RX-IF will be locked. So I guess I would need to use that signal (or rather an integer multiple) as reference clock to the N2PK VNA.I must admit that I am a bit unsure about how to use the PLL and DDS factors inside the N2PK-VNA in order to get back a 10.7MHz-signal as LO for the demodulators that would be phase-locked to a 10.7MHz reference clock. I.e. something like:-external PLL x 14 to bring the 10.7MHz to 149.8MHz.-Set 149.8MHz as refernce clock in the software.-Can I then simply set the output frequency to 10.7MHz sharp and get something at LO1 that is in phase lock to the reference ?Has anybody tried something similar?Thanks for any comments!Wolfgang</div>
+                    <div class="thread-nav"><a href="8982.html">&larr; Previous: Re: How Detector works (basically/detailed)</a><a href="8984.html">Next: Re: N2PK VNA as back-end to Scotty&#x27;s MSA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8983.html">
+                    <div class="message-subject">N2PK VNA as back-end to Scotty&#x27;s MSA</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Feb 17, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8984.html">
+                    <div class="message-subject">Re: N2PK VNA as back-end to Scotty&#x27;s MSA</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Feb 17, 2016
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

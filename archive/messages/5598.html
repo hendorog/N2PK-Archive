@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Mutual coupling between backyard antennas? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/03/index.html">March</a> <span>/</span> Message #5598
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Mutual coupling between backyard antennas?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 18, 2010 at 04:24</div>
+                            <div><strong>Message:</strong> #5598</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dave,<br>
+I haven&#x27;t seen Rudy&#x27;s letter to the editor as it appeared in QEX but I do know what we discussed. My comments related to a specific transmission gain (of which there are many) to be used for Rudy&#x27;s specific test configuration. In Rudy&#x27;s configuration, the RX antenna was the same for all tests and the TX antenna was changed. In this case, measured S11 and S21 are required to form the desired transmission gain that can then be used for all relative gain results.<br>
+Greg&#x27;s (W8WWV) RVM formulation also uses a specific test configuration.<br>
+I&#x27;m not aware of other attempts at measuring (multiple) antenna couplings with a VNA but maybe others are and will comment.<br>
+I also have no idea as to &quot;dB coupling&quot; numbers for specific antennas. You might refer to ON4UN&#x27;s Low Band DXing book for mutual impedances of phased array elements. Combine those impedances with whatever you want to assume for excitation(s) to get element currents. I suppose that the &quot;dB coupling&quot; that you are interested in can be determined from the ratio of currents in various elements.<br>
+While the general case is conceptually straightforward, it may be difficult to implement in practice.<br>
+For the general case of multiple antenna coupling or element couplings within one antenna, what can be done, in theory, is to measure the N-port S-parameters where N is either the number of antennas of elements. Conventionally, the S-parameters are be converted to Z-parameters which include the mutual impedances that we see discussed in many antenna books.<br>
+As you noted with your generator test, the effect of coupling also depends on the terminations or loads on each element or antenna.<br>
+So, in an actual end use situation, the Z-parameters plus the loads plus the excitation source(s) in the form of magnitude and phase are needed to predict things like &quot;dB coupling&quot;, currents, and overall &quot;antenna&quot; pattern.<br>
+Depending on the networks used to develop the excitation sources, their magnitudes and phases will also depend on what they drive.<br>
+So there may be interactions in phased arrays between the source(s) and the antenna mutual impedances such that a single model is needed that encompasses all of the interactions to predict element currents and then those currents can be used in other software to predict antenna patterns.<br>
+Collecting the S-parameter data can be complicated by needing to VNA calibrations AT antenna feedpoints in the general case so that the transmission lines aren&#x27;t part of the antenna.<br>
+Also complicating the data collection process might be the need to isolate the feedlines with baluns or the like so that antenna currents aren&#x27;t present in the measurement but not the end use condition.<br>
+Also, in the general case, there may be several antennas or elements to be included in the test. Since many VNAs are limited to two ports, what must be done then is do the measurements on a pair of antennas at a time and terminate the unused ones with loads equal to the S-parameter test system reference impedance which is normally 50 ohms.<br>
+Dave&#x27;s myVNA program and Tom&#x27;s VNWA program can be used to collect the S-parameters. In addition, myVNA can convert these to Z-parameters. I don&#x27;t know off-hand if VNWA can do the same but these conversions can be done using other software.<br>
+In an informal test that I think you are interested though, it may not be so complicated. Assuming that you consider the feedlines to be integral parts of each antenna, that you will leave those feedlines either open or terminated at the shack end, and that you don&#x27;t care about actual element currents, then you can calibrate the VNA for S-parameters or even just a simple transmission only calibration in your shack with short cables and then measure the shack ends of all antennas to get whatever combination of these parameters that might interest you. You might even be able to &quot;de-embed&quot; your feedlines to get actual element currents and make some pattern predictions. You would also have to know if antenna currents are present on your feedlines.<br>
+As you say, simulation tools like EZNEC or 4nec2 can also be used to model antenna or element coupling including their transmission lines and loads. These tools could also be used with forced current magnitudes and phases obtained from measured data to estimate pattern.<br>
+The bottom line, I&#x27;d say, is that informal testing can be easily done but the precise measurements needed to predict antenna patterns can be very difficult to do.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="5597.html">&larr; Previous: Mutual coupling between backyard antennas?</a><a href="5599.html">Next: USB converter &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5597.html">
+                    <div class="message-subject">Mutual coupling between backyard antennas?</div>
+                    <div class="message-meta">
+                        <span class="author">David Garnier</span> - Mar 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5598.html">
+                    <div class="message-subject">Re: Mutual coupling between backyard antennas?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

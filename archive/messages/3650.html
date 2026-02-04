@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Some Harmonic Mixing Notes - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/06/index.html">June</a> <span>/</span> Message #3650
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Some Harmonic Mixing Notes</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> June 30, 2008 at 04:25</div>
+                            <div><strong>Message:</strong> #3650</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All<br>
+<div class="quote"><br>
+&gt; &gt; --- &gt; Another experiment re 87 MHz ghost for 3rd harmonic mixing &gt; of the 2m BPF. &gt; &gt; Here is the setup: &gt; &gt; RF DDS-&gt;AC04 squarer-&gt;67-315 MHz BPF-&gt;MSA1105-&gt;thru/2mBPF &gt;<br>
+</div><br>
+<br>
+ -&gt;10dB-&gt;coax-&gt;DET#1 RF In &gt; &gt; LO DDS-&gt;INA02186 squarer-&gt;6dB-&gt;75-115 MHz BPF-&gt;DET#1 LO In &gt; &gt; With this setup, the fundamental is attenuated at both the &gt; RF and LO detector inputs. &gt; &gt; The detector LO input is about 300 mVpp at the 3rd harmonic &gt; which drives the detector hard but now does NOT have &gt; significant content at the 1st, 5th, and 7th. Instead the &gt; detector will mix well at the 3rd, 9th, 15th, 21st,... &gt; &gt; Note that the 67-315 MHz BPF in the RF DDS path means that &gt; the 5th and 7th harmonics are still strong in that path. &gt; &gt; The thru cal level at the 3rd with this setup is very strong &gt; at about 0.55 VDC detected. &gt; &gt; Here is a sweep with this setup around the 87 MHz ghost &gt; passband for the 2m BPF: &gt; &gt; (No trace of the 87 MHz ghost passband.) &gt;<br>
+The above comment references a previous experiment I forgot to include:<br>
+--- Here is an earlier test result where the 87 MHz ghost passband for the 2m BPF is present:<br>
+(plot with 87 MHz ghost passband)<br>
+And here it&#x27;s been eliminated using the &#x27;mid&#x27; 3rd harmonic mixing filter (VNA w/ AC04,75-115 MHz BPF,MSA1105,DUT,10dB,coax,DET):<br>
+(Plot with no trace of the 87 MHz ghost passband.) ---<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3649.html">&larr; Previous: Some Harmonic Mixing Notes</a><a href="3651.html">Next: VNA enclosure source wanted in the UK &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3649.html">
+                    <div class="message-subject">Some Harmonic Mixing Notes</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3650.html">
+                    <div class="message-subject">Re: Some Harmonic Mixing Notes</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 30, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

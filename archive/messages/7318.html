@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Attenuator for the N2PK VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/03/index.html">March</a> <span>/</span> Message #7318
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Attenuator for the N2PK VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Tom Bruhns</div>
+                            <div><strong>Date:</strong> March 11, 2012 at 22:34</div>
+                            <div><strong>Message:</strong> #7318</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul,<br>
+<br>
+My recollection from talking with the Peregrine engineers about this<br>
+<br>
+ is that switches that run on positive supplies have a voltage<br>
+<br>
+ inverter, like what you used to get the -12 from +12 in the VNA<br>
+<br>
+ detectors.  The ones that run on negative power supply voltage don&#x27;t<br>
+<br>
+ have them.  At least that&#x27;s what I&#x27;m remembering as their suggestion<br>
+<br>
+ to get away from the problem (which was a real problem in a<br>
+<br>
+ receiver!).<br>
+<br>
+The faster relays don&#x27;t clatter...and can be as fast as a single<br>
+<br>
+ 1kohm || 0.01uF time constant.  Seems manageable.  Also seems like<br>
+<br>
+ avoiding having to do switching which might require you to consider<br>
+<br>
+ settling time in the DUT would be a generally good thing, too, to<br>
+<br>
+ the extent it can be done.  It was the &quot;lots o&#x27; MHz/second&quot; sweep<br>
+<br>
+ speed requirement that drove my need to find fast, but low<br>
+<br>
+ distortion, switches.<br>
+<br>
+Cheers,<br>
+<br>
+ Tom<br>
+<br>
+On 3/11/2012 9:12 PM, Paul Kiciak wrote:<br>
+<br>
+ <br>
+<br>
+ Hi Tom,<br>
+<br>
+Yes, perhaps the difference in our IP3 test results<br>
+<br>
+ was due to test power level differences.<br>
+<br>
+As I recall, (some/all?) Peregrine switches have an<br>
+<br>
+ internal<br>
+<br>
+ voltage multiplier for the switch gates but I may be<br>
+<br>
+ wrong about this. But it seemed realistic, as Ivan<br>
+<br>
+ mentioned, since some switches had spurious outputs<br>
+<br>
+ which were apparently due to an internal multiplier.<br>
+<br>
+With respect to switching speeds, some folks like to<br>
+<br>
+ do realtime adjustments of filters etc using their<br>
+<br>
+ VNAs. Toward that end, a fair amount of effort was<br>
+<br>
+ expended in various softwares to maximize &quot;freqs/sec&quot;.<br>
+<br>
+Whether 1.5 ms for a mechanical relay is significant<br>
+<br>
+ would seem to depend on the architecture of that software<br>
+<br>
+ and the purpose at hand.<br>
+<br>
+Certainly for RFIV, which is the root of the attenuator<br>
+<br>
+ and<br>
+<br>
+ my solid-state test set, I took alternate V and I samples<br>
+<br>
+ to minimize the effects of drift and 1.5 ms delay for<br>
+<br>
+ a mechanical relay would be a significant time hit, not to<br>
+<br>
+ mention the acoustic clattering!<br>
+<br>
+73,<br>
+<br>
+ Paul N2PK</div>
+                    <div class="thread-nav"><a href="7317.html">&larr; Previous: Re: Attenuator for the N2PK VNA</a><a href="7319.html">Next: order info &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7304.html">
+                    <div class="message-subject">Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7305.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7306.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7307.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">harry wang</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7308.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7309.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7310.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7311.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7312.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7313.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7314.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7315.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7316.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7317.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7318.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7351.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Apr 02, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SV: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/06/index.html">June</a> <span>/</span> Message #6740
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>SV: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Kurt Poulsen</div>
+                            <div><strong>Date:</strong> June 04, 2011 at 15:18</div>
+                            <div><strong>Message:</strong> #6740</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :Hi PaulThen we are back to square one (almost)In 4samples CDS mode I see the oscillations almost identical to basic. When I do filter the RF out of N2PK by my BandPass/Bandstop filter the oscillation at 1-15MHzI quote your own info:With four phase samples, there is an oscillation or ripplein Q over about 1-15 MHz. The ripple is roughly centeredon the line with eight phase samples and grows as 15 MHzis approached. Above 15 MHz, the Q lines for four and eightphase samples closely lay on top of each other.unquote:Does you by four phase sample include 4sample(CDS) or do you mean basic modeI am confused on a higher level now.I will reproduced the plots omitting yellow and send them to your direct mailKind regardsKurt  Fra: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] På vegne af Paul KiciakSendt: 4. juni 2011 21:52Til: N2PK-VNA@yahoogroups.comEmne: Re: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead    Hi Kurt,On 06/04/11 1849, you wrote:<br>
+Anyway, there are also some other issues that Tom, Dave, and I have beendiscussing that may have some impact on all this data. One effectalmost certainly be the elimination of two phase sample mode withRFIV in both VNWA and myVNA.&lt;&lt;&lt;&lt;&lt; The complies with my conclusion on page 11 written in RedYou include CDS in your conclusion on page 11:&quot;Conclusion: Basic mode and Harmonic Suppression mode 4 samples are not suited for RF-IV Testhead measuring high Q coils.&quot;I don&#x27;t agree re four phase sample Q measurements.Two phase sample mode will be eliminated from RFIV unless a rationalmethod for handling detector offset in the V/I ratios can be foundwhich doesn&#x27;t seem likely. But four and more phase samples neatlyeliminate the detector offset.So, CDS will not be eliminated from RFIV. CDS results in a max Q errorof about 25% per your data. 25% error is acceptable in many cases, particularlyfor parameters like Q. For example, the difference between a Q of 130 vs 105 may make a very small change, less than 0.1 dB, in the insertion loss of a filter where the inductor gets used. Sometimes one cares about 0.1 dB insertionloss like when the power level is 1000 watts and the 23 watts dissipated in thecoil will melt it! At other times, say in a receive filter, 0.1 dB error may notbe terribly important. It is up to the user to assess these things.When I perform measurements like this, I sometimes start with a test procedurethat ensures best accuracy initially, likely at the expense of increased testtime. Then I make changes that decrease test time and try to assess accuracychanges in the process. I stop making changes when I get to an acceptabletrade-off between accuracy and test time.In the specific case of Q measurements, I don&#x27;t recall ever trying two orfour phase samples and jumped immediately to eight samples based on priorexperience. So I was not aware that two or four had adverse effects onaccuracy. Thanks for pointing that out.BTW, it is probably my eyes but I am unable to read any of the yellownotations on the plots in your PDF.73,Paul N2PK</div>
+                    <div class="thread-nav"><a href="6739.html">&larr; Previous: SV: SV: [N2PK-VNA] Re: Extensive test of the RF-IV</a><a href="6741.html">Next: Re: Extensive test of the RF-IV Testhead &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6705.html">
+                    <div class="message-subject">Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6706.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6707.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6708.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6709.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6710.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6711.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6712.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - May 28, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6713.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6714.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6715.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6716.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6717.html">
+                    <div class="message-subject">Re: SV: SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6718.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6719.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6720.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6735.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6736.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6737.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6738.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6739.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6740.html">
+                    <div class="message-subject">SV: SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6741.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 04, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6742.html">
+                    <div class="message-subject">SV: [N2PK-VNA] Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jun 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6743.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 05, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6744.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 10, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6750.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 11, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6753.html">
+                    <div class="message-subject">Re: Extensive test of the RF-IV Testhead</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 13, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

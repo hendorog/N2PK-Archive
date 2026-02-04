@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Fast v Slow detectors - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/01/index.html">January</a> <span>/</span> Message #1368
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Fast v Slow detectors</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 17, 2006 at 04:41</div>
+                            <div><strong>Message:</strong> #1368</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob,<br>
+Sorry to be slow in getting back to you - recent PC problems here.<br>
+<div class="quote"><br>
+&gt; Are there circumstances in which the slower 2410 remains superior, or<br>
+&gt; should &gt; the 2440 with it&#x27;s benefits to instrument speed now become the ADC of &gt; choice?<br>
+</div><br>
+My short answer is - use the 2440. Here&#x27;s some background.<br>
+So far, I have not found any test conditions where the narrower analog<br>
+bandwidth of the slow/2410 detector vs the wider analog bandwidth of my<br>
+implementation of the fast/2440 detector offers any measurable benefit. It seems that the<br>
+digital bandwidth dominates performance for test conditions used to date. The<br>
+digital \ bandwidth of the fast/2440 ADC is rate dependent where the 2410&#x27;s is fixed.<br>
+I DO recommend the wider analog bandwidth used in my implementation of the fast/2440 detector vs Greg&#x27;s (W8WWV), as mine provides the greatest<br>
+sweep speeds for a given accuracy.<br>
+That said, however, leaving or returning the fast detector analog bandwidth to be the same as the slow detector, as Greg did, provides an option later on, if some condition IS found where the narrower analog bandwidth is<br>
+beneficial.<br>
+There are also some subtle power line notch differences between the two ADCs with the fast ADC at its slowest rate, but again I haven&#x27;t found any<br>
+conditions where that has a measurable effect.<br>
+Beyond hardware considerations then, the user is faced with software<br>
+compatibility issues.<br>
+My DOS software has some fast single &amp; dual fast/slow detector support, but it needs to be improved.<br>
+It appears that Exeter provides slow &amp; fast single detector support.<br>
+Maybe Greg, W8WWV, will comment further.<br>
+ VNA4win does not formally support the fast detector nor does it support<br>
+dual detectors. But I believe it will work at a fixed 880 Hz ADC sampling<br>
+rate as does my original slow detector software. The reason for this is that, if the<br>
+software doesn&#x27;t formally set the fast ADC rate, the ADC will default to the 880<br>
+Hz rate. Maybe Ian, GM3SEK, or Roger, G4PMK, will comment further.<br>
+I have no info on WINVNA, but maybe Joakim, OZ1DUG, can comment as well.<br>
+--<br>
+73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="1367.html">&larr; Previous: Low Jitter/Phase noise XO&#x27;s , where to buy 1</a><a href="1369.html">Next: Re: Resistance measurements &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1365.html">
+                    <div class="message-subject">Fast v Slow detectors</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Henderson</span> - Jan 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1368.html">
+                    <div class="message-subject">Re: Fast v Slow detectors</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 17, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1371.html">
+                    <div class="message-subject">Re: Fast v Slow detectors</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Henderson</span> - Jan 17, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1372.html">
+                    <div class="message-subject">Re: Fast v Slow detectors</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 17, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

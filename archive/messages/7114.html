@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Ivan&#x27;s 5.2 PCB commissioning - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/02/index.html">February</a> <span>/</span> Message #7114
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Ivan&#x27;s 5.2 PCB commissioning</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> roberthend2000</div>
+                            <div><strong>Date:</strong> February 06, 2012 at 10:12</div>
+                            <div><strong>Message:</strong> #7114</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul<br>
+A very useful exercise.<br>
+No solution yet but certainly a pointer towards the problem.<br>
+I measured both RF DDS and LO levels when terminated via their associated detector inputs.<br>
+Freq, RF DDS, LO (both)<br>
+50k, 0.91, 0.5 500K, 0.68, 0.5 1M, 0.4, 0.5 5M, 0.1, 0.45 10M, 0.235, 0.36 20M, 0.32, 0.26 30M, 0.36, 0.17 40M, 0.32, 0.14 50M, 0.31, 0.11 60M, 0.24, 0.08<br>
+Profile of RF DDS looks distinctly odd.<br>
+I think I would expect to see RF DDS at roughly twice LO DDS level throughout the range, whereas it appears attenuated from 50kHz up to about 20MHz and boosted from 40MHz up.<br>
+Some serious attenuation at 5MHz!<br>
+Terminated RF DDS in 50R load and measured again.<br>
+Freq, RF DDS, LO (both)<br>
+50k, 0.94, 0.5 500k, 1.0, 0.5 1M, 1.0, 0.5 5M, 0.9, 0.45 10M, 0.68, 0.36 20M, 0.45, 0.26 30M, 0.3, 0.17 40M, 0.24, 0.14 50M, 0.2, 0.11 60M, 0.15, 0.08<br>
+That looks more like it.<br>
+This seems to suggest the problem is at the RF DDS input of both detectors.<br>
+As you suggested earlier, both detectors were assembled at the same time, so it is unsurprising both suffer the same ill.<br>
+It appears I have at least one inappropriate component in each RF DDS det input.<br>
+Would you care to hazard a guess based on the above which it is likely to be?<br>
+Regards<br>
+Bob, 5B4AGN<br>
+ --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Bob, &gt;<br>
+<div class="quote"><br>
+&gt; OK on unterminated RF DDS levels, you might check it with scope &gt; with the RF DDS is connected to a detector and that checks two &gt; things at once. &gt;<br>
+&gt; On 02/06/12 1515, roberthend2000 wrote: &gt; &gt; Disconnecting the coax leads from the early VNA then attaching them to the new VNA, a mysterious peak in leakage at -49dB centred on 16.8MHz appears. &gt; &gt; &gt; &gt; Very curious. &gt;<br>
+&gt; Indeed, maybe an open shield somewhere? &gt;<br>
+&gt; Lousy noise floor is curious as well. Shouldn&#x27;t be &gt; that bad even all unshielded. &gt;<br>
+&gt; 73, &gt; Paul N2PK &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7113.html">&larr; Previous: Re: Ivan&#x27;s 5.2 PCB commissioning</a><a href="7115.html">Next: Re: Ivan&#x27;s 5.2 PCB commissioning &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7102.html">
+                    <div class="message-subject">Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 05, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7103.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 05, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7104.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 05, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7105.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 05, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7106.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7107.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7108.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7109.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7110.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7111.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7112.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7113.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7114.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7115.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7116.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7117.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7118.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7119.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7120.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7121.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7122.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Feb 06, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7124.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 07, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7125.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">w4zcb</span> - Feb 07, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7126.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Feb 07, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7129.html">
+                    <div class="message-subject">Re: Ivan&#x27;s 5.2 PCB commissioning</div>
+                    <div class="message-meta">
+                        <span class="author">Paul</span> - Feb 07, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

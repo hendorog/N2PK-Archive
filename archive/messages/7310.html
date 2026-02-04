@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Attenuator for the N2PK VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/03/index.html">March</a> <span>/</span> Message #7310
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Attenuator for the N2PK VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> March 11, 2012 at 07:53</div>
+                            <div><strong>Message:</strong> #7310</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Harry,<br>
+ On 03/11/12 1319, harry wang wrote:<br>
+<div class="quote"><br>
+&gt; It is exactly what you mentioned. &gt; I previously constructed a swithing matrix and found the performance degraded a lot for return loss. &gt; Your experience is really good. Would you advise me the value of the resistor you added? &gt; I may try in the future.<br>
+</div><br>
+The value of the shunt resistor depends on the insertion loss of the switch you are using. First you must determine Rsw from the specified insertion loss or you can measure it. Say you have pairs of switches in cascade. Terminate the 2nd switch in a good 50 ohms and measure Rin at the input to the first switch. Since you have two switches in series, Rin = 50+2*Rsw. Solve for Rsw. This calculation assumes you are making the measurements at relatively low frequencies so that other switch parameters are not as significant as the switch (on) resistance.<br>
+Then work the T network attenuator formulas in reverse - i.e. solve for Rshunt so that the input impedance of the attenuator is still 50 ohms. You can also simply calculate various low dB 50 ohm attenuators until the computed value for each series resistance in the T matches your measured Rsw. Rshunt will typically be a fairly high value for good low loss switches.<br>
+BTW, in addition to improving return loss, the other effect of adding Rshunt is to approximately double the insertion loss as specified for a pair of cascaded switches alone. That is the price you pay for improved return loss.<br>
+After you have calculated Rshunt and inserted it into your circuit where needed, you can of course then verify that it works as expected by measuring the return loss and the insertion loss.<br>
+73, Paul N2PK</div>
+                    <div class="thread-nav"><a href="7309.html">&larr; Previous: Re: Attenuator for the N2PK VNA</a><a href="7311.html">Next: Re: Attenuator for the N2PK VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7304.html">
+                    <div class="message-subject">Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7305.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7306.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7307.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">harry wang</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7308.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7309.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7310.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7311.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7312.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7313.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7314.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7315.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7316.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7317.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7318.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7351.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Apr 02, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

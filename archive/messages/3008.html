@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF Check Program - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/12/index.html">December</a> <span>/</span> Message #3008
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>RF Check Program</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 18, 2007 at 02:36</div>
+                            <div><strong>Message:</strong> #3008</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I have written a DOS VNA program that will enable any single and dual detector VNA user to quite simply verify certain<br>
+RF critical aspects of his VNA build with no additional test equipment. It just requires three precision resistors mounted on<br>
+on the three pairs of RF connectors used in his VNA to form three known DUTs.<br>
+Here is a program overview of my &quot;RFChk&quot; program:<br>
+Self-test of VNA Source Voltage and Source &amp; Detector Return<br>
+Losses vs log(freq) <br>
+Uses 0/90 deg ADC voltages for three transmission DUTs: 1. Open Detector (no DUT) 2. THRU DUT (DUT1) 3. RESISTOR DUT - series resistor about 50 ohms, user specified values (DUT2) 4. ATTENUATOR DUT: series resistor about 270 ohms, shunt resistor on Det side    about 12 ohms (DUT3) 5. DUTs are attached directly to the RF DDS connector 6. DUTs are ideally &#x27;insertable&#x27; with a connector of each sex. Other program features: 1. Data averaging is fixed at n=5. 2. Detector rate is fixed as slowest rate. 3. ADC delay is fixed at 20 ms. 4. The frequencies are fixed at 101 points and linearly distributed    over log(0.05) to log(60). 5. Return losses are with respect to Zo=50 ohms. Each detector of a dual detector VNA can be tested. Writes the data to a file. Default is RFCHK.DAT<br>
+If anyone is interested in trying this program out, please contact me off-list.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3007.html">&larr; Previous: New VNA4win</a><a href="3009.html">Next: MO group buy &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

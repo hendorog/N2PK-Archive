@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USB and Exeter - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/05/index.html">May</a> <span>/</span> Message #1869
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>USB and Exeter</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> May 22, 2006 at 07:55</div>
+                            <div><strong>Message:</strong> #1869</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Sorry - hit send too soon<br>
+I took a look at exeter. I had not noticed but it uses the VNAccess<br>
+DLL and (whilst not optimal) it is possible to implement a<br>
+replacement DLL that drives the USB interface natively.<br>
+Doing this I get the following. The trace was 500 points, 10 to 60<br>
+MHz, delays all set to zero, transmission mode. PC running Xp. ADC<br>
+set to 880 Hz mode.<br>
+With userport 1.0 (parallel) a sweep takes 2.1 seconds. With VNAccess replacement and USB code still takes the same at 2.1<br>
+seconds<br>
+When averaging 3 sweeps, Parallel takes 5.6 seconds and USB takes 6<br>
+seconds. It would be nice to get VNAccess to tell the USB code to<br>
+average 3 times by itself to get rid of this but at the API provided<br>
+there is no way to know that that is what exeter wants to do.<br>
+Has anyone else played with VNAccess for other purposes? I don&#x27;t<br>
+really want to do a full emulation of features that Exeter does not<br>
+use.<br>
+Oh, by the way, I still have a few bugs to iron out yet - I&#x27;ll post<br>
+the code and corresponding source code when it is finished. To use<br>
+it just replace VNAccess.dll with the new one. The interface is the<br>
+same.<br>
+Regards<br>
+Dave</div>
+                    <div class="thread-nav"><a href="1868.html">&larr; Previous: USB Interface, PCBs and Exeter</a><a href="1870.html">Next: USB voltage converter &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1869.html">
+                    <div class="message-subject">USB and Exeter</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - May 22, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1875.html">
+                    <div class="message-subject">OT Capacitors in an Butterworth filter</div>
+                    <div class="message-meta">
+                        <span class="author">Michael Rubitschka</span> - May 23, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1876.html">
+                    <div class="message-subject">Re: OT Capacitors in an Butterworth filter</div>
+                    <div class="message-meta">
+                        <span class="author">Leon Heller</span> - May 23, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1879.html">
+                    <div class="message-subject">Re: OT Capacitors in an Butterworth filter</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - May 23, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

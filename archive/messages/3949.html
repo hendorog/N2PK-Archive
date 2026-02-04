@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Transverter boards - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/09/index.html">September</a> <span>/</span> Message #3949
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Transverter boards</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> left@rogers.com</div>
+                            <div><strong>Date:</strong> September 04, 2008 at 09:56</div>
+                            <div><strong>Message:</strong> #3949</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Tom,<br>
+no thank<br>
+you, :o)<br>
+I will let somebody else do it. Also, a good squarer would not produce much of a second harmonic, would not it?<br>
+ regards, iVM<br>
+<br>
+--- On Thu, 9/4/08, tom_iphi  wrote:<br>
+<div class="quote"><br>
+&gt; From: tom_iphi  &gt; Subject: [N2PK-VNA] Re: Transverter boards &gt; To: N2PK-VNA@yahoogroups.com &gt; Received: Thursday, September 4, 2008, 2:56 PM &gt; Hi Ivan, &gt;<br>
+&gt; work with the second harmonic instead of the third, then &gt; you get away<br>
+&gt; with 4 sample CDS and you can still sweep a 2ms per &gt; datapoint, which<br>
+&gt; should be realtime enough. &gt;<br>
+&gt; 73&#x27;s Tom &gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot; &gt;  wrote: &gt; &gt; &gt; &gt; Hi Tom, &gt; &gt;<br>
+&gt; &gt; Yes this should work. I may take a closer look when &gt; have time.<br>
+&gt; Working via<br>
+&gt; &gt; harmonics has a drawback though - time required to do &gt; a sweep is<br>
+&gt; much<br>
+&gt; &gt; longer. Working live (to tune a filter for instance) &gt; in such system<br>
+&gt; may<br>
+&gt; &gt; become a frustrating experience. Still better than &gt; nothing. &gt; &gt;<br>
+&gt; &gt; Regards, &gt; &gt; Ivan &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; ----- Original Message -----<br>
+&gt; &gt; From: &quot;tom_iphi&quot;  &gt; &gt; To:  &gt; &gt; Sent: Wednesday, September 03, 2008 2:34 AM &gt; &gt; Subject: [N2PK-VNA] Re: Transverter boards &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; &gt; Hi Ivan, &gt; &gt; &gt; &gt; &gt; &gt; I try to express my self clearer so you may see &gt; what I see ;-) &gt; &gt; &gt; &gt; &gt; &gt; TX output of N2PK-VNA is e.g. 30...60MHz. &gt; &gt; &gt; &gt; &gt; &gt; Following a 1.3GHz transverter, which does the &gt; following. &gt; &gt; &gt; &gt; &gt; &gt; 1. Tripling to 90...180MHz with e.g. a squarer. &gt; &gt; &gt; 2. blocking all but the 3rd harmonic. &gt; &gt; &gt; 3. Mixing the 3rd harmonic up to say &gt; 1210...1300MHz + image<br>
+&gt; filtering &gt; &gt; &gt; =&gt; TX output &gt; &gt; &gt; RX Input =&gt; &gt; &gt; &gt; 4. Mix down 1210...1300MHz to 90...180MHz. &gt; &gt; &gt; 5. Feed these 90...180MHz into the N2PK RX input &gt; and set the<br>
+&gt; software &gt; &gt; &gt; to detect 3rd harmonic. &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Should work, what do you think? &gt; &gt; &gt; &gt; &gt; &gt; 73&#x27;s Tom &gt; &gt; &gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan &gt; Makarov&quot;  wrote: &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; Hi Tom, &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; I still see a difference. Paul used the &gt; harmonics produced<br>
+&gt; directly &gt; &gt; &gt; by the &gt; &gt; &gt;&gt; RF DDS. A squaring circuit was needed BTW if &gt; I got the concept &gt; &gt; &gt; right, &gt; &gt; &gt;&gt; because the RF DDS anti-aliasing filter was &gt; limiting the spectrum &gt; &gt; &gt; to 60MHz. &gt; &gt; &gt;&gt; Since my comment re hardware changes. We &gt; can&#x27;t arrive to 1300MHz &gt; &gt; &gt; riding the &gt; &gt; &gt;&gt; RF DDS harmonics, too far. &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; Now say there is a UHF Transverter in between &gt; to do both Up- and &gt; &gt; &gt;&gt; Downconversion. Which harmonics you would you &gt; use here and how?<br>
+&gt; The &gt; &gt; &gt; 400MHz &gt; &gt; &gt;&gt; LO harmonics or again use a squarer (or &gt; trippler of some kind) to &gt; &gt; &gt; multiply &gt; &gt; &gt;&gt; the mixed (LO+RF DDS) Upconverter output? &gt; What about the &gt; &gt; &gt; downconverter &gt; &gt; &gt;&gt; path-how do we arrive to 400-ish MHz from &gt; 1300? &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; The MC1496 mixer IC bandwidth is about &gt; 260MHz, so not much space &gt; &gt; &gt; for &gt; &gt; &gt;&gt; harmonics here anyways. 2m still fits with &gt; CDS, as you mentioned &gt; &gt; &gt; but that is &gt; &gt; &gt;&gt; all. &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; May be you see what I do not. &gt; &gt; &gt;&gt; ;o) &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; Thks, &gt; &gt; &gt;&gt; Ivan &gt; &gt; &gt;&gt; VE3iVM &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; ----- Original Message -----<br>
+&gt; &gt; &gt;&gt; From: &quot;tom_iphi&quot;  &gt; &gt; &gt;&gt; To:  &gt; &gt; &gt;&gt; Sent: Tuesday, September 02, 2008 10:46 AM &gt; &gt; &gt;&gt; Subject: [N2PK-VNA] Re: Transverter boards &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt; Hi Ivan, &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; if you use the 3rd harmonic detection, &gt; no change in the VNWA &gt; &gt; &gt; itself &gt; &gt; &gt;&gt; &gt; neither in the software is required. As &gt; far as I know, together &gt; &gt; &gt; with &gt; &gt; &gt;&gt; &gt; the higher order CDS the harmonic &gt; detection has been<br>
+&gt; implemented &gt; &gt; &gt; in &gt; &gt; &gt;&gt; &gt; the sowtware. Of course, you need to &gt; modify the transverter to &gt; &gt; &gt; first &gt; &gt; &gt;&gt; &gt; triple the TX signal, convert it and bix &gt; down to 3x the TX<br>
+&gt; signal. &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; That&#x27;s the same technique that Paul &gt; used to sweep a 2m<br>
+&gt; bandpass. &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; 73&#x27;s Tom &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; --- In N2PK-VNA@yahoogroups.com, &gt; &quot;Ivan Makarov&quot;  wrote: &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt;&gt; Hi Tom, &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt;&gt; I understand that would require &gt; changes in hardware and<br>
+&gt; software &gt; &gt; &gt;&gt; &gt; and become &gt; &gt; &gt;&gt; &gt;&gt; a project in itself. &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt;&gt; Ivan &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt;&gt; ----- Original Message -----<br>
+&gt; &gt; &gt;&gt; &gt;&gt; From: &quot;tom_iphi&quot; &gt;  &gt; &gt; &gt;&gt; &gt;&gt; To:  &gt; &gt; &gt;&gt; &gt;&gt; Sent: Tuesday, September 02, 2008 &gt; 2:05 AM &gt; &gt; &gt;&gt; &gt;&gt; Subject: [N2PK-VNA] Re: Transverter &gt; boards - Email found in &gt; &gt; &gt; subject &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt;&gt; &gt; Hi Ivan, &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt;&gt; &gt; you could detect e.g. the 3rd &gt; harmonic. Then your 60MHz span &gt; &gt; &gt; would &gt; &gt; &gt;&gt; &gt;&gt; &gt; turn into a 180MHz span. You &gt; could also separate the images<br>
+&gt; by &gt; &gt; &gt;&gt; &gt;&gt; &gt; detuning the two DDSes. &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt;&gt; &gt; Good enough? &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt;&gt; &gt; 73&#x27;s Tom DG8SAQ &gt; &gt; &gt;&gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt;&gt; &gt; P.S. Software is making good &gt; progress &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; &gt; &gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; ------------------------------------ &gt;<br>
+&gt; Yahoo! Groups Links &gt;<br>
+&gt;<br>
+&gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3948.html">&larr; Previous: Re: Transverter boards</a><a href="3950.html">Next: Re: Transverter boards &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3922.html">
+                    <div class="message-subject">Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3923.html">
+                    <div class="message-subject">Transverter boards - Email found in subject</div>
+                    <div class="message-meta">
+                        <span class="author">marc olanie</span> - Sep 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3924.html">
+                    <div class="message-subject">Re: Transverter boards - Email found in subject</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Sep 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3925.html">
+                    <div class="message-subject">Re: Transverter boards - Email found in subject - Email found in sub</div>
+                    <div class="message-meta">
+                        <span class="author">marc olanie</span> - Sep 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3926.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3928.html">
+                    <div class="message-subject">Re: Transverter boards - Email found in subject</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Sep 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3929.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3931.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Sep 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3936.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3937.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 02, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3938.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Sep 03, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3941.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 03, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3942.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 03, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3948.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Sep 04, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3949.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Sep 04, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3950.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 04, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3951.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 04, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3952.html">
+                    <div class="message-subject">Re: Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 04, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8876.html">
+                    <div class="message-subject">Transverter boards</div>
+                    <div class="message-meta">
+                        <span class="author">gibmelson01</span> - Nov 12, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

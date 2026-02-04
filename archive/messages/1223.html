@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slow vs Fast Detector Responses to Ambient Signals - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/12/index.html">December</a> <span>/</span> Message #1223
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Slow vs Fast Detector Responses to Ambient Signals</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 18, 2005 at 07:14</div>
+                            <div><strong>Message:</strong> #1223</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I ran a few simpler tests than I had planned at one time to evaluate detector response to ambient, potentially interfering, signals as might occur in antenna testing. In these tests, the frequency separation was varied as well as the conversion rate of the fast detector.<br>
+ What follows is a summary of the test results.<br>
+ Based on these results, I think it&#x27;s reasonable to conclude that there&#x27;s little to be gained by using the slow detector over the fast detector in antenna measurements.<br>
+As noted  on my website, &quot;If needed for extreme cases, higher levels of ambient immunity can be secured by combinations of various means: a) increased (desired) generator signal,<br>
+b) added attenuation between the bridge and the detector, c) a high-pass, bandpass, or<br>
+notch filter between the bridge and the detector, or d) a similar filter between the bridge and the antenna. If the instrument is calibrated with the filter in place, then even quite<br>
+substantial amplitude or phase errors in the filter will not affect the measurement.&quot;<br>
+Test Date: 12/18/05 SCP-2-1 LO pwr splitter and LO xfmr T1-6T bridge REF12 program (pre-release REFL w/ mods for Det#2) data in AMBSIGS.DAT VNA swept from 1.690 to 1.800 MHz in 1 kHz steps Ambient (potentially interfering) signal is a carrier at 1.69 MHz (earlier tests     with 100% AM modulation showed little difference) For the fast detector, rate=1 is the slowest and 10 is the fastest Delta F is the difference between the VNA test frequency and the ambient signal The &#x27;slow&#x27; detector operates at a fixed rate which is comparable to the slowest rate on the variable rate &#x27;fast&#x27; detector.<br>
+Load #1: -------    Nominal 50 ohms comprised of: 9.9/7.8 dB dB SMA attenuators + 2ft 85 mil 50 ohm    semi-rigid coaz + 3/3/6 dB Weinschel 50 watt attenuators + FT1000MP (enabled for<br>
+   general coverage xmit)         <br>
+Ambient signal:<br>
+   MP on CW at 1.69 MHz at receive, 1 w, and 7.7 w corresponding to 0.00, 0.63, and 1.75 Vpp    respectively ambient signal level at the bridge DUT port which presents a 50    ohm load to the DUT.<br>
+      ms            Vpp.  ------------  Measured VSWR at Various Delta F&#x27;s --------------  Det Delay Rate Avg Amb.   0 kHz   1 kHz   5 kHz   10 kHz  15 kHz  20 kHz  50 kHz 110 kHz ---- ----- ---- --- ----  ------- ------- ------- ------- ------- ------- ------- ------- Slow  20    N/A  1  0.00    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   &quot;  0.63    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   &quot;  1.75    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03                                                                          <br>
+Fast   1     1   1  0.00    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   &quot;  0.63    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   &quot;  1.75    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03                                                                          <br>
+Fast   1     5   1  0.00    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   &quot;  0.63    1.25    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   5  0.63    1.08    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   1  1.75   -2.51    1.03    1.03    1.03    1.03    1.03    1.03    1.03<br>
+                                                                         <br>
+Fast   1    10   1  0.00    1.03    1.03    1.03    1.03    1.03    1.03    1.03    1.03   &quot;    &quot;     &quot;   &quot;  0.63    3.68   -9.89    2.77    1.11    1.22    1.02    1.03    1.03   &quot;    &quot;     &quot;   5  0.63    8.56    1.27    2.05    1.06    1.12    1.02    1.03    1.03   &quot;    &quot;     &quot;   1  1.75   11.6    -2.05   -4.79    1.31    1.55    1.02    1.03    1.03  <br>
+ Load #2 (simulated phased array element impedance): --------------------------------------------------    Nominal 25 ohms, phase shifted thru a short length of 50 ohm coax, comprised of:    approx 11 ft of 141 mil semi-rigid 50 ohm coax to an SMA tee which is terminated in    a 50 ohm SMA load and also Load #1 (w/o the 85 mil semi-rigid coax)<br>
+   coverage xmit)   <br>
+Ambient signal:<br>
+   Same as for Load #1   <br>
+      ms            Vpp.  -------------  Measured R+jX at Various Delta F&#x27;s --------------  Det Delay Rate Avg Amb.     1 kHz        3 kHz        10 kHz       30 kHz      110 kHz ---- ----- ---- --- ----  ------------ ------------ ------------ ------------ ------------ Slow  20    N/A  1  0.00   26.02+j6.31  26.02+j6.32  26.03+j6.35  26.04+j6.42  26.09+j6.71   &quot;    &quot;     &quot;   &quot;  0.08   25.85+j6.36  25.86+j6.36  25.86+j6.39  25.88+j6.46  25.94+j6.75   &quot;    &quot;     &quot;   &quot;  0.63   25.82+j6.36  25.82+j6.36  25.82+j6.39  25.84+j6.46  25.90+j6.76  <br>
+  &quot;    &quot;     &quot;   &quot;  1.60   25.92+j6.35  25.92+j6.36  25.93+j6.39  25.94+j6.46  26.00+j6.75                        <br>
+Fast   1     1   1  0.00   25.98+j6.33  25.98+j6.34  25.99+j6.36  26.00+j6.44  26.06+j6.73   &quot;    &quot;     &quot;   &quot;  0.08   25.98+j6.34  25.98+j6.34  25.98+j6.37  26.00+j6.44  26.06+j6.73   &quot;    &quot;     &quot;   &quot;  0.63   25.85+j6.35  25.85+j6.36  25.85+j6.39  25.86+j6.47  25.92+j6.76<br>
+  &quot;    &quot;     &quot;   &quot;  1.60   25.98+j6.34  25.98+j6.35  25.98+j6.37  25.99+j6.45  26.05+j6.74                        <br>
+Fast   1     5   1  0.00   25.84+j6.35  25.84+j6.36  25.85+j6.39  25.85+j6.46  25.93+j6.75   &quot;    &quot;     &quot;   &quot;  0.09   25.85+j6.35  25.85+j6.37  25.85+j6.39  25.87+j6.46  25.93+j6.75   &quot;    &quot;     &quot;   &quot;  0.64   25.70+j6.33  25.78+j6.36  25.79+j6.40  25.81+j6.47  25.87+j6.77   &quot;    &quot;     &quot;   &quot;  1.60   25.75+j6.12  25.82+j6.37  25.84+j6.40  25.85+j6.47  25.91+j6.77   &quot;    1     5   1  0.00   25.74+j6.37  25.75+j6.38  25.75+j6.40  25.74+j6.48  25.83+j6.77 (repeat)  <br>
+Note that much of the reactance changes here with offset are due to the VNA test frequency changing instead of the ambient signal frequency changing to create the offset.<br>
+ Some probable sources of 2nd order (small) load impedance variations: 1. MP receive vs transmit impedances 2. transmit impedance changing with output power 3. output power causing attenuator heating, in turn, causing resistance changes 4. contact resistance variations<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="1222.html">&larr; Previous: Re: Power Supply G4AXX version</a><a href="1224.html">Next: Re: Slow vs Fast Detector Responses to Ambient Sig &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1223.html">
+                    <div class="message-subject">Slow vs Fast Detector Responses to Ambient Signals</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1224.html">
+                    <div class="message-subject">Re: Slow vs Fast Detector Responses to Ambient Signals</div>
+                    <div class="message-meta">
+                        <span class="author">japerlick@aol.com</span> - Dec 18, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

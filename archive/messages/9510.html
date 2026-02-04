@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Attenuators control - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2019/index.html">2019</a> <span>/</span> <a href="../2019/02/index.html">February</a> <span>/</span> Message #9510
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Attenuators control</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> G. Canale</div>
+                            <div><strong>Date:</strong> February 11, 2019 at 03:35</div>
+                            <div><strong>Message:</strong> #9510</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi<br>
+<br>
+ I do not understand why if I test the I/O using the oscilloscope<br>
+<br>
+ I see the level going up and down .<br>
+<br>
+ Gianfranco<br>
+<br>
+Il 11/02/2019 09:03, Marc OLANIE<br>
+<br>
+ Marc.olanie@... [N2PK-VNA] ha scritto:<br>
+<br>
+  <br>
+<br>
+Hi Gianfranco<br>
+<br>
+A scope cannot<br>
+<br>
+ directly « see » an open collector output. The<br>
+<br>
+ triggering of the attenuator is done with a gnd level.<br>
+<br>
+  <br>
+<br>
+You always can<br>
+<br>
+ verify the change of state of each pin if you apply a<br>
+<br>
+ +3.3V voltage on this pin<br>
+<br>
+ VIA A 5K OR 10K PULL-UP RESISTOR (never<br>
+<br>
+ directly).<br>
+<br>
+ The state of the<br>
+<br>
+ pin will change from 5V (inactive) to 0 V/GND (active)<br>
+<br>
+ depending on the software commands.<br>
+<br>
+If you have a look<br>
+<br>
+ at the general connection diagram at<br>
+<br>
+ <a href="http://www.makarov.ca/download/vna/v5/Board%20v5%20connection%20diagram.pdf" target="_blank" rel="noopener">http://www.makarov.ca/download/vna/v5/Board%20v5%20connection%20diagram.pdf</a><br>
+<br>
+you’ll obtain all<br>
+<br>
+ infos concerning these O.C. outputs.<br>
+<br>
+ Beware, these<br>
+<br>
+ output are not buffered and cannot drive a relay or<br>
+<br>
+ any important load.<br>
+<br>
+ Cheers<br>
+<br>
+Marc f6itu<br>
+<br>
+  <br>
+<br>
+  <br>
+<br>
+  <br>
+<br>
+De :<br>
+<br>
+ N2PK-VNA@yahoogroups.com<br>
+<br>
+ <br>
+<br>
+Envoyé : lundi 11 février 2019 08:36<br>
+<br>
+ À : N2PK-VNA@yahoogroups.com<br>
+<br>
+ Objet : [N2PK-VNA] Attenuators control<br>
+<br>
+  <br>
+<br>
+ <br>
+<br>
+Hi,<br>
+<br>
+ I am upgrading my VNA  with a S<br>
+<br>
+ Parameter Set ( thanks to Ivan )<br>
+<br>
+and an attenuator with 3 cells<br>
+<br>
+ that I am going to build.<br>
+<br>
+To understand the interface <br>
+<br>
+ needed to control  the relay (I will not use<br>
+<br>
+  latching relay)<br>
+<br>
+of the attenuator  I tested,<br>
+<br>
+  with the oscilloscope, the output of the USB<br>
+<br>
+interface.<br>
+<br>
+Apparently no signal.<br>
+<br>
+Checking the output with the<br>
+<br>
+ test  I/O function of the myVNA(G8KBB ) software<br>
+<br>
+ everything seems in order.<br>
+<br>
+ May be I am not setting<br>
+<br>
+ correctly the functions of the software.<br>
+<br>
+Can anybody give a suggestion ?<br>
+<br>
+Thanks<br>
+<br>
+Regards<br>
+<br>
+IZ2ZNC<br>
+<br>
+ <br>
+<br>
+  <br>
+<br>
+ <br>
+<br>
+	<br>
+<br>
+		Mail priva di virus. www.avg.com</div>
+                    <div class="thread-nav"><a href="9509.html">&larr; Previous: Re: Attenuators control</a><a href="9511.html">Next: Re: Attenuators control &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9506.html">
+                    <div class="message-subject">Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">gianfrancocanale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9507.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9508.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9509.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9510.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9511.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9512.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9513.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Mail</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9514.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">gianfrancocanale</span> - Feb 13, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9515.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Mail</span> - Feb 13, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9516.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 14, 2019
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

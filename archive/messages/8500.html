@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: The N2PK - Return Loss (VSWR) and Power Mete r. - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/11/index.html">November</a> <span>/</span> Message #8500
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: The N2PK - Return Loss (VSWR) and Power Mete r.</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Dave</div>
+                            <div><strong>Date:</strong> November 03, 2014 at 22:23</div>
+                            <div><strong>Message:</strong> #8500</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Roderick:<br>
+<br>
+   Yes the cost changes some with time.  I use to to know how much<br>
+<br>
+ to charge for my projects.<br>
+<br>
+Dave - WB6DHW<br>
+<br>
+ <br>
+<br>
+ On 11/3/2014 3:32 PM, rodwall1234@... [N2PK-VNA] wrote:<br>
+<br>
+  <br>
+<br>
+Hi Dave,<br>
+<br>
+ Thanks for the idea of keeping the library in the<br>
+<br>
+ project folder. And adding the part number and supplier<br>
+<br>
+ for each component. Not sure I like the idea of adding<br>
+<br>
+ the part’s cost as wouldn’t that change with time?<br>
+<br>
+ Thanks for your comments,<br>
+<br>
+ Roderick, vk3yc.<br>
+<br>
+ From: N2PK-VNA@yahoogroups.com<br>
+<br>
+ Sent: ‎Monday‎, ‎November‎ ‎3‎, ‎2014<br>
+<br>
+ ‎8‎:‎11‎ ‎AM<br>
+<br>
+ To: N2PK-VNA@yahoogroups.com<br>
+<br>
+  <br>
+<br>
+Paul, Mark, etc:<br>
+<br>
+   I have been using Kicad for 7 years or so.  It<br>
+<br>
+ is open source, free as in beer,<br>
+<br>
+ multi-platform(Windows, Linux, and Mac).  It<br>
+<br>
+ does have a steep learning curve.  But, it is so<br>
+<br>
+ nice to have the pcb layout program use the<br>
+<br>
+ netlist generated from the schematic capture. <br>
+<br>
+ It also allows you to check for other errors<br>
+<br>
+ such as lines too close together, lines too<br>
+<br>
+ close to pads and of course if the lines are<br>
+<br>
+ connected to the right points.  You can change<br>
+<br>
+ the defaults to match those of your board house.<br>
+<br>
+   The weak point in Kicad is the supplied<br>
+<br>
+ libraries.  But, you can easily create your own<br>
+<br>
+ parts in the library editor. <br>
+<br>
+  As supplied, the resistor part shows a<br>
+<br>
+ rectangle.  Since I am used to the USA jagged<br>
+<br>
+ line for the resistor symbol, I created a new<br>
+<br>
+ resistor symbol.<br>
+<br>
+   When I start a new project, I create a<br>
+<br>
+ directory for that project.  I also create a<br>
+<br>
+ library of parts for that project stored in the<br>
+<br>
+ created directory.  Before or during drawing the<br>
+<br>
+ schematic, I go to the library editor and get<br>
+<br>
+ the part from a supplied library if available. <br>
+<br>
+ I then change libraries to the library I created<br>
+<br>
+ for the project and save the part there  If the<br>
+<br>
+ part is not available, I create it. Also, each<br>
+<br>
+ different resistor and capacitor value is a<br>
+<br>
+ different part.  I add 3 fields to the parts<br>
+<br>
+ definition.  One for part number,one for cost,<br>
+<br>
+ the 3rd for supplier for supplier.  If all parts<br>
+<br>
+ are properly set up, then creating a bill of<br>
+<br>
+ materials or parts list is one button push. <br>
+<br>
+ With everything in the one directory, it is a<br>
+<br>
+ simple to send the files to someone else and not<br>
+<br>
+ worry if their libraries are the same as yours.<br>
+<br>
+   For resistors and capacitors, I load an<br>
+<br>
+ existing part into the editor, then select<br>
+<br>
+ &quot;create new component from current one&quot;.  I then<br>
+<br>
+ only have to change the value, part number, and<br>
+<br>
+ cost.  I then save it into the library for the<br>
+<br>
+ new project.  <br>
+<br>
+  Kind of a pain to get everything set up<br>
+<br>
+ correctly, but if done right, the pcb layout<br>
+<br>
+ knows all the connections and has all the<br>
+<br>
+ correct footprints for the components.  Plus,<br>
+<br>
+ one button push creates a parts list.<br>
+<br>
+   If you need help, let me know.<br>
+<br>
+Dave - WB6DHW<br>
+<br>
+ <br>
+<br>
+On 11/2/2014 7:19 AM, Paul Christensen w9ac@...<br>
+<br>
+ [N2PK-VNA] wrote:<br>
+<br>
+  <br>
+<br>
+I agree that programs like ExpressPCB and<br>
+<br>
+ Pad2Pad bind the designer, but these<br>
+<br>
+ programs have helped many of us learn<br>
+<br>
+ schematic capture, net lists, and export<br>
+<br>
+ functions to PCB layout.  These programs<br>
+<br>
+ seem to be more intuitive for new users.  I<br>
+<br>
+ cannot tell you how many times I started<br>
+<br>
+ with a more advanced package, then gave up<br>
+<br>
+ out of frustration.  Apart from YouTube<br>
+<br>
+ videos, we’re often left to figure out these<br>
+<br>
+ complex programs on our own — or take<br>
+<br>
+ special evening courses at a local college.<br>
+<br>
+ I started two years ago with Pad2Pad.<br>
+<br>
+  You can see some of these designs on my<br>
+<br>
+ QRZ.com page.  Once I understood the<br>
+<br>
+ relationships involved with PCB design, I<br>
+<br>
+ moved on to more independent programs,<br>
+<br>
+ finally settling on DipTrace as my preferred<br>
+<br>
+ program.  It takes me from schematic capture<br>
+<br>
+ to SPICE simulation, then to the final board<br>
+<br>
+ layout.  <br>
+<br>
+ Paul, W9AC<br>
+<br>
+From:<br>
+<br>
+&quot;rodwall1234@...<br>
+<br>
+ [N2PK-VNA]&quot; <br>
+<br>
+ Reply-To:<br>
+<br>
+ Date:<br>
+<br>
+Sunday, November 2, 2014 at 7:28 AM<br>
+<br>
+ To:<br>
+<br>
+&quot;N2PK-VNA@yahoogroups.com&quot;<br>
+<br>
+ <br>
+<br>
+ Subject:<br>
+<br>
+Re: [N2PK-VNA] Re: The N2PK -<br>
+<br>
+ Return Loss (VSWR) and Power Mete r.<br>
+<br>
+  <br>
+<br>
+ Hi Marc,<br>
+<br>
+ Well it looks like you are<br>
+<br>
+ happy with KiCad. OK on not using<br>
+<br>
+ closed software and not being able<br>
+<br>
+ to export your designs. As<br>
+<br>
+ indicated I’ve started to learn<br>
+<br>
+ KiCad.<br>
+<br>
+Thanks,<br>
+<br>
+ Roderick, vk3yc.<br>
+<br>
+ From: N2PK-VNA@yahoogroups.com<br>
+<br>
+ Sent: Sunday, November<br>
+<br>
+ 2, 2014 8:38 PM<br>
+<br>
+ To: N2PK-VNA@yahoogroups.com</div>
+                    <div class="thread-nav"><a href="8499.html">&larr; Previous: Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) a</a><a href="8501.html">Next: Re: The N2PK - Return Loss (VSWR) and Power Mete r &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8477.html">
+                    <div class="message-subject">The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Oct 28, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8478.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 28, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8479.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Oct 28, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8480.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 28, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8481.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Oct 28, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8482.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 29, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8483.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Meter.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Oct 29, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8487.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">ab6wl</span> - Nov 01, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8488.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Nov 01, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8489.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Tregellas Family</span> - Nov 01, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8490.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Nov 02, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8491.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Nov 02, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8492.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Nov 02, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8493.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Christensen</span> - Nov 02, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8494.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Dave</span> - Nov 02, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8495.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Tregellas Family</span> - Nov 02, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8496.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Erkka Sointula</span> - Nov 03, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8497.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Nov 03, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8499.html">
+                    <div class="message-subject">Re: [N2PK-VNA] Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Nov 03, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8500.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Dave</span> - Nov 03, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8501.html">
+                    <div class="message-subject">Re: The N2PK - Return Loss (VSWR) and Power Mete r.</div>
+                    <div class="message-meta">
+                        <span class="author">Tregellas Family</span> - Nov 04, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

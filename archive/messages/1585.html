@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: USB powering of the VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/03/index.html">March</a> <span>/</span> Message #1585
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: USB powering of the VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> brian.flynn</div>
+                            <div><strong>Date:</strong> March 27, 2006 at 04:57</div>
+                            <div><strong>Message:</strong> #1585</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Ian White GM3SEK wrote:<br>
+<div class="quote"><br>
+&gt; g8kbb wrote: &gt;<br>
+&gt;Hi all &gt;<br>
+&gt; &gt;<br>
+&gt;I&#x27;m not sure what current the VNA takes from the USB port yet but &gt;<br>
+&gt;the specs allow for up to 0.5A from each port. As Ian (I think it &gt;<br>
+&gt;was) pointed out there is nothing to stop you doubling up ports &gt;<br>
+&gt;though. Maxim however point out that in practice you can normally &gt;<br>
+&gt;take even more (<a href="http://www.maxim-" target="_blank" rel="noopener">http://www.maxim-</a> &gt;<br>
+&gt;ic.com/appnotes.cfm/appnote_number/3241/ln/en). &gt;<br>
+&gt; I was only quoting Maxim... see below. &gt;<br>
+&gt; &gt;<br>
+&gt;Second, a USB interface can signal to the PC how much power it &gt;<br>
+&gt;needs. At the moment in the USB interface I have not set it to a &gt;<br>
+&gt;high value but I can set it to indicate that it wants lots of &gt;<br>
+&gt;current. If you then plug it into a low power port such as an &gt;<br>
+&gt;unpowered hub, Windows will pop up a dialog box telling you that it &gt;<br>
+&gt;is plugged into an inappropriate port that cannot provide the &gt;<br>
+&gt;necessary power. To make use of this however we need to tweak the &gt;<br>
+&gt;design slightly to allow the USB chip to power on the VNA once &gt;<br>
+&gt;windows has powered up the interface. This should be easy to do. &gt;<br>
+&gt; The key points seem to be the last section of the Maxim note, &quot;What Your &gt; Mom Didn&#x27;t Tell You About USB&quot;. Maxim - who are well placed to know the &gt; truth about this - point out that, in real life: &gt;<br>
+&gt; * Most USB hosts (PCs or independently powered hubs) do not limit the &gt; +5V output current at individual ports. For example, a four-port host &gt; might easily supply 2.0A out of the single port if the other three are &gt; not loaded. &gt;<br>
+&gt; * USB ports rarely (never) turn off power for anything less than a &gt; complete short. &gt;<br>
+&gt; The Maxim author concludes: &gt; &quot;So no matter what dialog takes place (or does not take place) between a &gt; USB peripheral and host, 5V (at either 500mA or 100mA, or even maybe 2A &gt; or more) will be available. This is born out by the appearance in the &gt; market of USB powered reading lights, coffee mug warmers, and other &gt; similar items that have no communication capability. They may not be &gt; &quot;compliant,&quot; but they do function.&quot; &gt;<br>
+&gt;<br>
+&gt; For us, the overall conclusion seems to be that a single USB port can &gt; comfortably supply enough current to power a VNA; and most PCs will do &gt; this without the VNA&#x27;s USB interface needing to start in a low-current &gt; mode and then &quot;ask permission&quot; to step up to 500mA. As Brian has found, &gt; in most cases it will just work. &gt;<br>
+&gt; Thanks, Brian - you&#x27;ve persuaded me to order an Elrasoft board and dig &gt; out those old BNC network cards... knew there&#x27;d eventually be a reason &gt; for saving them. &gt;<br>
+&gt; If there is any problem with the lack of local regulation on the +5V &gt; rail, a USB port would still have enough current capability to<br>
+</div><br>
+let us &gt; use a boost switching regulator to deliver 6V to the VNA, and then use a &gt; 5V linear LDO regulator to get a clean 5V rail for the VNA itself. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; --<br>
+&gt; 73 from Ian GM3SEK &gt;<br>
+&gt;<br>
+&gt; ------------------------------------------------------------------------ &gt; YAHOO! GROUPS LINKS &gt;<br>
+&gt;<br>
+</div><br>
+<br>
+ *<br>
+Visit your group &quot;N2PK-VNA &gt;<br>
+<br>
+ &quot; on the web. &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+ *<br>
+To unsubscribe from this group, send an email to: &gt;<br>
+<br>
+N2PK-VNA-unsubscribe@yahoogroups.com &gt;<br>
+<br>
+<div class="quote"><br>
+  &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+ *<br>
+Your use of Yahoo! Groups is subject to the Yahoo! Terms of &gt;<br>
+<br>
+ Service . &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt; ------------------------------------------------------------------------ &gt;<br>
+</div><br>
+ Dear Ian et al,<br>
+I have been learning a lot about the usb interface over the last two<br>
+weeks!<br>
+The PCs I have run my VNA off seem to have no difficulty in<br>
+chucking out at least 500 mA at about 5v.<br>
+There is a bit of variation from machine to machine on the actual voltage but I expect that is due<br>
+to the switcher in the PC itself. My Dell laptop produces about 4.7 V at<br>
+the VNA but that is possibly due to the 3 meter usb cable I have been<br>
+using. I have ordered a shorter one on Ebay and will see if that helps.<br>
+I think the Ideal solution for the vna is to have a small SMPS that<br>
+outputs a stable locally regulated 5v at the VNA end of the cable.<br>
+I will have a look at the maxim catalogue to see what they offer in that<br>
+area.<br>
+I need to also have a look at the outputs from the DDS to check<br>
+that they are not degraded by the power supply in any way. I will dig<br>
+out my SA when I get some more time.<br>
+While I appreciate that I may be pushing the envelope a bit with the USB<br>
+<br>
+power I have not noticed a degradation in the VNA, It still shows the<br>
+stopband rejection on ex PMR 10.7 MHz Xtal IF filters quite well.<br>
+73s<br>
+Brian, GM8BJF<br>
+--<br>
+Dr Brian W Flynn 15 Riselaw Crescent Edinburgh<br>
+EH10 6HN<br>
+Email<br>
+brian.flynn@...<br>
+Phone<br>
+(44) 0131 447 4043</div>
+                    <div class="thread-nav"><a href="1584.html">&larr; Previous: Re: USB powering of the VNA</a><a href="1586.html">Next: Re: USB powering of the VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1572.html">
+                    <div class="message-subject">USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">gm8bjf</span> - Mar 26, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1573.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Mar 26, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1574.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1576.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Brian Flynn</span> - Mar 26, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1577.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 26, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1578.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 26, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1579.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1583.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ian White GM3SEK</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1584.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ralf Schueler</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1585.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">brian.flynn</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1586.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Willis, MJ (Michael)</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1587.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1589.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1591.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Willis, MJ (Michael)</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1592.html">
+                    <div class="message-subject">Re: USB powering of the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Mar 27, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1598.html">
+                    <div class="message-subject">USB PCB from G8KBB</div>
+                    <div class="message-meta">
+                        <span class="author">Michael Rubitschka</span> - Mar 28, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

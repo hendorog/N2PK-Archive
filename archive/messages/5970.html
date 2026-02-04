@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Requirements - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/09/index.html">September</a> <span>/</span> Message #5970
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Power Requirements</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Brett Howard</div>
+                            <div><strong>Date:</strong> September 01, 2010 at 18:45</div>
+                            <div><strong>Message:</strong> #5970</div>
+                        </div>
+                    </div>
+                    <div class="message-body">So is it ok to have a switch mode supply for the 5V supply?<br>
+I&#x27;d like to get the entire power solution on one PCB so I&#x27;ve been looking at using a Linear Tech demo board that has a dual output device on it.<br>
+I looked at some board that had a dual output linear supply but the 5V@250mA would be a little hard to generate if I wanted to allow my box to accept 11-15V in.<br>
+If I was to limit the input to 10-11V input then it would be doable...<br>
+I thought about getting a dual Linear with two inputs so that the first Linear could generate 10V@50mA for the detectors and then that 10V could feed the second Linear regulator to make the 5V@250mA however the only dual Linear devices that I can find only have enough power on one of the two outputs and it would need to be able to do that high output on both ports if I went this route.<br>
+However there are some dual technology devices one switcher and one LDO.<br>
+I was considering using the switcher to generate the 5V and then the Linear to make the 10V for the detectors...<br>
+I noticed that the 5V that comes in directly feeds the DDS devices so I wasn&#x27;t sure how susceptible they were to noise.<br>
+I did notice that the LO would still be on a low noise linear source as its 3.3V is generated.<br>
+Anyway just curious if I&#x27;m trying too hard to keep the noise down.<br>
+If so then I&#x27;ll use one of these hybrid parts and generate the 5V via a low noise switcher and then use a Linear to make the 10V.<br>
+If not then I&#x27;ll use two individual Linear regulators in series.<br>
+The first will take the 11-15 and generate 10V and then that will feed the second to generate the 5V.<br>
+Thanks gentlemen.<br>
+~Brett (N7MG)</div>
+                    <div class="thread-nav"><a href="5969.html">&larr; Previous: Re: Another USB MCU</a><a href="5971.html">Next: Re: Another USB MCU &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5970.html">
+                    <div class="message-subject">Power Requirements</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5972.html">
+                    <div class="message-subject">Re: Power Requirements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5973.html">
+                    <div class="message-subject">Re: Power Requirements</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5974.html">
+                    <div class="message-subject">Re: Power Requirements</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5979.html">
+                    <div class="message-subject">Re: Power Requirements</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 02, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

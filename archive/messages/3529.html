@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Comparison of Old vs New VNA LPF designs - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3529
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Comparison of Old vs New VNA LPF designs</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> hecker_e</div>
+                            <div><strong>Date:</strong> May 27, 2008 at 06:34</div>
+                            <div><strong>Message:</strong> #3529</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Dear all,<br>
+as some of you have started to simulate the DDS-LPF-modification<br>
+which Paul suggested and are looking for parameter sensitivities, we<br>
+have implemented the modfications into the VNA with standard<br>
+purchased components and were supprised how robust Paul`s<br>
+modification is. We got the wanted results immediately without any<br>
+fine-tuning efforts.<br>
+In order to avoid uploading pictures into this formum again, I try<br>
+the experiment to link you into a german N2PK-VNA-forum (please feed<br>
+back if this is unconvenient).<br>
+Test-object was a precision 10dB-pad from mini-circuits. With the old LPF-design you get ~0.6dB deviation in the 45-60MHz<br>
+range, with the new design you really get a VNA with extreme precison<br>
+up to 60MHz. One more remark: the SA pictures show a slow scan of the DDS-output<br>
+as seen by the SA and one can see both the gain curve as well as some<br>
+of the alias-noise floor.<br>
+Figure 1 (top: oldLPF, bottom: new LPF)<br>
+ <a href="http://www.qrpforum.de/attachment.php?attachmentid=3045" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3045</a> Figure 2 ( RF-DDS)<br>
+ <a href="http://www.qrpforum.de/attachment.php?attachmentid=3043" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3043</a> Figure 3 (LO-DDS)<br>
+<a href="http://www.qrpforum.de/attachment.php?attachmentid=3044" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3044</a> Figure 4 (modifacation on Paul`s PCB)<br>
+<a href="http://www.qrpforum.de/attachment.php?attachmentid=3046" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3046</a> Figure 5 (SA measurement of RF-LPF, gain)<br>
+ <a href="http://www.qrpforum.de/attachment.php?attachmentid=3070" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3070</a> Figure 6 (SA measurement of RF-LPF, return loss)<br>
+<a href="http://www.qrpforum.de/attachment.php?attachmentid=3071" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3071</a> Figure 7 (simulation of LPF with RFSim99 )<br>
+ <a href="http://www.qrpforum.de/attachment.php?attachmentid=3072" target="_blank" rel="noopener">http://www.qrpforum.de/attachment.php?attachmentid=3072</a><br>
+73, Eric<br>
+<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Gary Johnson&quot;  wrote: &gt; &gt; Jim, &gt;<br>
+<div class="quote"><br>
+&gt; Thanks for the plots. Can Elsie do a Monte Carlo analysis on that<br>
+</div><br>
+design to determine<br>
+<div class="quote"><br>
+&gt; component tolerance sensitivities? Paul didn&#x27;t mention if he had<br>
+</div><br>
+that capability either. I<br>
+<div class="quote"><br>
+&gt; only mention it because the newer design has an even steeper<br>
+</div><br>
+cutoff, and that means<br>
+<div class="quote"><br>
+&gt; higher sensitivity factors. Sometimes you can&#x27;t achieve the desired<br>
+</div><br>
+shape without<br>
+<div class="quote"><br>
+&gt; measuring and tweaking. If all else fails, I could do it in Filter<br>
+</div><br>
+Solutions. &gt;<br>
+<div class="quote"><br>
+&gt; -Gary, WB9JPS &gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, &quot;jreis0524&quot;  wrote: &gt; &gt; &gt; &gt; I have created a new folder &quot;AE6CR Jreis&quot; in the files area and<br>
+</div><br>
+placed<br>
+<div class="quote"><br>
+&gt; &gt; a pdf file showing a model-based comparison between the old and<br>
+</div><br>
+new VNL<br>
+<div class="quote"><br>
+&gt; &gt; LPF filter designs. Due to a mistake in using the file inteface,<br>
+</div><br>
+I<br>
+<div class="quote"><br>
+&gt; &gt; originally placed the file at the top folder level--I have<br>
+</div><br>
+removed this<br>
+<div class="quote"><br>
+&gt; &gt; file and placed it into my folder. I am sorry for the misleading<br>
+&gt; &gt; notification message. &gt; &gt;<br>
+&gt; &gt; This analysis is based on schematic values using John Tonne&#x27;s<br>
+</div><br>
+Elsi 2.12<br>
+<div class="quote"><br>
+&gt; &gt; filter synthesis/anlaysis program. While this anlaysis is<br>
+</div><br>
+informative,<br>
+<div class="quote"><br>
+&gt; &gt; it is not definitive. &gt; &gt;<br>
+&gt; &gt; --jim reis &gt; &gt; AE6CR &gt; &gt; Maryland, USA &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3528.html">&larr; Previous: New file uploaded to N2PK-VNA </a><a href="3530.html">Next: Re: Crystal Filters Question &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3516.html">
+                    <div class="message-subject">Comparison of Old vs New VNA LPF designs</div>
+                    <div class="message-meta">
+                        <span class="author">jreis0524</span> - May 24, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3522.html">
+                    <div class="message-subject">Re: Comparison of Old vs New VNA LPF designs</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3529.html">
+                    <div class="message-subject">Re: Comparison of Old vs New VNA LPF designs</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - May 27, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

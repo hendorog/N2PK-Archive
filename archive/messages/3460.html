@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Extending CDS - &quot;Harmonic Suppression&quot; - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3460
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Extending CDS - &quot;Harmonic Suppression&quot;</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 06, 2008 at 13:45</div>
+                            <div><strong>Message:</strong> #3460</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Gary,<br>
+<br>
+What is it about their relationship<br>
+with the fundamental that makes them consistently discernible via the 2pi phase scan?<br>
+<br>
+Well, like harmonics in the time domain, the harmonics<br>
+in this (phase?) domain distort the sinusoid waveform that represents the fundamental. Being harmonics, they are synchronous and they don&#x27;t drift thru (or change phase) with respect to the fundamental.<br>
+<br>
+<div class="quote"><br>
+&gt;After I described this concept to my friend, Wayne, he observed &gt;that the FFT computations could be greatly simplified by ONLY &gt;computing the N=1 term. Wayne will be generating a MathCAD algorithm &gt;to do so. We will be meeting next week and can model various test cases &gt;that are representative of VNA usage at that time.<br>
+</div><br>
+<br>
+ Like the Goertzel algorithm? That&#x27;s the one I&#x27;m most familiar with for single-bin<br>
+extraction. On the other hand, a short FFT on a modern computer is so quick, it&#x27;s<br>
+probably not necessary to simplify any further.<br>
+<br>
+I&#x27;m not familiar with the Goertzel algorithm and I don&#x27;t know the mathematical basis for what Wayne is doing yet.<br>
+But from what little I have read on the web re Goertzel,<br>
+it seems unlikely to me that they are the same since<br>
+Goertzel doesn&#x27;t require the number of samples to be an<br>
+integral power of two.<br>
+As you say tho, the performance gain of (four) computationally efficient FFTs for one frequency and a max of 32 samples<br>
+may be miniscule compared to the ADC processing time even<br>
+at its fastest conversion rate. Collecting the data for 32<br>
+phase samples will take about 16 ms at the ADC fastest<br>
+rate and much longer at the slower rates where this<br>
+technique is most likely to be used. So, FFT processing<br>
+time should be small by comparison.<br>
+Be that as it may, I still like efficient, simple, easy to<br>
+code, and possibly elegant solutions!<br>
+ --<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3459.html">&larr; Previous: Re: Extending CDS - &quot;Harmonic Suppression&quot;</a><a href="3461.html">Next: Re: Extending CDS - &quot;Harmonic Suppression&quot; &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3452.html">
+                    <div class="message-subject">Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 05, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3455.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3457.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3459.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3460.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3461.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3462.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3463.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3497.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 21, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

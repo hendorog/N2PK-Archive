@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calibration misunderstanding - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2015/index.html">2015</a> <span>/</span> <a href="../2015/01/index.html">January</a> <span>/</span> Message #8561
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>calibration misunderstanding</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> wbuesser</div>
+                            <div><strong>Date:</strong> January 09, 2015 at 09:56</div>
+                            <div><strong>Message:</strong> #8561</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hello,I know this subject has been discussed a number of times, but I never quite understood how the various S-parameter sets could switch around the TX and bridge - thus obviously modifying the port-match - but still use one set of calibration parameters for the measurement. Reading through the HP App-notes and Paul&#x27;s paper I finally believe to have understood. Maybe somebody would comment on the following:With the 12-term error-model of a 2-port all 4 &quot;apparent&quot; S-parameters are needed to calculate any single &quot;true&quot; S-parameter of the DUT. Strictly speaking a forward measurement alone (apparent S11 and apparent S21) does not buy you anything.This is however NOT the case for the error terms: An OSLT calibration in forward configuration allows to calculate ALL 6 forward error terms without any reference to measurements or properties (such as port-matches) in reverse configuration.By consequence the forward and reverse measurements are completely independent and could even be performed with entirely different equipment - as long as each configuration gets it&#x27;s own OSLT calibration.The four &quot;apparent&quot; S-paraemters from both configurations and the 2x6-error-terms can then be combined to calculate the 4 &quot;true&quot; DUT-parameters. Depending on what and where is being switched/reversed the procedure may be simplified by reuse of error-terms from one configuration for the other.Another misunderstanding:Strictly speaking a VNA does not require any directivity (as offered by directional couplers or bridges).By first principles a simple resistive 3-port combiner/splitter without any directivity in place of the bridge would work. Directivity &quot;just&quot; helps to improve the measurements accuracy - in particular for DUTs with low reflection - It is always tedious to look for a particular drop of water in an ocean.ThanksWolfgang, DK1BW</div>
+                    <div class="thread-nav"><a href="8560.html">&larr; Previous: Re: Debugging RF-IV board</a><a href="8562.html">Next: Re: calibration misunderstanding &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8561.html">
+                    <div class="message-subject">calibration misunderstanding</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Jan 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8562.html">
+                    <div class="message-subject">Re: calibration misunderstanding</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8563.html">
+                    <div class="message-subject">Re: calibration misunderstanding</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Jan 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8564.html">
+                    <div class="message-subject">Re: calibration misunderstanding</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8565.html">
+                    <div class="message-subject">Re: calibration misunderstanding</div>
+                    <div class="message-meta">
+                        <span class="author">wbuesser</span> - Jan 09, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8566.html">
+                    <div class="message-subject">Re: calibration misunderstanding</div>
+                    <div class="message-meta">
+                        <span class="author">arfghans</span> - Jan 12, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

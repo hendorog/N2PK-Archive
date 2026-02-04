@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF I-V Impedance Measurements on a Dual Detector VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/04/index.html">April</a> <span>/</span> Message #3422
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>RF I-V Impedance Measurements on a Dual Detector VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 25, 2008 at 03:47</div>
+                            <div><strong>Message:</strong> #3422</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+Just a quick status report on a new topic:<br>
+I am working on implementing RF I-V for impedance measurements using a dual detector version of the VNA.<br>
+RF I-V sort of does for large signals what CDS does for small signals - but only for impedance measurements.<br>
+The idea of RF I-V is that there are separate sensors for V and I of the DUT. Each of these goes to a detector and the vector ratio of the two detector outputs is a measure of impedance.<br>
+While each detector output may vary due to temperature effects on DDS level, gain, etc, the ratio is much more stable. For example, in one pair of experiments I did, the measured DDS level change was 0.03 dB with one detector after a VNA cold power-on (see Part 1 PDF), the ratio of two detectors in the current test changed by only 0.002 dB - over an order of magnitude improvement.<br>
+The dB variations, in actual usage with calibration and DUT measurements well after VNA cold power-on will typically be much better.<br>
+OSL calibration is used here as with normal bridge measurements. In addition, a low-loss capacitor (LLC) cal step can be added for Q measurements.<br>
+So far, I have I and V sensors using BN61-2402 cores and they work quite well for RF I-V.<br>
+HP/Agilent shows somewhat more complicated RF I-V test heads but my RF I-V test head is simply a pair of 1T:12T cores using the binocular BN61-2402.<br>
+In my RF I-V test head, the I-sensor has the 1T winding between the RF DDS input and the DUT port while its 12T winding goes to Detector #2 RF In.<br>
+The V-sensor has the 12T winding connected between the RF DDS input and ground while its 1T winding goes to Detector #1 RF In.<br>
+The measured 12T winding inductance is about 31 uH.<br>
+I used #30 teflon wire for the 1T windings and #36 enameled for the 12t windings. The small wire is needed for fit thru the small core and also to minimize stray capacitance.<br>
+The V-sensor could be positioned on the DUT side of the current sense 1T winding but then the I-sense would include its current and I wanted to optimize the test head for high impedance measurements. But this sensor is also good for low impedance measurements as well subject to inductance limitations.<br>
+So far, I have made some &#x27;believable&#x27; impedance measurements up to 60 MHz for a 47k and a 470k resistor as well as a few other components.<br>
+I have a beta DOS program that implements RF I-V that displays numeric test data at spot frequencies - similar to my REFLR program.<br>
+When I have time, I&#x27;ll implement a swept frequency version similar to my REFL program. (So many fun things to do and so little time ;&gt;)<br>
+For some RF I-V background reading, try a google search or go to the Agilent website or read:<br>
+<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3421.html">&larr; Previous: greetings</a><a href="3423.html">Next: Re: RF I-V Impedance Measurements on a Dual Detect &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3422.html">
+                    <div class="message-subject">RF I-V Impedance Measurements on a Dual Detector VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3423.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements on a Dual Detector VNA</div>
+                    <div class="message-meta">
+                        <span class="author">canale</span> - Apr 25, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equivalent Circuit Fitting - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/03/index.html">March</a> <span>/</span> Message #4738
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Equivalent Circuit Fitting</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Gary Johnson</div>
+                            <div><strong>Date:</strong> March 22, 2009 at 14:18</div>
+                            <div><strong>Message:</strong> #4738</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Being spoiled by the equivalent circuit fitting capability of the HP4194A Gain-Phase Impedance Analyzer, I thought I would try to interpret data from my VNA in the same manner. The kind of results I&#x27;m interested in are shown in the HP4194A datasheet: <br>
+This is typically used for characterization of components and simple networks where you want to know the equivalent RLC values. It&#x27;s almost magical to see this instrument in action. The HP fit routines are very robust.<br>
+So far I have found very little on this in the literature with regards to solving the generalized problem.<br>
+I&#x27;m guessing that the first step is a complex fit to network impedance data to extract the transfer function. Then, you would apply some kind of initial guess to the RLC values and iterate until the synthesized circuit&#x27;s calculated response matches that of the fit to the data.<br>
+I have successfully implemented a reasonable solution to the first step, where I fit a complex biquad expression to VNA impedance data. This is from an old paper: E.C. Levy, &quot;Complex Curve Fitting,&quot; IRE Trans. on Automatic Control, AC-4, May, 1959. His fit function is a ratio of Nth-order complex polynomials, familiar to EEs as a general Laplace transform for a transfer function. He minimizes the magnitude of the complex difference between the transfer function and the data.<br>
+What I don&#x27;t have is the next step, getting values for a desired RLC topology to produce the same response. I might be able to use a passive filter synthesis package, but perhaps there are other ways.<br>
+Does anyone have references or other guidance on this topic?<br>
+-Gary, WB9JPS</div>
+                    <div class="thread-nav"><a href="4737.html">&larr; Previous: Re: nicely packaged VNA</a><a href="4739.html">Next: Re: Equivalent Circuit Fitting &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4738.html">
+                    <div class="message-subject">Equivalent Circuit Fitting</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Mar 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4739.html">
+                    <div class="message-subject">Re: Equivalent Circuit Fitting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 22, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RF and LO filter specs - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/01/index.html">January</a> <span>/</span> Message #3148
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RF and LO filter specs</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Kurt Poulsen</div>
+                            <div><strong>Date:</strong> January 27, 2008 at 18:17</div>
+                            <div><strong>Message:</strong> #3148</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul<br>
+As usual a fantastic support from your side Thank you for the input, I will try to study it more closely next<br>
+week when I am back from a business trip. As I am running the Conner Winfiels I will probably take the benefit<br>
+of the higher frequency. My simulation says either 12 or 10pf for the C172, C182 and C182a. I<br>
+have also managed to fix my HP 141T spectrum analyzer, so now I can<br>
+better &quot;be educated&quot; in the topic. Hi. ! I have also borrowed from a fellow ham a 500MHZ scope with 500MHz<br>
+active probe and measured on my Connnor Winfield PCB layout and it is<br>
+very good with respect to decoupling. I will revert on that matter<br>
+later on.<br>
+Kind regards<br>
+Kurt<br>
+ --- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Kurt, &gt;<br>
+<div class="quote"><br>
+&gt; &gt; I have searched the messages for information about cut off<br>
+</div><br>
+frequencies<br>
+<div class="quote"><br>
+&gt; &gt; speifications of the RF and LO filters. Apart from the<br>
+</div><br>
+information that<br>
+<div class="quote"><br>
+&gt; &gt; the LO filter designed for a bit higher cut off, I could not find<br>
+</div><br>
+the<br>
+<div class="quote"><br>
+&gt; &gt; design criteria. ... &gt;<br>
+&gt; See the filter plots on pg 12 of my Part 1 PDF &gt; and the plots and discussion on pg 8 of my Part &gt; 2 PDF. &gt;<br>
+&gt; In addition, there is much info on the web &gt; regarding DDS anti-alias filter design &gt; criteria. Generally, filter cut-off is &gt; about 0.3*Fclk or about 44 MHz here. &gt;<br>
+&gt; Since the filter cutoffs here are above 50 MHz, &gt; you can see they already push the generally &gt; accepted criterion. &gt;<br>
+&gt; 0.5*Fclk is the clear dividing line for the first &gt; inverted alias and that&#x27;s at 74 MHz. &gt;<br>
+&gt; One might consider raising the RF DDS cutoff &gt; frequency a bit at the expense of increased &gt; spurii. But it is also important that source &gt; return loss be maintained over the frequency &gt; range in the process to preserve accuracy of &gt; transmission measurements below 50 MHz. And &gt; then are considerations of readily available &gt; parts... &gt;<br>
+&gt; I did just that for my version of Lawrence&#x27;s (VE7IT) &gt; standalone VNA (SVNA) but that is still a work in &gt; progress. I am also using the Connor Winfield &gt; 156.25 MHz XO, so there is a bit more room &gt; to 0.5*Fclk, now at 78 MHz. &gt;<br>
+&gt; For this XO, I changed all the inductors to &gt; 180 nH, the end two caps are 33 pF, the middle &gt; two caps are 80 pF (68+12), and the cap bridging &gt; the middle inductor is 12 pF. &gt;<br>
+&gt; While the IL and RL for this filter are better &gt; for 50-60 MHz and the RL averages about 10 dB &gt; better below 50 MHz, the 1st inverted alias &gt; averages about 10 dB higher with respect to the &gt; desired output above 50 MHz. That would increase &gt; further yet with the original 148.3 MHz clock. &gt;<br>
+&gt; I made these changes in my SVNA as I anticipate &gt; that my usage will be mostly reflection and higher &gt; spurii levels are more likely to adversely &gt; affect high IL transmission measurements. Adding &gt; transmission to SVNA is a topic that Lawrence and &gt; I have just recently begun to discuss. And, even if &gt; transmission eventually gets implemented in SVNA, it &gt; won&#x27;t likely get used much for high IL measurements. &gt; Most likely is coax loss ;&gt;) &gt;<br>
+&gt; As usual, there are trade-offs... &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3147.html">&larr; Previous: Talking to the VNA</a><a href="3149.html">Next: Re: RF and LO filter specs &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3128.html">
+                    <div class="message-subject">RF and LO filter specs</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jan 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3129.html">
+                    <div class="message-subject">Re: RF and LO filter specs</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3130.html">
+                    <div class="message-subject">Re: RF and LO filter specs</div>
+                    <div class="message-meta">
+                        <span class="author">dm4sie</span> - Jan 26, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3148.html">
+                    <div class="message-subject">Re: RF and LO filter specs</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3149.html">
+                    <div class="message-subject">Re: RF and LO filter specs</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Jan 27, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

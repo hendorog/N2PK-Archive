@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: USB Interface pin usage - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/04/index.html">April</a> <span>/</span> Message #472
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: USB Interface pin usage</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> April 26, 2005 at 12:49</div>
+                            <div><strong>Message:</strong> #472</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi<br>
+ Apologies - I did not include a definitive listing did I!<br>
+I will post this info in the files area for reference but in summary:<br>
+===============================================<br>
+From the software guide the port usage is this: // bit definitions for IO ports // // PortA main VNA I/O // #define bmADCnSdoPin<br>
+<br>
+bmBIT7<br>
+<br>
+ // Input bit #define bmLoDdsDataPin<br>
+bmBIT6 #define bmRfDdsDataPin<br>
+bmBIT5<br>
+<br>
+ // rf data shares pin<br>
+with #define bmAdcSdiPin<br>
+<br>
+ bmBIT5<br>
+<br>
+ // adc serial data in #define bmResetDdsPin<br>
+ bmBIT4 #define bmWClkDdsPin<br>
+<br>
+bmBIT3 #define bmFQUDDdsPin<br>
+<br>
+bmBIT2 #define bmADCnCsPin<br>
+<br>
+ bmBIT1 #define bmADCSClkPin<br>
+<br>
+bmBIT0<br>
+// // PortB second VNA I/O port // #define bmVNAPower<br>
+<br>
+ bmBIT6<br>
+<br>
+// Input bit //#define unused<br>
+<br>
+ bmBIT5 #define bmAtten2<br>
+<br>
+ bmBIT4 #define bmAtten1<br>
+<br>
+ bmBIT3 #define bmAtten0<br>
+<br>
+ bmBIT2<br>
+#define bmADC2nCsPin<br>
+<br>
+ bmBIT1 #define bmADCSClkPin<br>
+<br>
+ bmBIT0<br>
+<br>
+ From the schematic the pinout is thus, and combining it with the<br>
+above data we get this:<br>
+Connector	Chip		Description		VNA	 		Connector pin		pin					Function 		Pin ===================================================================== ==================== 1		-		Ground			Ground	 		3 2		-		+3.3V OUTPUT		unused 3		SDA		I2C Data Line		unused 4		SCL		I2C Clock Line		unused 5		IFCLK		Interface CLock		unused 6		CTL0		CTL0			unused 7		CTL1		CTL1			unused 8		CTL2		CTL2			unused 9		PA0		PortA Bit0		ADC1 SCLK 		1 10		PA1		PortA Bit1		ADC1 CS	 		2 11		PA2		PortA Bit2		DDS FQ_UD 		4 12		PA3		PortA Bit3		DDS CLK	 		5 13		PA4		PortA Bit4		Reset DDS 		6 14		PA5		PortA Bit5		RF DDS DATA<br>
+&amp; ADC SDI	8 15		PA6		PortA Bit6		LO DDS DATA 		9 16		PA7		PortA Bit7		ADC1 SDO 		10 17		RESET		RESET OUTPUT		unused 18		WAKEUP		Chip Wakeup signal	unused 19		-		Ground			Ground	 		7 20		PB0		PortB Bit0		ADC2 SCLK 21		PB1		PortB Bit1		ADC2 CS 22		PB2		PortB Bit2		Attenuator<br>
+bit 0 23		PB3		PortB Bit3		Attenuator<br>
+bit 1 24		PB4		PortB Bit4		Attenuator<br>
+bit 2 25		PB5		PortB Bit5		unused 26		PB6		PortB Bit6		VNA Power<br>
+detect 27		PB7		PortB Bit7		ADC2 SDO 28		PD0		PortD Bit0		unused 29		PD1		PortD Bit1		unused 30		PD2		PortD Bit2		unused 31		PD3		PortD Bit3		unused 32		PD4		PortD Bit4		unused 33		PD5		PortD Bit5		unused 34		PD6		PortD Bit6		unused 35		PD7		PortD Bit7		unused 36		CLKOUT		CPU clock out		unused 37		RDY0		RDY0			unused 38		RDY1		RDY1			unused 39		-		Ground			Ground 40		-		+5V OUTPUT		unused<br>
+NOTE THAT<br>
+The interface supports two ADCs, either, both or neither of which<br>
+may be the 2440 or 2410. If the 2440 is used, then the SDI pin(s) may<br>
+either be tied high or low or (preferably) coneected to PortA Bit 5. This allows<br>
+the CPU to program the conversion rate of any 2440 connected. Note that for<br>
+this purpose the RF DDS DATA pin serves a dual purpose.<br>
+Note that the ADC clock, chip select and data pins are separate for<br>
+BOTH ADCs. This allows the CPU to detect the state of the ADCs and reset<br>
+them correctly if needed (and I had pins to spare!). Note that the<br>
+corresponding pins on port B are used for the same functions for the other ADC on<br>
+portA<br>
+Note that portB bit 6 is used to detect the 5V from the VNA. DO NOT<br>
+CONNECT THIS DIRECTLY - connect a 10k resistor in series between the pin and<br>
+power.<br>
+Port D is unused.<br>
+The USB FIFO interface handshake pins (CTLx &amp; RDYx) are unused.<br>
+The clock outputs are unused (and the software switches off the main<br>
+clock output to reduce noise)</div>
+                    <div class="thread-nav"><a href="471.html">&larr; Previous: Tantalum capacitors 10mF/16V/20%</a><a href="473.html">Next: Termination of Crystal Filters &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RFIV Calibration 1st Order Independence on Drive Level - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2013/index.html">2013</a> <span>/</span> <a href="../2013/04/index.html">April</a> <span>/</span> Message #7744
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>RFIV Calibration 1st Order Independence on Drive Level</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 26, 2013 at 13:36</div>
+                            <div><strong>Message:</strong> #7744</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+Discussing RFIV here recently reminds me of an interesting and useful feature of RFIV that may not be immediately obvious.<br>
+My standalone VNA (SVNA), as documented at my website, has a pair of SMAs in addition to the normal DUT reflection port.<br>
+While the normal RFIV DUT reflection port with a small pair of alligator clips mounted on an F/BNC is very handy for quick component measurements, the pair of SMAs can also be used for quick transmission measurements by simply inserting a two-port DUT between them.<br>
+But I&#x27;ve also recently found another use for the two SMAs. In normal reflection use, there is an SMA-SMA coax jumper between them. But it is also a simple matter to insert attenuation between them to limit the signal level to active DUTs that might be overloaded by the normal 1 Vpp signal.<br>
+But here is the interesting feature: since both of these connecters are in the path between the RF DDS and the RFIV bridge, the calibration remains essentially good even with added attenuation. This is due to RFIV always taking the ratio of V and I samples and the ratio is a (complex) constant for any given DUT or load, independent of signal level.<br>
+It is very convenient not to have to re-calibrate the VNA after changing the signal level to the DUT. I have inserted as much as 40 dB attenuation, still with good results.<br>
+While I might not use this feature for measurements that highly stress accuracy such as high Q component measurements, i.e. there may be 2nd order effects, the accuracy is good enough for many uses.<br>
+While I used my SVNA to illustrate this feature, any N2PK VNA which has the RFIV test head external to the VNA can take advantage of it.<br>
+BTW, &quot;reference mode&quot; when used with its test head can also take advantage of this feature.<br>
+73, Paul N2PK</div>
+                    <div class="thread-nav"><a href="7743.html">&larr; Previous: Re: SV: [N2PK-VNA] RLC measurements?</a><a href="7745.html">Next: Re: RLC measurements? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7740.html">
+                    <div class="message-subject">RLC measurements?</div>
+                    <div class="message-meta">
+                        <span class="author">goodproducts101</span> - Apr 25, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7741.html">
+                    <div class="message-subject">Re: RLC measurements?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 25, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7742.html">
+                    <div class="message-subject">SV: [N2PK-VNA] RLC measurements?</div>
+                    <div class="message-meta">
+                        <span class="author">Kurt Poulsen</span> - Apr 26, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7743.html">
+                    <div class="message-subject">Re: SV: [N2PK-VNA] RLC measurements?</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Apr 26, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7744.html">
+                    <div class="message-subject">RFIV Calibration 1st Order Independence on Drive Level</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 26, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7745.html">
+                    <div class="message-subject">Re: RLC measurements?</div>
+                    <div class="message-meta">
+                        <span class="author">goodproducts101</span> - Apr 27, 2013
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

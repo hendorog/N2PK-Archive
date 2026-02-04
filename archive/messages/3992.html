@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: {Disarmed} [N2PK-VNA] USB-parallel - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/09/index.html">September</a> <span>/</span> Message #3992
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: {Disarmed} [N2PK-VNA] USB-parallel</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> September 21, 2008 at 02:23</div>
+                            <div><strong>Message:</strong> #3992</div>
+                        </div>
+                    </div>
+                    <div class="message-body">That depends on the PC and drivers (if you are talking about windows)<br>
+On my website ( g8kbb.roberts-family-home.co.uk ) you will find full<br>
+details including logic analyser traces.<br>
+Following some recent tests with Tom and Paul, I have found a new<br>
+parallel driver that, on a very fast PC, is capable of exceeding the<br>
+speed of the USB interface (but at much higher CPU utilisation) but<br>
+with drivers such as inpout32 even on a fast PC or with WInIO on a<br>
+moderate PC, USB will be faster.<br>
+That having been said, I needed to modify the USB drivers to handle<br>
+RF IV measurements (see Paul&#x27;s recent postings) and decided to have<br>
+another look at its speed at the same time.<br>
+Dave<br>
+--- In N2PK-VNA@yahoogroups.com, David Woodhead <br>
+wrote:<br>
+<div class="quote"><br>
+&gt; &gt; Dave, &gt;   &gt; When using your USB interface board, is the response slower than<br>
+</div><br>
+ when using the parallel printer port? Can you quantify?<br>
+<div class="quote"><br>
+&gt;   &gt; Thanks &gt; David. &gt;<br>
+&gt; --- On Fri, 9/19/08, g8kbb  wrote: &gt;<br>
+&gt; From: g8kbb  &gt; Subject: Re: {Disarmed} [N2PK-VNA] USB-parallel &gt; To: N2PK-VNA@yahoogroups.com &gt; Date: Friday, September 19, 2008, 2:31 PM &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Hi all &gt;<br>
+&gt; This is one that keeps coming up. &gt;<br>
+&gt; Yes, you can, provided the interface emulates the registers of an<br>
+</div><br>
+ LPT<br>
+<div class="quote"><br>
+ &gt; port. &gt;<br>
+&gt; It will run very slowly because you are toggling IO lines via the<br>
+</div><br>
+ USB<br>
+<div class="quote"><br>
+ &gt; bus. &gt;<br>
+&gt; You need something that can toggle IO lines at an &quot;equivalent&quot;<br>
+</div><br>
+ clock<br>
+<div class="quote"><br>
+ &gt; speed of at worst 10 usec, preferably better. USB has a 1 ms frame<br>
+&gt; structure but you might be able to get 125 usec with the USB2 sub<br>
+&gt; frames - dunno. USB 3 might be better - I have no knowledge of it &gt;<br>
+&gt; Dave &gt;<br>
+&gt; --- In N2PK-VNA@yahoogroup s.com, &quot;Roderick Wall&quot;  wrote: &gt; &gt; &gt; &gt; Hi Wes, &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; What about using a USB to parallel interface adapter that allows<br>
+&gt; laptop &gt; &gt; computers to run parallel printers? I&#x27;ve been told that there are<br>
+&gt; two types, &gt; &gt; one with a true parallel interface, and another which will drive<br>
+&gt; parallel &gt; &gt; printers but won&#x27;t drive all parallel devices. I would think that<br>
+&gt; you would &gt; &gt; have to get a true parallel interface type for the N2PK VNA to<br>
+&gt; operate. This &gt; &gt; would then allow two types of PC interfacing, USB and Parallel.<br>
+</div><br>
+ As<br>
+<div class="quote"><br>
+ &gt; I&#x27;ve &gt; &gt; found out from this group, the Window Software for the VNA is<br>
+</div><br>
+ able<br>
+<div class="quote"><br>
+ &gt; to use &gt; &gt; either type of interfacing. &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; Regards, &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; Roderick Wall, VK3YC. &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; -----Original Message----- &gt; &gt; From: N2PK-VNA@yahoogroup s.com [mailto:N2PK-VNA@yahoogroup<br>
+</div><br>
+ s.com] On<br>
+<div class="quote"><br>
+ &gt; Behalf &gt; &gt; Of Wes Stewart &gt; &gt; Sent: Saturday, September 20, 2008 1:56 AM &gt; &gt; To: N2PK-VNA@yahoogroup s.com &gt; &gt; Subject: {Disarmed} [N2PK-VNA] USB-parallel &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; I&#x27;m aware of Dave&#x27;s and others&#x27; efforts in designing USB to<br>
+</div><br>
+ parallel<br>
+<div class="quote"><br>
+&gt; &gt; interfaces, but unless I missed something (always a good<br>
+&gt; possibility) &gt; &gt; I haven&#x27;t come across mention of a turn-key device that I can buy. &gt; &gt;<br>
+&gt; &gt; Is there such a thing? I have so many projects going that<br>
+</div><br>
+ building<br>
+<div class="quote"><br>
+ &gt; is &gt; &gt; out of the question at this time. Most of my ANA measurements are &gt; &gt; done outside in the Arizona sunshine, so I&#x27;ve ordered a new laptop &gt; &gt; with an LED-LCD screen in the hopes that I&#x27;ll be able to see it<br>
+&gt; better &gt; &gt; than the old one. Of course, no parallel port on it. &gt; &gt;<br>
+&gt; &gt; Regards, &gt; &gt;<br>
+&gt; &gt; Wes N7WS,___<br>
+&gt; &gt;<br>
+&gt; &gt; No virus found in this incoming message. &gt; &gt; Checked by AVG - <a href="http://www.avg" target="_blank" rel="noopener">http://www.avg</a> com &gt; &gt; Version: 8.0.169 / Virus Database: 270.7.0/1679 - Release Date:<br>
+&gt; 9/18/2008 &gt; &gt; 5:03 PM &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="3991.html">&larr; Previous: Re: {Disarmed} [N2PK-VNA] USB-parallel</a><a href="3993.html">Next: Re: Measuring IF filters in circuit &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3982.html">
+                    <div class="message-subject">USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Sep 19, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3983.html">
+                    <div class="message-subject">Re: USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 19, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3984.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Sep 19, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3985.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 19, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3986.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 19, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3987.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Sep 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3990.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3991.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">David Woodhead</span> - Sep 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3992.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3997.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3998.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3999.html">
+                    <div class="message-subject">Re: {Disarmed} Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4000.html">
+                    <div class="message-subject">{Disarmed} Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Gerd Koetter</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4001.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">S. Cash Olsen</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4002.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4003.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4004.html">
+                    <div class="message-subject">Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Sep 22, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4007.html">
+                    <div class="message-subject">Re: {Disarmed} Re: {Disarmed} [N2PK-VNA] USB-parallel</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Sep 23, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

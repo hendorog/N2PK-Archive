@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring the frequency response of a balun - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/07/index.html">July</a> <span>/</span> Message #5786
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring the frequency response of a balun</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> tom_iphi</div>
+                            <div><strong>Date:</strong> July 07, 2010 at 23:28</div>
+                            <div><strong>Message:</strong> #5786</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob,<br>
+why so complicated. Measure your balun as a 3-port device: port1: single ended input port2: balanced + pin port3: balanced - pin<br>
+Make sure your connections to port 2 and port 3 have identical length. You need to measure the full 3x3 S-matrix: s11,s12,s13,s21,...,s33. Note, that when performing the measurements, the unused port must be terminated with 50 Ohms.<br>
+This done, you can analyze common mode and differential mode response by any rf simulator, e.g. APLAC. You will accurately obtain the frequency response, loss and impedance for both the single ended and balanced side.<br>
+BTW: If you use my VNWA software to perform the measurement, you can use the built-in automated 3-port measurement utility and the 3 port analyzer, so you do not need an rf simulator in order to obtain e.g. the differential mode response.<br>
+73s Tom DG8SAQ<br>
+ --- In N2PK-VNA@yahoogroups.com, Bob Hagenbach  wrote: &gt; &gt;<br>
+<div class="quote"><br>
+&gt; 	 &gt; 	 &gt; Paul, &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Thank you for that idea. Unfortunately &gt; I do not know the core material of the balaun so I cannot make &gt; another one. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Here is my ideas on how to measure this &gt; unknown balun. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; The unbalanced output of the balun is &gt; connected to the channel 1 input (set to 1 megohm) of a Tex 465 &gt; scope.<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; <a href="http://www.wgunkel.com/eBayFolder/ScopeData.htm#467_475_475A_specs" target="_blank" rel="noopener">http://www.wgunkel.com/eBayFolder/ScopeData.htm#467_475_475A_specs</a> &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; This channel has a 50 ohm output which &gt; is connected to the 50 ohm input of the VNA. This effectively &gt; transforms the 1 megohm input Z of the scope to 50 ohm input Z of the &gt; VNA. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; The output of the VNA would<br>
+</div><br>
+would be &gt; connected to the primary a RF transformer that has a 50 ohm primary &gt; and secondary. The secondary of the transformer would be connected to &gt; balanced<br>
+input of the balun using two 70 ohm resistors, The &gt; transformer would see 51 ohm load (60 ohms in parallel with 340 ohms &gt; (200 +140)). The 200 ohm resistor would see a 200 load (60 +140). &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; I would connect my RF differential &gt; probe (HP 1141A) across the 200 ohm resistor. The probe would be connected &gt; to the reference input of the VNA. This would correct for any &gt; frequency response error caused by the balun having an unknown &gt; impedance variation with frequency. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Next I would set the scope to the 50 &gt; mV/Div. This effectively makes the input to 50 ohms output have a &gt; gain of 1 (x volts in gives x volts out). &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Does this make sense? &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Bob &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; --- On Wed, 7/7/10, Paul Playford <br>
+</div><br>
+<br>
+ wrote: &gt;<br>
+<div class="quote"><br>
+&gt; From: Paul Playford <br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Subject: Re: [N2PK-VNA] Measuring the frequency response of a balun &gt; To: N2PK-VNA@yahoogroups.com &gt; Date: Wednesday, July 7, 2010, 12:37 PM &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Â  &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; I was asked the same question and after much discussion<br>
+&gt; we decided to make two identical baluns, wire them back to back and average the<br>
+&gt; results.Â  And if we were concerned about balun inequalities we would make a<br>
+&gt; third (or fourth, or fifth, etc) balun to settle any arguments. &gt; Â  &gt; de Paul, W8AEF &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; From: Bob Hagenbach<br>
+&gt; Sent: Wednesday, July 07, 2010 3:30 AM &gt; To: Yahoo Group VNAPaul<br>
+&gt; Subject: [N2PK-VNA] Measuring the frequency response of a<br>
+&gt; balun &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ I have an unusual measurement challenge. A friend of mine<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ wanted to covert a scope input from unbalanced to balanced. He chose to<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ use a balun. The unbalanced side of the balun connects to the input of the<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ scope (set to hi input Z NOT 50 ohms). The balanced side of the balun<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ connects to a 200 ohm resistor.<br>
+<div class="quote"><br>
+&gt;<br>
+&gt; My belief is that the frequency<br>
+&gt;<br>
+</div><br>
+<br>
+ response of this configuration is anything but flat. Normally the response<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ would be measured using a 50 ohm system. This situation is far from that<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ ideal.<br>
+<div class="quote"><br>
+&gt;<br>
+&gt; I do not know what the balun material is or the other<br>
+&gt;<br>
+</div><br>
+<br>
+ characteristics are. I just want to know if there is a way to accurately<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ measure the frequency response of this balun. &gt;<br>
+<div class="quote"><br>
+&gt; The absolute loss of<br>
+&gt;<br>
+</div><br>
+<br>
+ the balun is not important. Just itâs frequency response. My first idea<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ would be to have a scope that one channel with a 50 Ohm output. The<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ receive port of the VNA could be connected to this output.<br>
+<div class="quote"><br>
+&gt;<br>
+&gt; I am<br>
+&gt;<br>
+</div><br>
+<br>
+ not interested in any ideas on the âcorrectâ way to convert an unbalanced<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ input to balanced.(balanced RF probe). I just need to know a way to<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ accurately measure the frequency response of this balun. &gt;<br>
+<div class="quote"><br>
+&gt; Thanks in<br>
+&gt;<br>
+</div><br>
+<br>
+ advance! &gt;<br>
+<div class="quote"><br>
+&gt; Bob &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5785.html">&larr; Previous: Re: Measuring the frequency response of a balun</a><a href="5787.html">Next: myVNA shortcut &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5782.html">
+                    <div class="message-subject">Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Jul 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5783.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Jul 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5784.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Jul 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5785.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Jul 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5786.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Jul 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5788.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">falcon7063000</span> - Jul 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5792.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Maxwell</span> - Jul 10, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5797.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">falcon7063000</span> - Jul 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5798.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">Bill Maxwell</span> - Jul 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5799.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jul 11, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5807.html">
+                    <div class="message-subject">Re: Measuring the frequency response of a balun</div>
+                    <div class="message-meta">
+                        <span class="author">tom_iphi</span> - Jul 11, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

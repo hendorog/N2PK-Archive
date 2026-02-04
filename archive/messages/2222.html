@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: AD9951 - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/11/index.html">November</a> <span>/</span> Message #2222
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: AD9951</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> pa3ake</div>
+                            <div><strong>Date:</strong> November 17, 2006 at 04:20</div>
+                            <div><strong>Message:</strong> #2222</div>
+                        </div>
+                    </div>
+                    <div class="message-body">The only problem that I see with the I0CG clock is that you need a<br>
+spectrum analyzer capable in the 500MHz region to allign the helical<br>
+filter. Any suggestions how to allign the helical without a spectrum<br>
+analyser would be greatly apreciated as my analyser goes from DC to<br>
+180MHz only...<br>
+Back to the topic: The results that I have with I0CG&#x27;s 500MHz clock are very good (price<br>
+about $25) I don&#x27;t think it can be beaten in price or performance by<br>
+any other solution at this moment.<br>
+An other advantage of the AD9951 is its reduced power consumption<br>
+with regard to the older AD DDS chips.<br>
+ Regards, Martein PA3AKE<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt; Hi Bill, &gt;<br>
+<div class="quote"><br>
+&gt; &gt;The fifth harmonic is extracted with a 3-pole Toko helical filter &gt;<br>
+&gt; Here you go, Bill. Pick an arbitrary frequency Toko filter/Osc<br>
+</div><br>
+combination &gt; and look up the cost and availability. Not much choice and not that<br>
+cheap. &gt;<br>
+<div class="quote"><br>
+&gt; &gt; He has made one with a second Toko filter to make an even lower &gt; &gt; nonharmonic level &gt;<br>
+&gt; And the phase noise? &gt;<br>
+&gt; &gt; I started with I0CG clock, the went to two cascded diode doublers<br>
+</div><br>
+and &gt; &gt; filters. Much more complex that what I0CG does and probably a<br>
+wasted &gt; &gt; effort! &gt;<br>
+<div class="quote"><br>
+&gt; Not at all, your multipliers most likely reduce phase noise &gt;<br>
+&gt; &gt;And you definitely do NOT want a PLL, either internal or external &gt;<br>
+&gt; Apparently this is not the case anymore. I went to Analog Devices<br>
+</div><br>
+seminar &gt; last month, the seminar agenda was High Speed System Applications<br>
+Design. &gt; They use the PLLs these days all around far to GHz range. Many of<br>
+the &gt; designs use the internal PLL. In fact this is the way to go. &gt;<br>
+<div class="quote"><br>
+&gt; The $50 I spent for the seminar was probably one of my best<br>
+</div><br>
+investments over &gt; the years. Lots of nice things were spoken about. &gt;<br>
+<div class="quote"><br>
+&gt; Ivan &gt; VE3iVM &gt;<br>
+&gt; ----- Original Message ----- &gt; From: &quot;billw77aaz&quot;  &gt; To:  &gt; Sent: Thursday, November 16, 2006 11:32 PM &gt; Subject: [N2PK-VNA] Re: AD9951 &gt;<br>
+&gt; &gt; VHF clocking of AD9951 need not be as elaborate as you may think.<br>
+</div><br>
+And &gt; &gt; you definitely do NOT want a PLL, either internal or external.<br>
+I0CG &gt; &gt; (I-zero-CG) has an AD9951 on double sided PCB. The clock is a $5 &gt; &gt; packaged 100 MHz oscillator, amplified/squared with MMIC. The<br>
+fifth &gt; &gt; harmonic is extracted with a 3-pole Toko helical filter and the<br>
+AD9951 &gt; &gt; is driven single ended at 500 MHz and it works well (nonharmonic &gt; &gt; signals at 55 dB below the 500 Mhz clock). &gt; &gt; &gt; &gt; He has made one with a second Toko filter to make an even lower &gt; &gt; nonharmonic level, to squelch criticism that the -55 dBc spurious &gt; &gt; should be better. &gt; &gt; &gt; &gt; I started with I0CG clock, the went to two cascded diode doublers<br>
+and &gt; &gt; filters. Much more complex that what I0CG does and probably a<br>
+wasted &gt; &gt; effort! His scheme is effective and cleverly minimalist. &gt; &gt; &gt; &gt; Still no coverage of the UHF band. &gt; &gt; &gt; &gt; Bill - W7AAZ &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="2221.html">&larr; Previous: Re: AD9951</a><a href="2223.html">Next: Re: AD9951 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2214.html">
+                    <div class="message-subject">AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2215.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2216.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Eugene Skopal</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2217.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2218.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2219.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">billw77aaz</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2220.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 16, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2221.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">billw77aaz</span> - Nov 17, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2222.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">pa3ake</span> - Nov 17, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2223.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 17, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2224.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 17, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2242.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">peepholenz</span> - Nov 25, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2243.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">pa3ake</span> - Nov 25, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2258.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">gleamfollower</span> - Dec 03, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2259.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">William N. Carver</span> - Dec 03, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2260.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 04, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2261.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">gleamfollower</span> - Dec 04, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9325.html">
+                    <div class="message-subject">AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">jehancocy</span> - Dec 31, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9326.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">jehancocy</span> - Dec 31, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9327.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 31, 2017
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9328.html">
+                    <div class="message-subject">Re: AD9951</div>
+                    <div class="message-meta">
+                        <span class="author">Dave</span> - Dec 31, 2017
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

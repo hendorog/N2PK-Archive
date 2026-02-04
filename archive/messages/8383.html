@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: crosstalk-measurement - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/08/index.html">August</a> <span>/</span> Message #8383
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: crosstalk-measurement</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> wolfgang.buesser@...</div>
+                            <div><strong>Date:</strong> August 31, 2014 at 11:15</div>
+                            <div><strong>Message:</strong> #8383</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :output-levels.pdfHi,in the meantime I have done a few more measurements:1)When using the VNA-TX itself as signal-source for the VVM I always get the same reading (within less than 0.1dB) for all harmonic-suppression-modes (basic, 4 samples, 8samples, 16 samples, 32 samples).This proves that harmonic-suppression is o.k. for correlated signals (which it was made for in the first place)2)I have repeated my measurements with an uncorrelated but frequency-stable signal-source:basic:        0.4dBm4-samples: 0.2dBm8-samples: -1dBm16-samples: -7dBm32-samples: -32dBmThe measurements vary by an increasing amount as the number of samples increases (up to more than +/-10dB) for 32 samples.I have tried to fine-tune the frequency in steps smaller than 1Hz to look for the maximum, but do not get stable readings.So my conclusion is: The use of harmonic-suppression on uncorrelated input-signals has VERY high requirements on the frequency stability of both - signal and VNA. These requirements depend on speed and workload of the computer operating-system and can thus vary from setup to setup and momentary load. While 4-sample mode is useful for its high improvement on dynamic-range, the higher modes are virtually unusable with VVM and uncorrelated signals -at least in my environment. I have 2 additional questions:1)How can I calibrate the VVM? I have entered different values in the calibration sheet and was expecting to find the VVM-reading to be corrected by the entered amount - at least at the same frequency. I don&#x27;t see any effect. Is there a special &quot;trick&quot;?2)I have measured the output levels of my VNA with a high-bandwidth-scope (see attached diagram). Are these values about o.k.?73 Wolfgang</div>
+                    <div class="thread-nav"><a href="8382.html">&larr; Previous: Re: VNA parts for sale</a><a href="8385.html">Next: Re: crosstalk-measurement &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8325.html">
+                    <div class="message-subject">crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 20, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8326.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 20, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8327.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 20, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8328.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 20, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8340.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Aug 22, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8383.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">wolfgang.buesser@...</span> - Aug 31, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8385.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 31, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8386.html">
+                    <div class="message-subject">Re: crosstalk-measurement [1 Attachment]</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 31, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8387.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">wolfgang.buesser@...</span> - Sep 01, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8388.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">wolfgang.buesser@...</span> - Sep 01, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8391.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Wolfgang Buesser</span> - Sep 12, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8392.html">
+                    <div class="message-subject">(no subject)</div>
+                    <div class="message-meta">
+                        <span class="author">(no author)</span> - Sep 12, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8393.html">
+                    <div class="message-subject">Re: crosstalk-measurement</div>
+                    <div class="message-meta">
+                        <span class="author">wolfgang.buesser@...</span> - Sep 14, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: xtal test again, transmission - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/08/index.html">August</a> <span>/</span> Message #7531
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: xtal test again, transmission</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Jack Smith</div>
+                            <div><strong>Date:</strong> August 02, 2012 at 07:13</div>
+                            <div><strong>Message:</strong> #7531</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Are you seeing some of the spurious resonance<br>
+<br>
+ modes common to crystals instead of the true parallel resonance?<br>
+<br>
+ Usually identifiable as having higher resistance than the true<br>
+<br>
+ parallel mode and also narrower width and more often found above<br>
+<br>
+ the series resonant frequency.<br>
+<br>
+These spurious resonance modes can be affected by drive level and<br>
+<br>
+ more spurious responses can often be seen at higher drive than<br>
+<br>
+ lower drive levels.<br>
+<br>
+Jack K8ZOA<br>
+<br>
+On 8/2/2012 8:56 AM, Glen wrote:<br>
+<br>
+  <br>
+<br>
+ Guys,<br>
+<br>
+  <br>
+<br>
+ OK, something<br>
+<br>
+ is not right, although the series part of the scan<br>
+<br>
+ looks normal.  I found that the parallel resonance<br>
+<br>
+ was way up at 9.15Mhz on this particular xtal.  My<br>
+<br>
+ scan was not covering that far up.  So, with both<br>
+<br>
+ resonance&#x27;s visible, still nothing on the equivalent<br>
+<br>
+ circuits<br>
+<br>
+ screen.  But,<br>
+<br>
+ changed from 45 degree phase method to 3db points,<br>
+<br>
+ and numbers appeared.  The numbers are not close to<br>
+<br>
+ the<br>
+<br>
+ reflection<br>
+<br>
+ tests on the same xtal made earlier.<br>
+<br>
+  <br>
+<br>
+ Something odd<br>
+<br>
+ though, the parallel resonance plot is just a couple<br>
+<br>
+ of blips when compared to the series plots.  I<br>
+<br>
+ suspect that they<br>
+<br>
+ are not<br>
+<br>
+ definitive enough for the software to pick up on,<br>
+<br>
+ and, therefore, no numbers are displayed.<br>
+<br>
+  <br>
+<br>
+ I will try<br>
+<br>
+ some other xtals...perhaps my jig is faulty.  Only<br>
+<br>
+ two transformers and a xtal.  I am using the 13db<br>
+<br>
+ pad from the generator<br>
+<br>
+ side through<br>
+<br>
+ the jig.<br>
+<br>
+  <br>
+<br>
+ 73&#x27;s<br>
+<br>
+  <br>
+<br>
+ Glen K4KV<br>
+<br>
+  <br>
+<br>
+   <br>
+<br>
+Kerry is correct, however the ideal setting is where<br>
+<br>
+ just the fundamental series and parallel resonance are<br>
+<br>
+ visible - please see the example traces in the<br>
+<br>
+ quickstart guide (it gives example traces)<br>
+<br>
+Dave<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com,<br>
+<br>
+ &quot;Kerry&quot; <br>
+<br>
+ wrote:<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; Just did some sweeps of a randomly-chosen 12 MHz<br>
+</div><br>
+<br>
+ crystal; this is the kind of display you should be<br>
+<br>
+ seeing;<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; <a href="http://i47.tinypic.com/349cmm1.jpg" target="_blank" rel="noopener">http://i47.tinypic.com/349cmm1.jpg</a><br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; I have included the VNA settings in the shot.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; The sweep can be narrower to exclude that ugly<br>
+</div><br>
+<br>
+ spurious resonance on the right (although not strictly<br>
+<br>
+ necessary as Equivalent Circuits ignores spurii) but<br>
+<br>
+ it should include both main series &amp; parallel<br>
+<br>
+ resonances (the first max &amp; min in the centre of<br>
+<br>
+ the screen).<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; This gives the following screens when Equivalent<br>
+</div><br>
+<br>
+ Circuits is ticked and the Refine Results button is<br>
+<br>
+ pressed;<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; <a href="http://i46.tinypic.com/kbrdbb.jpg" target="_blank" rel="noopener">http://i46.tinypic.com/kbrdbb.jpg</a><br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; <a href="http://i48.tinypic.com/2d0najc.jpg" target="_blank" rel="noopener">http://i48.tinypic.com/2d0najc.jpg</a><br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; The results using the &quot;3dB&quot; method and those<br>
+</div><br>
+<br>
+ using the &quot;45 degree&quot; method are very close.<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; Kerry VK2TIL.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7530.html">&larr; Previous: Re: xtal test again, transmission</a><a href="7532.html">Next: Re: xtal test again, transmission &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7526.html">
+                    <div class="message-subject">xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Aug 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7527.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7528.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7529.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7530.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Aug 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7531.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Aug 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7532.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7533.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Aug 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7534.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 04, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7535.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 05, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7536.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 05, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7537.html">
+                    <div class="message-subject">Re: xtal test again, transmission</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Aug 05, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

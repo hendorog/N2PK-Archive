@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Decoupling Questions - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/04/index.html">April</a> <span>/</span> Message #7392
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Decoupling Questions</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam</div>
+                            <div><strong>Date:</strong> April 21, 2012 at 07:32</div>
+                            <div><strong>Message:</strong> #7392</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Where the series resonance (dip in |Z|) occurs depends on the internal inductance and lead inductance. Your Cap A looks like a foil type, which would have high internal inductance, lowering the resonance.<br>
+The apparent absence of the dip in |Z| likely has to do with your scale. Paul&#x27;s dip was only about 1 ohm but showed up well on a log scale. Instead of log scale, you could zoom in on the area of the dip using a linear scale from 0 to 1 ohm (or 0 to 5 to catch most of the curve). In addition, you may not have a dense enough scan, so you may miss the deepest part of the dip. (I say that because the dip in the purple trace seems very &quot;piecewise linear&quot; at the bottom.)<br>
+ Sam W.<br>
+ --- In N2PK-VNA@yahoogroups.com, Brett Howard  wrote: &gt; &gt; Ok so I read the decoupling information starting on page 3 of this document: &gt; <a href="http://n2pk.com/VNA/n2pk_vna_pt_1_ver_c.pdf" target="_blank" rel="noopener">http://n2pk.com/VNA/n2pk_vna_pt_1_ver_c.pdf</a> &gt;<br>
+<div class="quote"><br>
+&gt; I then tried to measure 2 0.1uF caps from my junk drawer.<br>
+</div><br>
+Both of &gt; these caps read near 0.1uF based on my AADE LC meter. &gt;<br>
+<div class="quote"><br>
+&gt; For now we&#x27;ll refer to them as cap A and cab B.<br>
+</div><br>
+I&#x27;m not sure what &gt; type of cap cap A is but cap B is a ceramic disc type. &gt;<br>
+<div class="quote"><br>
+&gt; AADE measurement: &gt; Cap A: 0.09760uF &gt; Cap B: 0.082 uF (this is right after connection) &gt; on cap B the value climbs the longer its connected.<br>
+</div><br>
+After leaving it &gt; to climb for a while the final value was 0.0980 (and still climbing) &gt;<br>
+<div class="quote"><br>
+&gt; Ok so I then measured these two caps with myVNA in RF-IV mode and &gt; received the plot in the attached PDF.<br>
+</div><br>
+I just realized that the trace &gt; colors are not great but Cap A is the purple Capacitance trace (up &gt; top) and the blue Z plot (below).<br>
+Cap B is the blue capacitance trace &gt; and the pink Z trace. &gt;<br>
+<div class="quote"><br>
+&gt; My main question is to wonder what it is that I&#x27;m doing wrong in that &gt; I don&#x27;t see a dip at 10Mhz much like the plots in the PDF that Paul &gt; wrote.<br>
+</div><br>
+Later I&#x27;d like to test some parallel combinations much like &gt; the document did. &gt;<br>
+<div class="quote"><br>
+&gt; I thank you all for your help in learning what all is going on here. &gt; I&#x27;m just looking to maximize decoupling efficiency and take some of &gt; this knowledge into work and improve my designs.<br>
+</div><br>
+I&#x27;m a mostly all &gt; digital guy trying to get a better grasp of my analog overlords. ;) &gt;<br>
+<div class="quote"><br>
+&gt; ~Brett (N7MG) &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7391.html">&larr; Previous: Decoupling Questions</a><a href="7393.html">Next: Re: Decoupling Questions &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7391.html">
+                    <div class="message-subject">Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7392.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Apr 21, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7393.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Apr 21, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7394.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 21, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7395.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 22, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

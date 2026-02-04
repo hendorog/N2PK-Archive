@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh VNA Build, Commissioning/Testing Q&#x27;s - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2013/index.html">2013</a> <span>/</span> <a href="../2013/07/index.html">July</a> <span>/</span> Message #7786
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Fresh VNA Build, Commissioning/Testing Q&#x27;s</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> David Cummings</div>
+                            <div><strong>Date:</strong> July 05, 2013 at 08:53</div>
+                            <div><strong>Message:</strong> #7786</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Folks,     I picked up a set of the latest boards from Ivan and built it up over the last week or so. I was ecstatic when I got the RF Out showing a clean sinewave on the scope. Very nice stuff.<br>
+    I have a couple of questions about checking it out for proper operation. Is there a reference for check-out? I&#x27;ve done the voltage tests outlined by Ivan for the v4.2 boards. The RF out is approximately 800mV p-p at 29MHz (all measurements are before calibration), LO out are both 400mV. Does this match expected values? <br>
+   With nothing connected I get a floating value of around 0.3mV on ADC1, and 0.004mV on ADC2. Connecting J180 and J210 and RF out to Det1 In I see around 18.4mV, which drops to 5.8mV when I tick the DDS Phase Init Test box. The 18mV reading seems low according to the myVNA startup. Anywhere to look?<br>
+    Likewise, doing the same for Det2, I only get 0.660mV (I assume it&#x27;s mV as I have that setting chosen) with RF out connected.    I am using some spare cables that I should test, so it&#x27;s possible there&#x27;s issue there, though that seems a stretch. More likely I have a dry solder joint or a wrong component somewhere. Ideas?<br>
+BTW, I had an issue with the -5V supply - the Panasonic 10ohm 1% 0805 resistors supplied to me by Digi-Key probed out at 10k! Markings are correct, but I double checked a few from the same pack and they all probed at 10kOhm. Explains the -800mV instead of -5V, but that&#x27;s frustrating! I supposed I should write Digi-Key...<br>
+Thanks,-Dave AB3LM</div>
+                    <div class="thread-nav"><a href="7785.html">&larr; Previous: Re: VNA PCB</a><a href="7787.html">Next: Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7786.html">
+                    <div class="message-subject">Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">David Cummings</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7787.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7788.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Nelson</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7789.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Dave Miller</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7790.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7791.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7792.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Earle Craig</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7793.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jul 05, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7794.html">
+                    <div class="message-subject">Probes for W7ZCB&#x27;s tester</div>
+                    <div class="message-meta">
+                        <span class="author">peepholenz</span> - Jul 06, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7795.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">ag4c_nc</span> - Jul 06, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7796.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">David Cummings</span> - Jul 08, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7797.html">
+                    <div class="message-subject">Re: Fresh VNA Build, Commissioning/Testing Q&#x27;s</div>
+                    <div class="message-meta">
+                        <span class="author">David Cummings</span> - Jul 08, 2013
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

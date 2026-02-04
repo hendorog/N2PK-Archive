@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VSWR qusetion - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5856
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VSWR qusetion</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Bob Hagenbach</div>
+                            <div><strong>Date:</strong> August 12, 2010 at 02:50</div>
+                            <div><strong>Message:</strong> #5856</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I have a question about VSWR. Assume you have a perfect system: 100 watt transmitter with a 50 ohm 	output Z. 	A lossless transmission line with 	a characteristic impedance of 50 ohm. 	A load of 50 ohms.<br>
+<br>
+Since this is a perfect system the output impedance of the transmitter, the line impedance and the load are resistive (50 + j0) across the operating band of the transmitter.<br>
+ The 100 watt (50 dBm) transmitter produces 70.71 VRMS (100 volts peak) across a 50 ohm resistive load.<br>
+ Since the system is matched there should be no variation in voltage at different points along the transmission line.<br>
+ Now change the load from 50 to 75 ohms (75 + j0). This will produce a VSWR of 1.5<br>
+ Gama =<br>
+0.2 = (75 – 50)/(75 + 50) VSWR = (1+Gama)/(1-Gama)<br>
+ <a href="http://www.rfcafe.com/references/electrical/vswr.htm" target="_blank" rel="noopener">http://www.rfcafe.com/references/electrical/vswr.htm</a> (<a href="http://www.rfcafe.com/references/electrical/vswr.htm)" target="_blank" rel="noopener">http://www.rfcafe.com/references/electrical/vswr.htm)</a><br>
+ A VSWR of 1.5 gives a return loss of 14 dB.<br>
+<br>
+ In other words the power returned back to the transmitter is 14 dB below the power supplied by the transmitter. The reflected power is 3.98 watt or 36 dBm (50 – 14). Is this correct?<br>
+ It takes 14 VRMS (20 volts peak) to produce 4 watts across a 50 ohm load.<br>
+<br>
+ Standing waves will now be introduced on the line. At some point along the line the positive peaks of the incidence and reflected waves will add together. This will produce a maximum peak of 120 volts (100 volts (incidence) + 20 volts (reflected)).<br>
+ The maximum negative peak of the incidence and reflected waves are 100 and 20 volts respectively. This should be a combined maximum negative voltage of 80 volts. So now you have a standing wave on the line that swings from 120 volts to -80 volts (200 volt swing).<br>
+ Is this correct so far?</div>
+                    <div class="thread-nav"><a href="5855.html">&larr; Previous: Re: pse help a Newbie</a><a href="5857.html">Next: Re: VSWR qusetion &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5856.html">
+                    <div class="message-subject">VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 12, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5857.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Andy</span> - Aug 12, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5858.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5859.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Andy</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5860.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5870.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5874.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5875.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5876.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5877.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5878.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5880.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5882.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5884.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

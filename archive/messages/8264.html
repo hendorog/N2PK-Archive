@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measuring mOhms and nHenries - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/04/index.html">April</a> <span>/</span> Message #8264
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measuring mOhms and nHenries</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> April 23, 2014 at 23:07</div>
+                            <div><strong>Message:</strong> #8264</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Pierre et al,<br>
+<br>
+An interesting aside is related to the ground loop problem here.<br>
+<br>
+Al Ruehli, as part of his seminal work on partial inductance<br>
+<br>
+ over the<br>
+<br>
+ years, describes an L-shaped conductor over a solid plane here:<br>
+<br>
+For reference, Al&#x27;s first paper on his concept of partial<br>
+<br>
+ inductance<br>
+<br>
+is here:<br>
+<br>
+Anyway, as Al points out with respect to the L-shaped conductor,<br>
+<br>
+ the current in the ground plane largely flows directly under the<br>
+<br>
+L-shaped conductor at high frequencies with minimum loop<br>
+<br>
+ inductance<br>
+<br>
+as a result.<br>
+<br>
+ However, at very low frequencies, the current in the ground<br>
+<br>
+ plane<br>
+<br>
+largely flows along the diagonal between the endpoints of the<br>
+<br>
+ L-shaped<br>
+<br>
+ conductor resulting in a higher loop inductance but lower loop<br>
+<br>
+ resistance.<br>
+<br>
+At intermediate frequencies, the current in the ground plane<br>
+<br>
+ largely<br>
+<br>
+ flows (it is distributed with a varying density) between the<br>
+<br>
+ diagonal<br>
+<br>
+ and under the L.<br>
+<br>
+ You can get the reason from Al but lowest energy required<br>
+<br>
+ dominates<br>
+<br>
+ the solution as I recall.<br>
+<br>
+What happens with the L-shaped microstrip conductor at low<br>
+<br>
+ frequencies<br>
+<br>
+ is analogous to the power supply measurements problem here.<br>
+<br>
+Here the &#x27;ground&#x27; current flows in the inter-connecting coax<br>
+<br>
+ shields<br>
+<br>
+ at high frequencies and the detector measures the differential<br>
+<br>
+ voltage<br>
+<br>
+ at the power supply output or power distribution system, as<br>
+<br>
+ desired.<br>
+<br>
+ But at very low frequencies, the possibility exists for some of<br>
+<br>
+ the<br>
+<br>
+&#x27;ground&#x27; current to flow directly between DDS and detector input<br>
+<br>
+ since<br>
+<br>
+the two circuits have the same ground.<br>
+<br>
+At intermediate frequencies, there can be a mix of coax shield<br>
+<br>
+ and local<br>
+<br>
+ &#x27;ground&#x27; currents - ie a ground loop.<br>
+<br>
+With this mix of &#x27;ground&#x27; current paths, it is no longer clear<br>
+<br>
+ that the<br>
+<br>
+ detector measures the desired differential voltage at the power<br>
+<br>
+ supply or<br>
+<br>
+distribution system at all desired frequencies.<br>
+<br>
+The usual solution to the ground loop problem is to break one<br>
+<br>
+ path - for<br>
+<br>
+ example with a transformer or a diff amp in the signaling path.<br>
+<br>
+Regards,<br>
+<br>
+ Paul N2PK</div>
+                    <div class="thread-nav"><a href="8263.html">&larr; Previous: Re: Measuring mOhms and nHenries</a><a href="8265.html">Next: ready-to-go N2PK VNA eBayID: 221426492923 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8260.html">
+                    <div class="message-subject">Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">pfcaillaud</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8261.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">john</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8262.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8263.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8264.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Apr 23, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8269.html">
+                    <div class="message-subject">Re: Measuring mOhms and nHenries</div>
+                    <div class="message-meta">
+                        <span class="author">pfcaillaud</span> - Apr 28, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

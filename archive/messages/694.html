@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N2PK-VNA] Re: USB Interface - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/09/index.html">September</a> <span>/</span> Message #694
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>N2PK-VNA] Re: USB Interface</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Phil Harman</div>
+                            <div><strong>Date:</strong> September 25, 2005 at 02:06</div>
+                            <div><strong>Message:</strong> #694</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :<br>
+<br>
+ <br>
+----- Original Message -----<br>
+From: Phil Harman<br>
+ To: N2PK-VNA@yahoogroups.com<br>
+Sent: Sunday, 25 September 2005 12:26 Subject: Re: [N2PK-VNA] Re: USB Interface<br>
+Hi Dave,   Many thanks for the assistance. My reply in the text below.<br>
+   Phil... VK6APH<br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+g8kbb<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Saturday, 24 September 2005<br>
+<br>
+22:47<br>
+ Subject: [N2PK-VNA] Re: USB<br>
+<br>
+Interface<br>
+<br>
+Hi PhilIf you have installed the development tools, then when<br>
+<br>
+you plug in the board it should not cause driver installation (as it is<br>
+<br>
+already there). However, if it does, try following the installer and see<br>
+<br>
+if it picks up the ezusb.sys driver. If it does not, check first to see<br>
+<br>
+if you have the drivers loaded (look for a file called ezusbw2k.inf in<br>
+<br>
+the windows\inf folder). Also try browsing to the inf file from the new<br>
+<br>
+hardware wizard, which should be located in c:\cypress\usb\drivers if you<br>
+<br>
+followed the default installation location.<br>
+<br>
+- I can find the ezusbw2k file in windows\inf and also at<br>
+<br>
+c:\cypress\usb\drivers<br>
+  <br>
+ The fact that it is trying to install a driver means that the PCB<br>
+<br>
+is basically working. I presume you have not tried to program it :-)<br>
+  <br>
+ - I have not tried to program it!<br>
+<br>
+Try running ez-usb control panel. If it cannot find the board<br>
+<br>
+it will give you an error message. You don&#x27;t get the download button<br>
+<br>
+until it finds the device.<br>
+  <br>
+ - I get an error message saying that no devices<br>
+<br>
+are loaded. I&#x27;ll upload a utility called usbview to the files<br>
+<br>
+area - you can use this to view information on any USB device installed.<br>
+<br>
+See what it finds.<br>
+  <br>
+ - Thanks - attached is a screen shot. It looks<br>
+<br>
+like the device is attached OK but no drivers found.<br>
+<br>
+On Paul&#x27;s suggestion I&#x27;m going to knock up a programmer that can be<br>
+<br>
+used to check &amp; program the board without needing to load the<br>
+<br>
+development suite but it will take me a while (and I suspect won&#x27;t<br>
+<br>
+solve this one in fact)Dave--- In<br>
+<br>
+N2PK-VNA@yahoogroups.com, &quot;Phil Harman&quot; <br>
+<br>
+ wrote:&gt;<br>
+<br>
+I&#x27;m having a problem programming my FX2 USB adapter. When I plug it into a<br>
+<br>
+USB port on my PC, WinXP finds it as a new device and starts the driver<br>
+<br>
+install Wizard. &gt; &gt; Unfortunately XP can&#x27;t find the driver so<br>
+<br>
+the install fails. I&#x27;ve downloaded what I think is the correct FX2 Tools<br>
+<br>
+from the Cypress site, the file is called.  &gt; &gt;<br>
+<br>
+EZ-USB_DEVTOOLS_VERSION_261700.ZIP<br>
+<br>
+(Cy3681_ez_usb_fx2_development_kit_11.zip)&gt; &gt; I have<br>
+<br>
+installed this and can find and run the EZ-USB Control panel. There does<br>
+<br>
+not appear to be a Down Load button in this panel (perhaps it does not<br>
+<br>
+show until the FX2 is correctly connected?). &gt; &gt; What is the<br>
+<br>
+correct device driver and where is it located? &gt; &gt; Any<br>
+<br>
+assistance would be appreciated &gt; &gt; 73&#x27;s  Phil. VK6APH<br>
+<br>
+<div class="quote"><br>
+&gt; &gt; No virus found in this outgoing message.&gt; Checked by<br>
+</div><br>
+<br>
+AVG Anti-Virus.&gt; Version: 7.0.344 / Virus Database: 267.11.6/111 -<br>
+<br>
+Release Date: 23/09/05<br>
+<br>
+No virus found in this incoming message.Checked by AVG<br>
+<br>
+Anti-Virus.Version: 7.0.344 / Virus Database: 267.11.6/111 - Release Date:<br>
+<br>
+23/09/05</div>
+                    <div class="thread-nav"><a href="693.html">&larr; Previous: Re: VF Ocsillators Nov 17 Buy</a><a href="695.html">Next: usb interface question &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

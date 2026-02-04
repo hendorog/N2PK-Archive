@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some Harmonic Mixing Notes - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/06/index.html">June</a> <span>/</span> Message #3649
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Some Harmonic Mixing Notes</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> June 30, 2008 at 04:11</div>
+                            <div><strong>Message:</strong> #3649</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+As Dave mentioned, I have been making some experiments using a beta version of my transmission program that includes harmonic suppression with optional harmonic<br>
+mixing.<br>
+I have also made some (behind the scenes) comments about the results of those experiments.<br>
+ I am short on time preparing for a trip where I won&#x27;t have<br>
+email access, so I can only copy and paste some of those<br>
+comments below and a few overview comments here:<br>
+So far all of the shortcomings of harmonic suppression<br>
+appear with harmonic mixing at the 3rd or the 5th. Use of harmonic suppression at the fundamental (or 1st harmonic) seems to work very well.<br>
+With respect to harmonic mixing, the general solution to<br>
+ghost passbands with BPF DUTs and other spurious responses<br>
+with LPFs seems to require the addition of a bandpass filter in the squarer (see below for squarer info). Assuming 3rd<br>
+harmonic mixing, the added filter needs to be sharply skirted<br>
+and reject the 1st and the 5th harmonics by limiting its<br>
+passband to roughly FH AC04 squarer-&gt;67-315 MHz BPF-&gt;MSA1105-&gt;thru/2mBPF       -&gt;10dB-&gt;coax-&gt;DET#1 RF In<br>
+LO DDS-&gt;INA02186 squarer-&gt;6dB-&gt;75-115 MHz BPF-&gt;DET#1 LO In<br>
+With this setup, the fundamental is attenuated at both the<br>
+RF and LO detector inputs.<br>
+The detector LO input is about 300 mVpp at the 3rd harmonic<br>
+which drives the detector hard but now does NOT have<br>
+significant content at the 1st, 5th, and 7th. Instead the<br>
+detector will mix well at the 3rd, 9th, 15th, 21st,...<br>
+Note that the 67-315 MHz BPF in the RF DDS path means that<br>
+the 5th and 7th harmonics are still strong in that path.<br>
+The thru cal level at the 3rd with this setup is very strong<br>
+at about 0.55 VDC detected.<br>
+Here is a sweep with this setup around the 87 MHz ghost<br>
+passband for the 2m BPF:<br>
+(No trace of the 87 MHz ghost passband.)<br>
+I think this result lends further support to my theory that<br>
+the 87 MHz ghost passband without all the RF or LO DDS<br>
+filtering results from (2*5*F-7*F)=3*F where F is the DDS<br>
+fundamental near 29 MHz.<br>
+Numerically this is 87MHz/3=29MHz; 29MHz*5=145 MHz (in the<br>
+2m BPF passband); 145*2=290 MHz due to 2nd harmonic generation in the VNA detector; 290 MHz mixes with 7*29 MHz = 203 MHz at<br>
+the LO to yield 87 MHz at a pseudo 3rd harmonic that, in turn,<br>
+mixes with the 87 MHz at the LO to yield a steady set of 3rd harmonic phase samples. ---<br>
+--- Hi Dave,<br>
+I forgot to make a note here of particular interest with<br>
+respect to the low-pass filter testing that you and I both did.<br>
+The note is this:<br>
+Assume that the RF DDS squarer in use does not attenuate<br>
+the RF DDS fundamental with a filter of its own and that<br>
+the fundamental is approximately 0 to +4 dBm into the detector<br>
+during 3rd harmonic mixing as was the case in the above test<br>
+results above about 50 kHz.<br>
+Third harmonic mixing will be about 10 dB down from fundamental mixing. So, above 25 MHz or so, the 3rd harmonic level generated in the detector DUE to the fundamental will only be 55-10=45 dB<br>
+down from the 3rd harmonic CAL THRU level.<br>
+Harmonic suppression during third harmonic mixing will NOT be<br>
+able to distinguish the third harmonic level coming out of the<br>
+low-pass filter under testing from that being generated in the<br>
+detector due to the fundamental.<br>
+ <br>
+ If the low-pass filter stopband attenuation is much better than<br>
+45 dB, then the harmonic generation in the detector will dominate the test result.<br>
+As I mentioned in an earlier email, the way to test for this is to insert additional attenuation and see if the stopband<br>
+attenuation increases by a greater amount. If so, then detector<br>
+harmonic generation is significant.<br>
+This is, of course, similar to what conventional spectrum analyzers<br>
+do.<br>
+The fix in both cases is to either add more attenuation at the eventual expense of dynamic range or add a high-pass or bandpass<br>
+filter to the squarer that attenuates the fundamental.<br>
+There are also other mechanisms operative with VHF bandpass filters that result in ghost passbands that are only avoided by bandpass filters added to the test setup. ---<br>
+<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3648.html">&larr; Previous: Announcement: myVNA v0.27 now available</a><a href="3650.html">Next: Re: Some Harmonic Mixing Notes &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3649.html">
+                    <div class="message-subject">Some Harmonic Mixing Notes</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3650.html">
+                    <div class="message-subject">Re: Some Harmonic Mixing Notes</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 30, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

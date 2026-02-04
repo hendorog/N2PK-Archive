@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: 500 ohm transmission test - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5920
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: 500 ohm transmission test</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> August 24, 2010 at 22:24</div>
+                            <div><strong>Message:</strong> #5920</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Jeff,<br>
+<br>
+I want to test a filter with a 500 ohm termination.  Software is myVNA 0.54.<br>
+  <br>
+ Other than adjusting the Z to read 500 ohms and running the through cal, are there other preparations needed?<br>
+This definitely won&#x27;t work if you&#x27;re planning on using only the basic response transmission cal. There is nothing in its calcs that are Zo dependent.<br>
+I&#x27;d have to think more if 10/12-term calibration would<br>
+handle this, in principle, for sure but I think it would.<br>
+Then there&#x27;s the matter that the myVNA implementation of 10/12 term calibration may have never been tested before, so you&#x27;d probably be the guinea pig there.<br>
+Assuming you plan on proceeding and use 10 or 12 term calibration, I&#x27;d suggest you start with some known DUTs to see if you get expected test results before proceeding with tests on your filter.<br>
+Your other option is to use Tom&#x27;s VNWA program which<br>
+has a filter matching tool. With Tom&#x27;s program, you&#x27;d determine 50 ohm S-parameters again using 10 or 12 term calibration. Then use Tom&#x27;s software massaging of the data that permits adjusting the in and out impedances that the filter sees. You adjust them til<br>
+you see something you like in S21 and/or S11.<br>
+ I&#x27;m not sure if myVNA has a similar capability - Dave?<br>
+Anyway, I&#x27;d recommend Tom&#x27;s approach since it permits any terminating impedance including reactive which many filters need and it&#x27;s been tested.<br>
+73, Paul</div>
+                    <div class="thread-nav"><a href="5919.html">&larr; Previous: 500 ohm transmission test</a><a href="5921.html">Next: Re: 500 ohm transmission test &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5919.html">
+                    <div class="message-subject">500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5920.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5921.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5922.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5923.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Lee K7TJR</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5924.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Lee K7TJR</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5925.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5926.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5927.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5928.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5929.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5930.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5931.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5932.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5938.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5939.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5940.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5941.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Charlie Mazoch</span> - Aug 25, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5942.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5943.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Lee K7TJR</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5944.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5945.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5946.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5947.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Lee K7TJR</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5948.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5949.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5950.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5951.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Lee K7TJR</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5952.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5953.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Aug 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5954.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5955.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5956.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Lee K7TJR</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5957.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5958.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5959.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5960.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5961.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5962.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5963.html">
+                    <div class="message-subject">Re: 500 ohm transmission test</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5964.html">
+                    <div class="message-subject">Re: Calibration Procedures (and build progress update)</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Aug 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5965.html">
+                    <div class="message-subject">Re: Calibration Procedures (and build progress update)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5966.html">
+                    <div class="message-subject">Re: Calibration Procedures (and build progress update)</div>
+                    <div class="message-meta">
+                        <span class="author">David Cummings</span> - Aug 31, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5967.html">
+                    <div class="message-subject">Re: Calibration Procedures (and build progress update)</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Aug 31, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

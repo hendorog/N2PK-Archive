@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Attenuators control - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2019/index.html">2019</a> <span>/</span> <a href="../2019/02/index.html">February</a> <span>/</span> Message #9513
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Attenuators control</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Mail</div>
+                            <div><strong>Date:</strong> February 11, 2019 at 06:28</div>
+                            <div><strong>Message:</strong> #9513</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :Hi Gianfranco,  Did you configure the attenuator controls? First in View-&gt;Options menu uncheck “Hide switch and attenuator controls”, close that , then in “Switch and Attenuators “ screen in the left pane select “Configure settings” and check the attenuator direction and logic. Also check the myVNA Guide for details.  Ivan VE3iVM  From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] Sent: Monday, February 11, 2019 7:34 AMTo: N2PK-VNA@yahoogroups.comSubject: Re: [N2PK-VNA] Attenuators control  Without installing any pull up resistor , just connecting the oscilloscope probe to the output pinand activating the I/O testing/ toggle line   I see the square wave with the oscilloscope.If the output is an open collector I should not see anything with the oscilloscope.73GianfrancoIl 11/02/2019 12:57, Marc OLANIE Marc.olanie@... [N2PK-VNA] ha scritto:   😊 I don’t understand what you don’t understand 😃 but I’m pretty sure we will succeed.An open collector output has a “don’t care” level and high Z output when “off”, and a gnd level when “on”. If you put a scope probe on this output without a pull-up resistor, you’ll just try to measure the variation between “nothing” -same as putting your probe in the air- and gnd -same trace, OV detected. If you add a pull-up resistor on this open collector output and a 3 or 5V  voltage on the other side of the resistor, the voltage on the output will be 3 or 5 volt when the gpio is “high Z” (insulated from gnd) and 0V when the gpio is active (grounded). If you don’t add this resistor and try to inject 5V directly on the output of your open collector IC, you will fry the circuit, as absolutely no load could limit the current passing between vss and vdd thru the gpio 73’Marc f6itu   De : N2PK-VNA@yahoogroups.com  Envoyé : lundi 11 février 2019 11:35À : N2PK-VNA@yahoogroups.comObjet : Re: [N2PK-VNA] Attenuators control   HiI do not understand why if I test the I/O using the oscilloscope I see the level going up and down .GianfrancoIl 11/02/2019 09:03, Marc OLANIE Marc.olanie@... [N2PK-VNA] ha scritto:  Hi GianfrancoA scope cannot directly « see » an open collector output. The triggering of the attenuator is done with a gnd level. You always can verify the change of state of each pin if you apply a +3.3V voltage on this pin VIA A 5K OR 10K PULL-UP RESISTOR (never directly). The state of the pin will change from 5V (inactive) to 0 V/GND (active) depending on the software commands.If you have a look at the general connection diagram at <a href="http://www.makarov.ca/download/vna/v5/Board%20v5%20connection%20diagram.pdfyou’ll" target="_blank" rel="noopener">http://www.makarov.ca/download/vna/v5/Board%20v5%20connection%20diagram.pdfyou’ll</a> obtain all infos concerning these O.C. outputs. Beware, these output are not buffered and cannot drive a relay or any important load. CheersMarc f6itu   De : N2PK-VNA@yahoogroups.com  Envoyé : lundi 11 février 2019 08:36À : N2PK-VNA@yahoogroups.comObjet : [N2PK-VNA] Attenuators control   Hi, I am upgrading my VNA  with a S Parameter Set ( thanks to Ivan )and an attenuator with 3 cells that I am going to build.To understand the interface  needed to control  the relay (I will not use  latching relay)of the attenuator  I tested,  with the oscilloscope, the output of the USBinterface.Apparently no signal.Checking the output with the test  I/O function of the myVNA(G8KBB ) software everything seems in order. May be I am not setting correctly the functions of the software.Can anybody give a suggestion ?ThanksRegardsIZ2ZNC   Mail priva di virus. www.avg.com</div>
+                    <div class="thread-nav"><a href="9512.html">&larr; Previous: Re: Attenuators control</a><a href="9514.html">Next: Re: Attenuators control &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9506.html">
+                    <div class="message-subject">Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">gianfrancocanale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9507.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9508.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9509.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9510.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9511.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9512.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9513.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Mail</span> - Feb 11, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9514.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">gianfrancocanale</span> - Feb 13, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9515.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">Mail</span> - Feb 13, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9516.html">
+                    <div class="message-subject">Re: Attenuators control</div>
+                    <div class="message-meta">
+                        <span class="author">G. Canale</span> - Feb 14, 2019
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

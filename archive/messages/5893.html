@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: ADC timeout errors - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5893
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: ADC timeout errors</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> jghbeta</div>
+                            <div><strong>Date:</strong> August 17, 2010 at 16:56</div>
+                            <div><strong>Message:</strong> #5893</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Right again, I had forgotten about that. Everything is back to normal. Thanks!<br>
+Jim W1JGH<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;david529007&quot;  wrote: &gt; &gt; Have you set the clock frequency under &quot;hardware&quot; correctly? Sounds like you have a 156 MHz master oscillator and have not se the clock which will be as per the original 148 MHz device. &gt;<br>
+<div class="quote"><br>
+&gt; Dave &gt;<br>
+&gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, &quot;jghbeta&quot;  wrote: &gt; &gt; &gt; &gt; Hi Dave, Ivan &gt; &gt;<br>
+&gt; &gt; It was a dry contact on pin 26 of the Cypress chip. Now nCS is being asserted. Thanks for your help! &gt; &gt;<br>
+&gt; &gt; The only issue left, and this should go into a separate message track, is the frequency disparity in the Signal Generator. I am asking for 9.7 MHz and getting 10.216.819. My frequency meter is calibrated against a GPS standard and also matches other meters around my shack. A scan of a 10.7 crystal filter also shows the resonant frequeny to be off by the same 512 MHz in the VNA display. &gt; &gt;<br>
+&gt; &gt; Ideas? &gt; &gt;<br>
+&gt; &gt; Jim W1JGH &gt; &gt;<br>
+&gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt; &gt; &gt; &gt; &gt; Jinm, &gt; &gt; &gt;<br>
+&gt; &gt; &gt; your ADC1 is working, so this is not the signal inverting issue. &gt; &gt; &gt; Also, you are saying the nCS signal does not reach the ADC2 chip. nCS does<br>
+&gt; &gt; &gt; not have anything to do with the ADC *output* signal inversion. The nCS<br>
+&gt; &gt; &gt; signal has to be there regardless of the board version. &gt; &gt; &gt;<br>
+&gt; &gt; &gt; Ivan &gt; &gt; &gt;<br>
+&gt; &gt; &gt; ----- Original Message -----<br>
+&gt; &gt; &gt; From: &quot;jghbeta&quot;  &gt; &gt; &gt; To:  &gt; &gt; &gt; Sent: Monday, August 16, 2010 10:19 AM &gt; &gt; &gt; Subject: [N2PK-VNA] Re: ADC timeout errors &gt; &gt; &gt;<br>
+&gt; &gt; &gt;<br>
+&gt; &gt; &gt; &gt;I posted a message earlier that I don&#x27;t see in the web site. The Test<br>
+&gt; &gt; &gt; &gt;Hardware I/O toggle certainly toggles ADC1 but not ADC2. nCS is not being<br>
+&gt; &gt; &gt; &gt;asserted. That makes the USB interface the suspect. DVM or scope show<br>
+&gt; &gt; &gt; &gt;identical info. &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; I have one of the earlier Ivan&#x27;s boards with a separate USB board from<br>
+&gt; &gt; &gt; &gt; David. Is there a difference about the inversion of the ADC signal that I<br>
+&gt; &gt; &gt; &gt; have to consider with the USB driver? I seem to recall someone mentioned<br>
+&gt; &gt; &gt; &gt; that the newer V5 boards do not have the inverting transistors any longer. &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Jim W1JGH &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; So did you trace the signals produced with the Test Hardware I/O utility<br>
+&gt; &gt; &gt; &gt;&gt; all &gt; &gt; &gt; &gt;&gt; the way up to the ADC pins ? I think Dave&#x27;s documentation says that the &gt; &gt; &gt; &gt;&gt; &quot;toggle&quot; visual indicator does not reflect the actual voltage levels on<br>
+&gt; &gt; &gt; &gt;&gt; the &gt; &gt; &gt; &gt;&gt; pins. You should check the levels with a scope. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; Regards, &gt; &gt; &gt; &gt;&gt; Ivan &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; ----- Original Message -----<br>
+&gt; &gt; &gt; &gt;&gt; From: &quot;jghbeta&quot;  &gt; &gt; &gt; &gt;&gt; To:  &gt; &gt; &gt; &gt;&gt; Sent: Sunday, August 15, 2010 1:43 PM &gt; &gt; &gt; &gt;&gt; Subject: [N2PK-VNA] Re: ADC timeout errors &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; Here is what I have now: &gt; &gt; &gt; &gt;&gt; I am fully upgraded to version 54 with driver V6.2.2 (file &gt; &gt; &gt; &gt;&gt; cysusb_vist_w7-32.sys). I was able to calibrate but timeouts pop out here &gt; &gt; &gt; &gt;&gt; and there. &gt; &gt; &gt; &gt;&gt; What I can confirm now is that the timeouts are associated with ADC2, not &gt; &gt; &gt; &gt;&gt; ADC1. The Test Hardware I/O utility lets me toggle ADC1 but ADC2 is non &gt; &gt; &gt; &gt;&gt; responsive. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; I have observed that running the Signal Generator utility the output &gt; &gt; &gt; &gt;&gt; frequency (with fixed frequency)is out by over 500KHz. Could this be &gt; &gt; &gt; &gt;&gt; related? &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; Jim W1JGH &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; --- In N2PK-VNA@yahoogroups.com, left@ wrote: &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; Jim, &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; I think you said your hardware version is v4.x. &gt; &gt; &gt; &gt;&gt; &gt; I so, check in Windows Control Panel (system-device manager-usb) that<br>
+&gt; &gt; &gt; &gt;&gt; &gt; your &gt; &gt; &gt; &gt;&gt; &gt; computer loads the v4.x driver for it. If you see v5.x gets loaded,<br>
+&gt; &gt; &gt; &gt;&gt; &gt; then &gt; &gt; &gt; &gt;&gt; &gt; this is what causes your timeout problem as the result of &gt; &gt; &gt; &gt;&gt; &gt; misconfiguration. &gt; &gt; &gt; &gt;&gt; &gt; v5.x hardware has the ADC signal inverted and the driver for it will &gt; &gt; &gt; &gt;&gt; &gt; report ADC timeout on v4.x hardware. You configure the VNA via Dave&#x27;s<br>
+&gt; &gt; &gt; &gt;&gt; &gt; USB &gt; &gt; &gt; &gt;&gt; &gt; Configure utility program by writing the proper ID string in the VNA&#x27;s &gt; &gt; &gt; &gt;&gt; &gt; memory. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; This all is assuming you get timeouts as soon as you try a calibration.<br>
+&gt; &gt; &gt; &gt;&gt; &gt; If &gt; &gt; &gt; &gt;&gt; &gt; your problem is intermittent though, that means it is somewhere else.<br>
+&gt; &gt; &gt; &gt;&gt; &gt; May &gt; &gt; &gt; &gt;&gt; &gt; be in the non-v2 USB cable. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; Ivan &gt; &gt; &gt; &gt;&gt; &gt; VE3iVM &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; --- On Sun, 8/15/10, david529007  wrote: &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; From: david529007  &gt; &gt; &gt; &gt;&gt; &gt; &gt; Subject: [N2PK-VNA] Re: ADC timeout errors &gt; &gt; &gt; &gt;&gt; &gt; &gt; To: N2PK-VNA@yahoogroups.com &gt; &gt; &gt; &gt;&gt; &gt; &gt; Date: Sunday, August 15, 2010, 9:10 AM &gt; &gt; &gt; &gt;&gt; &gt; &gt; With USB timeouts are nothing to do &gt; &gt; &gt; &gt;&gt; &gt; &gt; with the PC, its configuration or myVNA. With USB timeouts &gt; &gt; &gt; &gt;&gt; &gt; &gt; are a purely local issue between the USB adapter and the VNA &gt; &gt; &gt; &gt;&gt; &gt; &gt; hardware. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; Also the executable code running on the USB adapter did not &gt; &gt; &gt; &gt;&gt; &gt; &gt; change with the latest signed version - it was just signed. &gt; &gt; &gt; &gt;&gt; &gt; &gt; Last change was about 3 years ago I believe. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; Therefore I would suggest in the first instannce look at &gt; &gt; &gt; &gt;&gt; &gt; &gt; the hardware and connectivity to the USB interface. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; The fact that it appeared out of the blue would tend also &gt; &gt; &gt; &gt;&gt; &gt; &gt; to point to a hardware issue (but of course it is always &gt; &gt; &gt; &gt;&gt; &gt; &gt; possible that it is not and such a bug has been latent all &gt; &gt; &gt; &gt;&gt; &gt; &gt; that time) &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; The PC has no involvement in the ADC input process save for &gt; &gt; &gt; &gt;&gt; &gt; &gt; the fact that it asks the USB interface to read the ADC. The &gt; &gt; &gt; &gt;&gt; &gt; &gt; microcontroller in the USB interfcae chip maintains a state &gt; &gt; &gt; &gt;&gt; &gt; &gt; machine that controls ADC operation - it is responsible for &gt; &gt; &gt; &gt;&gt; &gt; &gt; all I/O activity from the interface completely autonomously. &gt; &gt; &gt; &gt;&gt; &gt; &gt; I suggest in the first instance that you get a copy of the &gt; &gt; &gt; &gt;&gt; &gt; &gt; documentation from my website and hand a scope or logic &gt; &gt; &gt; &gt;&gt; &gt; &gt; analyser on the pins. If that is unsuccessful drop me an &gt; &gt; &gt; &gt;&gt; &gt; &gt; email and we&#x27;ll do some more intensive debugging.... &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; Regards &gt; &gt; &gt; &gt;&gt; &gt; &gt; Dave &gt; &gt; &gt; &gt;&gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &gt; &gt; &gt; &gt;&gt; &gt; &gt; &quot;jghbeta&quot;  wrote: &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; I have installed the latest drivers (v22 for Windows &gt; &gt; &gt; &gt;&gt; &gt; &gt; 7) and myVNA (version 54) and I still get ADC timeouts while &gt; &gt; &gt; &gt;&gt; &gt; &gt; attempting to calibrate. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; Jim W1JGH &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &gt; &gt; &gt; &gt;&gt; &gt; &gt; Paul Kiciak <br>
+</div><br>
+<br>
+ wrote: &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; Hi Jim, &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; Hmm, dunno about Windows 7 with USB. I know &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; Dave has seen ADC problems with PAR port on &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; occasion due to Windows polling, I think. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; Maybe wait for Dave to respond or you might try &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; the interface diagnostics in myVNA to see if &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; you can find something amiss that way. &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; 73, &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; Paul &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; ------------------------------------ &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; N2PK-VNA-fullfeatured@yahoogroups.com &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; ------------------------------------ &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt;&gt; Yahoo! Groups Links &gt; &gt; &gt; &gt;&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="5892.html">&larr; Previous: Re: pse help a newbie</a><a href="5894.html">Next: Re: a rookie question &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5861.html">
+                    <div class="message-subject">ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5862.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5863.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5864.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5865.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5869.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5871.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5872.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5873.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5881.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5885.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5888.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5889.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5890.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5891.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Aug 17, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5893.html">
+                    <div class="message-subject">Re: ADC timeout errors</div>
+                    <div class="message-meta">
+                        <span class="author">jghbeta</span> - Aug 17, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

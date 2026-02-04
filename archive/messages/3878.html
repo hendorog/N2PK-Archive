@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: troubleshooting USB and VNA (success at last) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/08/index.html">August</a> <span>/</span> Message #3878
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: troubleshooting USB and VNA (success at last)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Steve Ratzlaff</div>
+                            <div><strong>Date:</strong> August 05, 2008 at 19:56</div>
+                            <div><strong>Message:</strong> #3878</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thanks to Dave Robert&#x27;s information I worked through those<br>
+steps; the HSUSB appears to be working properly. I found a missing &quot;FQ_UD&quot;<br>
+signal to the DDS chips. U130 output pin had the signal but not the trace to the<br>
+DDS. There was solder on the pin and it looked to be soldered, but no<br>
+continuity. Resoldering it appears to be my main problem--both DDS now have<br>
+proper RF outputs. (I used a logic probe to trace the control<br>
+signals.) I believe I&#x27;m on my way now to finishing the VNA project, and<br>
+since the HSUSB appears to be working properly, I won&#x27;t have to try to figure<br>
+out why the parallel port was giving problems. Thanks to all who offered support and especially Dave<br>
+Roberts. 73, Steve  <br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+g8kbb<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Saturday, August 02, 2008 12:39<br>
+<br>
+AM<br>
+ Subject: [N2PK-VNA] Re: troubleshooting<br>
+<br>
+USB and VNA<br>
+<br>
+ Hi SteveOK, if you got to there you are making<br>
+<br>
+progress.Now, next steps1. get the connection diagram for<br>
+<br>
+Dave&#x27;s PCB fro the files area. You will find it here:<a href="http://groups." target="_blank" rel="noopener">http://groups.</a> yahoo.com/ group/N2PK- VNA/files/ KF4BQ/2.<br>
+<br>
+disconnect the VNA by the way - just concentrate on the interface for<br>
+<br>
+now.3. locate the Atten lines connector H3 pins 6, 8, 10. Follow<br>
+<br>
+previous instructions and check each toggles correctly.4. Repeat<br>
+<br>
+this for port A and B noting that only the output lines will toggle, so<br>
+<br>
+for example port A bits 2,3,4,5 and 6 are the DDS control lines and you<br>
+<br>
+should be able to get them to toggle. Bit 7 is an ADC input, tying this<br>
+<br>
+high or low on H1 pin 1 will cause a change to the data byte READ but<br>
+<br>
+remember that a change to a line does not appear in the read data until<br>
+<br>
+the third time you read due to internal doubble buffering.5. Check<br>
+<br>
+the ADC lines and inputs in the same way6. Once you are satisfied that<br>
+<br>
+the interface works, try the &quot;Build Set Message&quot; command. Put a scope on<br>
+<br>
+the DDS lines but note that what is about to happen is about to happen<br>
+<br>
+very quickly so a storage scope would be better. Tick the &quot;set dds&quot; option<br>
+<br>
+and enter a frequency for LO and RF of something that toggles, for example<br>
+<br>
+0x5555555555. COnnect scope to DDS lines (or a logic analyser) and execute<br>
+<br>
+the command with the &quot;write VNA interface&quot; button. You will get a series<br>
+<br>
+of very fast pulses as the chip tries to set the DDS. If you do not<br>
+<br>
+have a storage scope or logic analyser, then you can achieve a similar<br>
+<br>
+repetitive effect using myVNA and the sweep function. Go to instrument<br>
+<br>
+mode, signal generator, select the sweep option, give it a couple of<br>
+<br>
+frequencies to sweep from, set the step delay to 100 usec, the number of<br>
+<br>
+steps to 1000 and click start. You should then see a continuous series of<br>
+<br>
+pulses on the DDS control lines. COmpare this with the diagrams in the<br>
+<br>
+myVNA quickstart guide or the more detailed traces here<a href="http://g8kbb." target="_blank" rel="noopener">http://g8kbb.</a> roberts-family- home.co.uk/ USB_Interface_ Timings.doc7.<br>
+<br>
+Once you are satisfied that the interface is working, connect it to the<br>
+<br>
+VNA. Repeat step 6 and trace the lines to the DDS chips. CHeck the DDS<br>
+<br>
+output, it should be sweeping.8. Once that is working move to the ADC.<br>
+<br>
+Use the signal generator function of myVNA again. Click the &quot;fixed<br>
+<br>
+frequency&quot; function and &quot;show ADC1 readings&quot; button. Click &quot;start&quot;. If it<br>
+<br>
+is working you will see a changing reading bottom left.9. If you<br>
+<br>
+get this far you are pretty much there.I&#x27;ll try to connect again in a<br>
+<br>
+few days time but as others keep saying, don&#x27;t give up. the N2PK is a damn<br>
+<br>
+fine piece of kit and we&#x27;ll help you get there !Best<br>
+<br>
+regardsDave--- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;Steve Ratzlaff&quot;  wrote:&gt;&gt; Hi<br>
+<br>
+Dave,&gt; OK, everything worked through step 7 of these instructions (the<br>
+<br>
+proper N2PK device was already found when I opened the program), using<br>
+<br>
+your own example for the attenuator. I&#x27;ll figure out where to check on the<br>
+<br>
+Dave B interface board. Maybe I can figure out how to get the DDS data<br>
+<br>
+lines message built and tested.&gt; Thanks!&gt; Steve&gt; -----<br>
+<br>
+Original Message ----- &gt; From: g8kbb &gt; To: N2PK-VNA@yahoogroup s.com<br>
+<br>
+<div class="quote"><br>
+&gt; Sent: Friday, August 01, 2008 3:52 PM&gt; Subject: [N2PK-VNA] Re:<br>
+</div><br>
+<br>
+troubleshooting USB and VNA&gt; &gt; &gt; Hi STeve&gt; Turning<br>
+<br>
+in for the night here.&gt; Here are a few steps you might try with the USB<br>
+<br>
+configuration program:&gt; &gt; Using USB Configure to debug the<br>
+<br>
+interface&gt; &gt; 1. Run USB configure&gt; &gt; 2. Select the<br>
+<br>
+setup tab, click &quot;find devices&quot; and make sure it &gt; has found the<br>
+<br>
+interface. It may find more than one if you have &gt; multiple VNAs. If<br>
+<br>
+not and more than one appear to exist then Windows &gt; is confused,<br>
+<br>
+possibly by rapid connection and disconnection from USB &gt;<br>
+<br>
+ports&gt; 3. Click on communicate with adapter.&gt; 4. Click on Check<br>
+<br>
+VNA Interface. If it finds the USB interface &gt; and finds that it is<br>
+<br>
+correctly responding you will get a message like &gt; this&gt; Usb<br>
+<br>
+Interface String Identifier : index=1 :Cypress&gt; Usb Interface String<br>
+<br>
+Identifier : index=2 :N2PK VNA&gt; Pipe: 0, Type BLK, Endpoint 2 OUT Max<br>
+<br>
+Packet Size 0x200&gt; Pipe: 1, Type BLK, Endpoint 6 IN Max Packet Size<br>
+<br>
+0x200&gt; N2PK VNA Interface found.&gt; 5. Click on &quot;Build Raw<br>
+<br>
+Message&quot;. Use it to create a message, for &gt; example, tick the<br>
+<br>
+&quot;Attenuator&quot; line and put in a value in the range 0 &gt; to 7. A<br>
+<br>
+message such as this &gt; 5A 20 00 00 07 00 &gt; will appear in the<br>
+<br>
+lower pane.&gt; 6. Then click on &quot;Write VNA Interface&quot; The upper pane<br>
+<br>
+should &gt; show the following&gt; Message to Write :5A 20 00 00 07 00<br>
+<br>
+<div class="quote"><br>
+&gt; Write operation to USB chip succeeded.&gt; 7. Click Read<br>
+</div><br>
+<br>
+Interface and you will get a response. Click &gt; again, after the third<br>
+<br>
+click it will probably change.&gt; 8. Get a meter and check the lines on<br>
+<br>
+the 40 pin connector from &gt; the USB interface. In the above example the<br>
+<br>
+attenuator lines should &gt; change state depending on the value you<br>
+<br>
+send.&gt;</div>
+                    <div class="thread-nav"><a href="3877.html">&larr; Previous: Re: AADE Meter</a><a href="3879.html">Next: HSUSB Test Program &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3878.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA (success at last)</div>
+                    <div class="message-meta">
+                        <span class="author">Steve Ratzlaff</span> - Aug 05, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3883.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA (success at last)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3884.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA (success at last)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3885.html">
+                    <div class="message-subject">Re: [SPAM+Header] - Re: [N2PK-VNA] Re: troubleshooting USB and VNA (</div>
+                    <div class="message-meta">
+                        <span class="author">marc olanié</span> - Aug 08, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3886.html">
+                    <div class="message-subject">Re: troubleshooting USB and VNA (success at last)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 08, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

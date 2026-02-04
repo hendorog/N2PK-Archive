@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: 100-1500MHz transverter - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2015/index.html">2015</a> <span>/</span> <a href="../2015/04/index.html">April</a> <span>/</span> Message #8714
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: 100-1500MHz transverter</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Henry Tang</div>
+                            <div><strong>Date:</strong> April 02, 2015 at 18:11</div>
+                            <div><strong>Message:</strong> #8714</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Ken,I like to get one as well.ThanksHenry<br>
+<br>
+ On Thursday, March 26, 2015 1:38 PM, &quot;Bruce Harvey bharvey@... [N2PK-VNA]&quot;  wrote:<br>
+<br>
+ <br>
+<br>
+ Hi,<br>
+<br>
+ I am interested in the PCB also.<br>
+<br>
+ Thanks,<br>
+<br>
+Bruce, VE1II<br>
+<br>
+ On 3/25/2015 10:41 PM, Ken Howard kenelm@...<br>
+<br>
+ [N2PK-VNA] wrote:<br>
+<br>
+ <br>
+<br>
+ Hi everyone<br>
+<br>
+ I have just<br>
+<br>
+ completed a prototype transverter which gives up to<br>
+<br>
+ 100MHz bandwidth, continuously variable, in the range<br>
+<br>
+ 100MHz to &gt;1500MHz. Ultimately I intend to make a<br>
+<br>
+ unit that will work up to around 10-12GHz, but this<br>
+<br>
+ seemed an easier target to start with, and more likely<br>
+<br>
+ to be popular with other users. Results are promising,<br>
+<br>
+ with better than 60dB dynamic range across the whole<br>
+<br>
+ bandwidth (with my N2PK VNA in 3rd harmonic mode to get<br>
+<br>
+ a 100MHz sweep). This is with a pretty rough layout - so<br>
+<br>
+ should be better with good PCB design.<br>
+<br>
+ So - in<br>
+<br>
+ order to progress I will need to get PCBs fabricated. A<br>
+<br>
+ sensible minimum order would be at least 10-off, which<br>
+<br>
+ would put the price at around $40 each. At this stage I<br>
+<br>
+ am inviting expressions of interest to gauge if it worth<br>
+<br>
+ proceeding or not, so, if you like the idea please let<br>
+<br>
+ me know.<br>
+<br>
+ The design is quite conventional, and makes use<br>
+<br>
+ of readily available SMD filters and mixers (excuse<br>
+<br>
+ ASCII art, but it doesn’t appear possible to post<br>
+<br>
+ graphics to this group):<br>
+<br>
+ [VNA<br>
+<br>
+ out]——&gt;[up mix]-——&gt;[BPF]——&gt;[down<br>
+<br>
+ mix]——&gt;[LPF]——&gt;[Bridge]—- <br>
+<br>
+            <br>
+<br>
+     |                   |                   |     |<br>
+<br>
+            <br>
+<br>
+     |                   |                   |   [DUT]<br>
+<br>
+          <br>
+<br>
+ [~2400MHz LO]         [Synth VFO]             |     |<br>
+<br>
+            <br>
+<br>
+     |                   |                   --o o-o o<br>
+<br>
+            <br>
+<br>
+     |                   |                      /   /    <br>
+<br>
+             <br>
+<br>
+ [VNA<br>
+<br>
+ in]&lt;——[down mix]&lt;——[BPF]&lt;——-[up<br>
+<br>
+ mix]&lt;—————————————————o   o——[50R]<br>
+<br>
+ NOTE: the<br>
+<br>
+ PCB will probably not include the synthesised VFO, as I<br>
+<br>
+ am using an external source, and I expect others will<br>
+<br>
+ choose to do the same.<br>
+<br>
+ Cheers<br>
+<br>
+ —Ken—<br>
+<br>
+  VK5KEN<br>
+<br>
+ 			 				 			 		 			 				This email has been checked for viruses by Avast antivirus software. 				www.avast.com 			 		<br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+ #ygrps-yiv-1773928949</div>
+                    <div class="thread-nav"><a href="8713.html">&larr; Previous: Re: dynamic range of detectors</a><a href="8715.html">Next: Re: N2PK Kit - update &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8623.html">
+                    <div class="message-subject">RFIV SMA connectors</div>
+                    <div class="message-meta">
+                        <span class="author">jehancocy</span> - Feb 07, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8624.html">
+                    <div class="message-subject">Re: RFIV SMA connectors</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Feb 08, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8625.html">
+                    <div class="message-subject">Re: RFIV SMA connectors</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Feb 08, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8665.html">
+                    <div class="message-subject">RF cables and connectors</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Mar 05, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8691.html">
+                    <div class="message-subject">100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Mar 25, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8692.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8693.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">ron</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8694.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">Paweł Stobiński</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8696.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">Bruce Harvey</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8697.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Habecker</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8698.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">Ken Howard</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8699.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">ripvanham</span> - Mar 26, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8700.html">
+                    <div class="message-subject">Re: RFIV SMA connectors</div>
+                    <div class="message-meta">
+                        <span class="author">jamesgailer</span> - Mar 27, 2015
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8714.html">
+                    <div class="message-subject">Re: 100-1500MHz transverter</div>
+                    <div class="message-meta">
+                        <span class="author">Henry Tang</span> - Apr 02, 2015
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

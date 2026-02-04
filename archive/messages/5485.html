@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cal Standard Strays (was: found something) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/01/index.html">January</a> <span>/</span> Message #5485
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Cal Standard Strays (was: found something)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 08, 2010 at 03:28</div>
+                            <div><strong>Message:</strong> #5485</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+As Dave says, getting the cal standard strays is not easy.<br>
+I did that using the Agilent VNA test data that Chip, NW0O, provided me for my F/SMA cal standards.<br>
+In my software, I suggest using zeros for all strays except Rld if you don&#x27;t know better values.<br>
+For Rld, one buys the precision with 0.1% resistors. Alternatively one can use 4-point Kelvin probes and suitable instrumentation to get an Rld value for a load that is unknown. 4-point DC resistance measurements may also improve the +/-0.05 ohm uncertainty in purchased 0.1% resistors.<br>
+On the other hand, if you use zeros for the other strays, don&#x27;t delude yourself into thinking that your test results are as good as they might appear to be at times.<br>
+Fortunately, the effects of cal standard strays are generally fairly minimal on end use results at HF if you use zeros.<br>
+There are exceptions however. For example, to measure the Q of high Q inductors or capacitors, the reactive strays in the load standard are critical. Drift and connector repeatability are also significant contributors to errors in these measurements.<br>
+But adding a LLC (Low Loss Capacitor) to OSL calibration provides a means of compensating for uncertainties in the load standard reactive strays and the RFIV test head provides additional accuracy and stability.<br>
+But LLC just transfers the problem to &quot;What is the Q of the LLC at each test frequency?&quot; The best I can see to do in that regard is to buy known high-Q capacitors like the ATC 100B series that has published data for Q vs. frequency at VHF/UHF that can be extrapolated to HF. Then mount them on high quality connectors that physically match your OSL cal standards.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="5484.html">&larr; Previous: Re: found something</a><a href="5486.html">Next: possible bug in myVNA 0.50 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5440.html">
+                    <div class="message-subject">found something</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5442.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5444.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5448.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5449.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5472.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5473.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5474.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5475.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5476.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5477.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5478.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5479.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5480.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5481.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5482.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5483.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5484.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5485.html">
+                    <div class="message-subject">Cal Standard Strays (was: found something)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 08, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

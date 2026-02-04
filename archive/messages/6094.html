@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Bringing up the VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/09/index.html">September</a> <span>/</span> Message #6094
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Bringing up the VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> kevcav</div>
+                            <div><strong>Date:</strong> September 27, 2010 at 22:47</div>
+                            <div><strong>Message:</strong> #6094</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hello Paul,<br>
+You are correct both the outputs are independent and both suffered from<br>
+low / no output.<br>
+For your info the AADE meter indicated almost 0.1uF at the output of<br>
+both channels. Most unexpected. The chokes did in fact prevent accurate<br>
+measurement of the caps so they were removed.<br>
+All 4 * 68 pf capacitors where found to be 0.1 uf. Replaced with the<br>
+correct value and now have almost 1.2 volts of output on both channels.<br>
+I have no easy explanation why as the components were all included in<br>
+the kit. Whilst I do have stocks of 0.1 caps they are 1206 footprint and<br>
+the suspect were 0805 foot print.. So a mystery. I guess the lesson is<br>
+to use the AADE or ohm meter on all components before fitting<br>
+Thanks for you assistance now to complete the rest of the testing and<br>
+calibration.<br>
+Regards<br>
+Kevin<br>
+<br>
+ On 9/27/2010 7:48 PM, Paul Kiciak wrote: &gt;<br>
+<br>
+Hi Kevin, &gt; &gt; Seems to me the most likely suspect is a short to ground in &gt; the LO filter(s) - either one at DC due to a solder splash or &gt; an AC one due to an incorrect and large valued cap to ground. &gt; &gt; I don&#x27;t have a V4 schematic handy. Does that version have the dual &gt; LO output filters? It seems from your description that the problem &gt; affects both LO outputs and they are independent unlike the RF DDS. &gt; Removing L180&amp;<br>
+C186 should not have affected the other LO output. &gt; Did they? &gt; &gt; With L180 and C186 removed, check that output connector for capacitance &gt; with your AADE. As I recall, that operates below a MHz and the &gt; inductors should have little effect. Also check for continuity &gt; between the output connector pins for a DC short. &gt;</div>
+                    <div class="thread-nav"><a href="6093.html">&larr; Previous: Re: Bringing up the VNA</a><a href="6095.html">Next: Re: Bringing up the VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6090.html">
+                    <div class="message-subject">VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6091.html">
+                    <div class="message-subject">Re: VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6092.html">
+                    <div class="message-subject">Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">kevcav</span> - Sep 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6093.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6094.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">kevcav</span> - Sep 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6095.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6160.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Oct 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6161.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6162.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6239.html">
+                    <div class="message-subject">Re: VNA Software: Linux and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Oct 21, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

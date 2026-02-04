@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA 4.1 Detector 2 glitch - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/12/index.html">December</a> <span>/</span> Message #4307
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA 4.1 Detector 2 glitch</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> December 07, 2008 at 18:39</div>
+                            <div><strong>Message:</strong> #4307</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Dave, Dudley: I do remember now something like that happening when using Exeter software.<br>
+I also remember investigating with no success (2 years ago or something). I<br>
+then began using Paul DOS-based software which did not experience those<br>
+glitches. Dudley: try Paul&#x27;s software if you can.<br>
+Regards, Ivan<br>
+ ----- Original Message -----<br>
+From: &quot;g8kbb&quot;  To:  Sent: Sunday, December 07, 2008 5:52 PM Subject: [N2PK-VNA] Re: VNA 4.1 Detector 2 glitch<br>
+<div class="quote"><br>
+ &gt; Hi Dudley &gt; &gt; Been looking over last few days at a glitch problem that may be &gt; pertinent. &gt; &gt; If you are using XP and the parallel port, there is a gotcha. &gt; When Windows notices actiity on the parallel port, it polls to see if &gt; there is a printer there. It does this every few seconds for some &gt; time then stops. This can appear as &quot;glitches&quot; &gt; &gt; the easy cure if this is the case for you is to stop Windows polling. &gt; To do this you must change a registry setting. &gt; &gt; I&#x27;ve uploaded a couple of files to &quot;Registry fixes XP parallel&quot; in &gt; the files area. Download then load the &quot;DisableWarmPoll.reg&quot; file. &gt; Reboot the PC and see if it is stil there. If not drop me an email &gt; off group and we&#x27;ll look further. &gt; &gt; Dave &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;dudley_atkinson&quot;  wrote: &gt;&gt; &gt;&gt; I wrote earlier about my troubles with detector 2.<br>
+</div><br>
+The problem is &gt;&gt; that ADC #2 will read out voltages and then stop responding, when &gt;&gt; using the MyVNA program (excellent program).<br>
+I&#x27;ve tried some novel &gt;&gt; things, but can&#x27;t get the problem resolved.<br>
+I&#x27;m hoping for some &gt;&gt; help.<br>
+I&#x27;ve been pin by pin and find normal behavior through all &gt;&gt; debugging.<br>
+The problem only happens when I try to calibrate or use &gt;&gt; the detector. &gt;&gt; &gt;&gt; With the cables for detector 1 (which also controls DDS) and &gt; detector &gt;&gt; 2 connected as drawn, detector 1 reads 0.0007 real and imaginary, &gt; and &gt;&gt; detector 2 reads 0.0013 real and imaginary.<br>
+At slow speeds the &gt; ADC2 &gt;&gt; will report voltages with occasional glitches to 2x this (0.0026) &gt; but &gt;&gt; then go back to the 0.0013.<br>
+ADC1 runs rock steady as long as I &gt; want &gt;&gt; at any speed.<br>
+ADC2 will run for a couple of dozen measurements &gt;&gt; (varies from ten to a hundred), and then myVNA will stop reading it &gt;&gt; and the values will go to 0.000 real and imaginary. &gt;&gt; &gt;&gt; I used the ADC1 cable on ADC2&#x27;s pins (I have 10-pin connectors with &gt;&gt; molex).<br>
+I setup myVNA to run ADC1 (really on ADC2), and it gives &gt; the &gt;&gt; above behavior, although the voltages read higher.<br>
+I&#x27;m not sure &gt; why &gt;&gt; a different cable would give a different voltage report.<br>
+The &gt;&gt; spurious glitches and the halt persist. &gt;&gt; &gt;&gt; I used the ADC2 cable on ADC1&#x27;s pins, just to check ADC output &gt; (don&#x27;t &gt;&gt; care about the DDS at this point).<br>
+No glitches, runs strong, can &gt; run &gt;&gt; ADC1 at any speed no problem.<br>
+Voltage a little elevated but still &gt;&gt; reasonable. &gt;&gt; &gt;&gt; So I don&#x27;t think it is a cabling issue at this point. &gt;&gt; &gt;&gt; I&#x27;ve traced all of the pins for U360 and 460 in/out and all seems &gt;&gt; good using the hardware tester of myVNA.<br>
+The SDO transistor seems &gt; to &gt;&gt; work appropriately, and the same as that of ADC1. &gt;&gt; &gt;&gt; There has to be something in the bit stream from ADC2 that causes a &gt;&gt; spurious doubling of reported voltage, a timing problem of some &gt; sort, &gt;&gt; and I don&#x27;t think it would be in the differential input to the ADC2 &gt;&gt; since that wouldn&#x27;t cause spurious doublings of voltage. &gt;&gt; &gt;&gt; I think that there is a spurious reading every now and then that &gt; the &gt;&gt; myVNA program interprets as BS so it stops the data stream. &gt;&gt; &gt;&gt; I&#x27;m tempted to jumper used segments to the unused segments of U360 &gt; to &gt;&gt; see if it is the source of the glitched stream - but it seems &gt;&gt; unlikely given the spurious problem on the output of the ADC2. &gt;&gt; &gt;&gt; I&#x27;m wide open to new thoughts.<br>
+I have a very excellent single- &gt;&gt; detector VNA at the moment, and would really, really like to crack &gt;&gt; the nut on the second detector.... &gt;&gt; &gt;&gt; thanks for reading this long missive, &gt;&gt; Dudley, NO5L &gt;&gt;</div>
+                    <div class="thread-nav"><a href="4306.html">&larr; Previous: Re: VNA 4.1 Detector 2 glitch</a><a href="4308.html">Next: Re: VNA 4.1 Detector 2 glitch &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4303.html">
+                    <div class="message-subject">VNA 4.1 Detector 2 glitch</div>
+                    <div class="message-meta">
+                        <span class="author">dudley_atkinson</span> - Dec 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4304.html">
+                    <div class="message-subject">Re: VNA 4.1 Detector 2 glitch</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Dec 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4306.html">
+                    <div class="message-subject">Re: VNA 4.1 Detector 2 glitch</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4307.html">
+                    <div class="message-subject">Re: VNA 4.1 Detector 2 glitch</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 07, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4308.html">
+                    <div class="message-subject">Re: VNA 4.1 Detector 2 glitch</div>
+                    <div class="message-meta">
+                        <span class="author">dudley_atkinson</span> - Dec 08, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4310.html">
+                    <div class="message-subject">Re: VNA 4.1 Detector 2 glitch</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 08, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

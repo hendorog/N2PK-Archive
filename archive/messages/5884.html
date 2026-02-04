@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VSWR qusetion - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5884
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VSWR qusetion</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Sam</div>
+                            <div><strong>Date:</strong> August 16, 2010 at 08:31</div>
+                            <div><strong>Message:</strong> #5884</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Bob, If you are at the point in the line where the amplitude is the max value, it stays at that value. That is, the signal reaches the same peaks (or RMS value) on each cycle. That is how it differs from amplitude modulation. With AM, the amplitude at a point in the line varies over time. With a standing wave, the amplitude instead varies with your position in the line. If you graph amplitude vs. position in the line, the graph looks like a sine wave, and does not change with time, so it is &quot;standing&quot;.<br>
+ With a standing wave arising from a constant input level, the load sees a fixed-level signal coming out of the line. That signal level is affected by the reflections that create the standing wave, but, once equilibrium is established, it is constant at the point of the load and is not amplitude modulated.<br>
+Neither the source nor the load really cares about the standing wave itself. The source cares about what&#x27;s happening at the beginning of the line and the load cares about what&#x27;s happening at the end. Both the source and load care about reflections they create or that come back to them, but neither really cares what sort of interference pattern is being created in the middle of the transmission line.<br>
+ Sam W.<br>
+ --- In N2PK-VNA@yahoogroups.com, Bob Hagenbach  wrote: &gt; &gt; Don Wilhelm wrote: &gt; âWell, I tried to say it, but Gamma is just Gamma. The terms (1+Gamma) and (1-Gamma) have meaning to me, but I would never call them Maximum Gamma and Minimum Gamma -- they are simply terms in an equation and stand alone on their own, and should be expressed as such.â &gt;<br>
+<div class="quote"><br>
+&gt; I understand your point. So let me try again: &gt;<br>
+&gt; The 100 watt (50 dBm) transmitter produces 70.71 VRMS (100 volts peak) across a 50 ohm resistive load. &gt;<br>
+&gt; Gamma = 0.2 = (75 â&quot; 50)/(75 + 50) &gt;<br>
+&gt; VSWR = 1.5 = (1+ Gamma)/(1-Gamma) &gt;<br>
+&gt; Maximum peak of signal =Â  120 volts = 100 *Â  (1+ Gamma) &gt; Minimum peak of signal =Â  80 volts = 100 *Â  (1- Gamma)<br>
+&gt;<br>
+&gt; The peak voltage will vary between 120 volts and 80 volts due to a VSWR of 1.5. Is this correct? &gt;<br>
+&gt; The peak to peak voltage is now 240 volts due to a VSWR of 1.5. &gt;<br>
+&gt; Sam wrote: &gt;<br>
+&gt; âWith no reflection from the load, the signal on the line has constant amplitude everywhere. Not constant instantaneous voltage, but constant voltage excursion (amplitude). With reflections, interference patterns create varying amplitude. The standing wave is sort of a visual effect formed by the varying amplitudes. The standing wave is not separate from the underlying signal. It is a variation in amplitude of the underlying signal. The max and min you are looking for are the max and min amplitude of the underlying signal.â &gt;<br>
+&gt; That is a very good explanation. So it would be correct to say that the VSWR in effect amplitude modulates the peak of the RF signal.? &gt;<br>
+&gt; One definition of VSWR is : &gt;<br>
+&gt; VSWR = Maximum peak/Minimum peak &gt;<br>
+&gt; So the VSWR could be viewed as the âamountâ of AM modulation due to the VSWR? &gt;<br>
+&gt; So the maximum peak voltage due to VSWR is all we care about?<br>
+&gt;<br>
+&gt;<br>
+&gt; Don Wilhelm wrote: &gt; âExtrapolating maximum and minimum RF voltages due to SWR may be OK as a rough estimate, but should be confined to SWR under 2.0.â &gt;<br>
+&gt;<br>
+&gt; VSWR = Maximum peak/Minimum peak &gt;<br>
+&gt; I understand that it is incorrect to calculate the maximum peak voltage using VSWR: &gt;<br>
+&gt; Maximum peak of signal = 150 volts = VSWR * 100 &gt;<br>
+&gt; Because the equation says &gt;<br>
+&gt; Maximum peak = VSWR * Minimum peak &gt; NOT Maximum peak = VSWR * 100 (maximum peak with a VSWR 0f 1.000) &gt;<br>
+&gt; Minimum peak of signal =VSWR/ Maximum peak. &gt;<br>
+&gt; Is this correct? &gt;<br>
+&gt;<br>
+&gt; --- On Mon, 8/16/10, Sam  wrote: &gt;<br>
+&gt; From: Sam  &gt; Subject: [N2PK-VNA] Re: VSWR qusetion &gt; To: N2PK-VNA@yahoogroups.com &gt; Date: Monday, August 16, 2010, 12:17 AM &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Â  &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt;<br>
+</div><br>
+<br>
+ With no reflection from the load, the signal on the line has constant amplitude everywhere. Not constant instantaneous voltage, but constant voltage excursion (amplitude). With reflections, interference patterns create varying amplitude. The standing wave is sort of a visual effect formed by the varying amplitudes. The standing wave is not separate from the underlying signal. It is a variation in amplitude of the underlying signal. The max and min you are looking for are the max and min amplitude of the underlying signal. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; One reason I don&#x27;t like to use SWR is that generally nobody actually cares about the standing wave itself, though the standing wave is relevant if you are actually worried about the voltage getting too high somewhere. If you try to make sense of an SWR value by visualizing a standing wave that you don&#x27;t care about, it doesn&#x27;t get you very far. Usually, SWR is a figure of merit, loosely indicating how efficiently power gets transferred to a load. People get a feel for what they consider &quot;good&quot; and &quot;bad&quot;. For some uses, SWR1.2 is bad. For others, 3 is bad. In the old days, this efficiency was sometimes evaluated by actually finding minimum and maximum amplitudes on a transmission line. But for power transfer efficiency, reflection coefficient is a more direct measure. Or its cousin, return loss, when you don&#x27;t care about phase. Or, perhaps, percent reflected power. Or S11 and S22. Now you measure these things with a VNA or &gt;<br>
+</div><br>
+directional couplers; no need to mess around with the standing wave. &gt;<br>
+<div class="quote"><br>
+&gt;<br>
+&gt;<br>
+&gt; Manufacture&#x27;s may specify SWR for the input of their amplifiers or transformers, but hardly ever would someone care about the actual standing waves that are created by the input impedance. Very likely, the input is not even attached to a transmission line that would be long enough for interesting standing waves. What you care about is how much power gets &quot;wasted&quot; by reflecting it. And then if you want to get fancy you look at how much of the wasted power gets recycled by being re-reflected off the source. Etc. If you want to use a fancy equation to take into account source reflections and load reflections, then you want to use the reflection coefficients of the source and load, not the SWR. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Sam W. &gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; --- In N2PK-VNA@yahoogroups.com, Bob Hagenbach  wrote: &gt;<br>
+&gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5883.html">&larr; Previous: Re: Xtal fixture reference plane</a><a href="5885.html">Next: Re: ADC timeout errors &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5856.html">
+                    <div class="message-subject">VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 12, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5857.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Andy</span> - Aug 12, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5858.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5859.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Andy</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5860.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5870.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5874.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5875.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5876.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5877.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5878.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 15, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5880.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5882.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5884.html">
+                    <div class="message-subject">Re: VSWR qusetion</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

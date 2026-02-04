@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: 4.2 vs 4.3 board - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/06/index.html">June</a> <span>/</span> Message #3636
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: 4.2 vs 4.3 board</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> assemblyonly</div>
+                            <div><strong>Date:</strong> June 25, 2008 at 10:07</div>
+                            <div><strong>Message:</strong> #3636</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi,<br>
+What I want to stress is that in the BOM 4.2 R150 is still present, while the components you have cited (U150, C151, R152) are not in the list<br>
+Regards,<br>
+Walter<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt; Hi, &gt;<br>
+<div class="quote"><br>
+&gt; R150 was removed with release of v4.2 layout as well as U150, C151, R152.<br>
+&gt; For the updated MO section schematics please refer to this page &gt;<br>
+&gt; <a href="http://www.makarov.ca/vna_2503.htm" target="_blank" rel="noopener">http://www.makarov.ca/vna_2503.htm</a> &gt;<br>
+&gt; &quot;Board revision v4.2 details&quot; section &gt;<br>
+&gt; Yes the 12 pf caps are of 1206 type and this was chosen to fit the inductors<br>
+&gt; pads on v4.2 board when soldering the new anti-aliasing filter (the caps are<br>
+&gt; soldered first, then inductors on top of them). The 1206 type does not<br>
+&gt; present a problem on v4.3 board if hot air and soldering paste are used.<br>
+&gt; Also, my assumption was that extra 0805 12pF capacitors can be used from the<br>
+&gt; 12pF package that was bought for C217, C417, there are only 2 capacitors but<br>
+&gt; when you buy from DigiKey you buy 10 minimum, so the extra ones can be used<br>
+&gt; for the anti-aliasing filter. &gt; I just realized that if a parts kit is bought from Art as oppose to DigiKey,<br>
+&gt; it probably has the exact quantities of each type which does not give that<br>
+&gt; freedom. In this case yes I will need to make a specific v4.3 BOM with the<br>
+&gt; only difference in 0805 type vs 1206 for 6 capacitors. &gt;<br>
+&gt; Regards, &gt; Ivan &gt;<br>
+&gt;<br>
+&gt; ----- Original Message -----<br>
+&gt; From: &quot;assemblyonly&quot;  &gt; To:  &gt; Sent: Wednesday, June 25, 2008 2:15 AM &gt; Subject: [N2PK-VNA] Re: 4.2 vs 4.3 board &gt;<br>
+&gt;<br>
+&gt; &gt;I need just some confirmations concerning the bill of materials for &gt; &gt; the &quot;board 4.3&quot; &gt; &gt; &gt; &gt; 1) The 12pF capacitors C176, C177, C186, C186a, C187, C187a have the &gt; &gt; 0805 footprint in the board 4.3 instead of the 1206 footprint as &gt; &gt; reported in the BOM related to the board 4.2 &gt; &gt; &gt; &gt; 2) The resistor R150 doesn&#x27;t exist in the board 4.3 &gt; &gt; &gt; &gt; Are theese statements right? &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com, &quot;assemblyonly&quot;  wrote: &gt; &gt;&gt; &gt; &gt;&gt; Thanks &gt; &gt;&gt; &gt; &gt;&gt; --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt; That is correct. The last batch was revision v4.3 and the only &gt; &gt;&gt; difference &gt; &gt;&gt; &gt; from v4.2 was two extra capacitor pads in each anti-aliasing &gt; &gt;&gt; filter. On v4.2 &gt; &gt;&gt; &gt; board the caps had to be retrofit. I was going to update my WEB &gt; &gt;&gt; page over &gt; &gt;&gt; &gt; the weekend, but<br>
+</div><br>
+life is so dynamic that some of you received the &gt; &gt;&gt; new &gt; &gt;&gt; &gt; revision board before it was announced. And I am yet to upload the &gt; &gt;&gt; updated &gt; &gt;&gt; &gt; complete schematics of the DDS section which includes Paul&#x27;s new &gt; &gt;&gt; &gt; anti-aliasing filters. &gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt; Please use v4.2 BOM for v4.3 board, it is not any different. &gt; &gt;&gt; &gt; &gt; &gt;&gt; &gt; regards, &gt; &gt;&gt; &gt; Ivan &gt; &gt;&gt; &gt; VE3iVM &gt; &gt;&gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="3635.html">&larr; Previous: Re: 4.2 vs 4.3 board</a><a href="3637.html">Next: Re: 4.2 vs 4.3 board &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3620.html">
+                    <div class="message-subject">4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Jun 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3621.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3622.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - Jun 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3623.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">steve_g7was</span> - Jun 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3624.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3625.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jun 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3626.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Jun 21, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3632.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Jun 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3635.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jun 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3636.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">assemblyonly</span> - Jun 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3637.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - Jun 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3638.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - Jun 25, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3639.html">
+                    <div class="message-subject">Re: 4.2 vs 4.3 board</div>
+                    <div class="message-meta">
+                        <span class="author">mikecol2</span> - Jun 25, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

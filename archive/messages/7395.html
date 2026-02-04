@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Decoupling Questions - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/04/index.html">April</a> <span>/</span> Message #7395
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Decoupling Questions</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Brett Howard</div>
+                            <div><strong>Date:</strong> April 22, 2012 at 13:46</div>
+                            <div><strong>Message:</strong> #7395</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thanks gentlemen log scale was exactly the issue!  Now I just need to see if I can get a similar plot on the analyzer at work.  We&#x27;ve got a really nice windows based Agilent at work but I wasn&#x27;t able to figure out how to get a z mag plot on that unit...  Guess its time to get the manual out...  I asked a few others around the office and no one had done it before...  We&#x27;ve also got another analyzer capable of extreme low frequency measurement (9Hz) perhaps I need to go try that one...  So far though after spending quite a bit of time with a 40,000 dollar Agilent VNA I find myVNA much easier and faster to use especially for any and all plots other than the standard S params and smith charts.<br>
+Thanks much gentlemen!~Brett On Sat, Apr 21, 2012 at 10:55 AM, Brett Howard  wrote:<br>
+Oops it appears that I forgot to save the CSV files of the two caps.  I&#x27;ll take the measurements again with a couple thousand points across the spectrum and will plot things in a log scale and see if they start to show up.  I&#x27;ve measured a few other caps and you can see a small dip in impedance at the point where the cap slides from positive to negative capacitance.  Which would make sense the point where it goes from capacitive to inductive should be the resonance and thus the lowest impedance.  I&#x27;m about to head out for the day; Its still overcast now but I&#x27;ve been told the sun is about to come out (here in Oregon you don&#x27;t take that for granted rain however thats another story).<br>
+ Thanks much gentlemen.~Brett (N7MG)On Sat, Apr 21, 2012 at 9:44 AM, Tom Bruhns  wrote:<br>
+<br>
+ <br>
+<br>
+ I suppose the lowest |Zs| will happen where the &quot;capacitance&quot; curves<br>
+<br>
+ cross zero, or very close to that.  In the zooming in that Sam<br>
+<br>
+ suggests, you could do well to also zoom in on the frequency axis,<br>
+<br>
+ since it&#x27;s clear that the series resonance happens in the vicinity<br>
+<br>
+ of 4MHz for Cap A and 10MHz for Cap B.  You might try limiting the<br>
+<br>
+ scan to &quot;0&quot; to 12MHz or so.<br>
+<br>
+By the way, the variation-with-time you saw for Cap B on the AADE LC<br>
+<br>
+ meter is likely because of its high temperature coefficient.  High-K<br>
+<br>
+ ceramic dielectric has a high temperature coefficient, and also a<br>
+<br>
+ high voltage coefficient.  Capacitance varies with temperature and<br>
+<br>
+ with the voltage across the capacitor.  With some dielectrics, the<br>
+<br>
+ effects can be extreme, causing a nominal 10uF capacitor to look<br>
+<br>
+ like only 1uF!  By comparison, NPO or C0G dielectric caps are very<br>
+<br>
+ stable over temperature and applied voltage, and are also far less<br>
+<br>
+ microphonic (especially when there&#x27;s an applied DC bias).  I recall<br>
+<br>
+ being curious about how stable a particular C0G cap was, and watched<br>
+<br>
+ its capacitance as I heated it with a soldering iron directly under<br>
+<br>
+ it--it got to well over 100C.  It changed by less than 100ppm<br>
+<br>
+ total.  (Not all are that stable--only guaranteed to 30ppm/C--but<br>
+<br>
+ when the manufacturer has their process under control as they often<br>
+<br>
+ do these days, the result is a remarkably stable part.)<br>
+<br>
+Cheers,<br>
+<br>
+ Tom<br>
+<br>
+ On 4/21/2012 6:32 AM, Sam wrote:<br>
+<br>
+ <br>
+<br>
+ Where the series resonance (dip in |Z|) occurs depends on<br>
+<br>
+ the internal inductance and lead inductance. Your Cap A<br>
+<br>
+ looks like a foil type, which would have high internal<br>
+<br>
+ inductance, lowering the resonance.<br>
+<br>
+The apparent absence of the dip in |Z| likely has to do<br>
+<br>
+ with your scale. Paul&#x27;s dip was only about 1 ohm but<br>
+<br>
+ showed up well on a log scale. Instead of log scale, you<br>
+<br>
+ could zoom in on the area of the dip using a linear scale<br>
+<br>
+ from 0 to 1 ohm (or 0 to 5 to catch most of the curve). In<br>
+<br>
+ addition, you may not have a dense enough scan, so you may<br>
+<br>
+ miss the deepest part of the dip. (I say that because the<br>
+<br>
+ dip in the purple trace seems very &quot;piecewise linear&quot; at<br>
+<br>
+ the bottom.)<br>
+<br>
+ Sam W.<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com,<br>
+<br>
+ Brett Howard  wrote:<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Ok so I read the decoupling information starting on<br>
+</div><br>
+<br>
+ page 3 of this document:<br>
+<br>
+<div class="quote"><br>
+ &gt; <a href="http://n2pk.com/VNA/n2pk_vna_pt_1_ver_c.pdf" target="_blank" rel="noopener">http://n2pk.com/VNA/n2pk_vna_pt_1_ver_c.pdf</a><br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; I then tried to measure 2 0.1uF caps from my junk<br>
+</div><br>
+<br>
+ drawer. Both of<br>
+<br>
+<div class="quote"><br>
+ &gt; these caps read near 0.1uF based on my AADE LC meter.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; For now we&#x27;ll refer to them as cap A and cab B. I&#x27;m<br>
+</div><br>
+<br>
+ not sure what<br>
+<br>
+<div class="quote"><br>
+ &gt; type of cap cap A is but cap B is a ceramic disc<br>
+</div><br>
+<br>
+ type.<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; AADE measurement:<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Cap A: 0.09760uF<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Cap B: 0.082 uF (this is right after connection)<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; on cap B the value climbs the longer its connected.<br>
+</div><br>
+<br>
+ After leaving it<br>
+<br>
+<div class="quote"><br>
+ &gt; to climb for a while the final value was 0.0980 (and<br>
+</div><br>
+<br>
+ still climbing)<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; Ok so I then measured these two caps with myVNA in<br>
+</div><br>
+<br>
+ RF-IV mode and<br>
+<br>
+<div class="quote"><br>
+ &gt; received the plot in the attached PDF. I just<br>
+</div><br>
+<br>
+ realized that the trace<br>
+<br>
+<div class="quote"><br>
+ &gt; colors are not great but Cap A is the purple<br>
+</div><br>
+<br>
+ Capacitance trace (up<br>
+<br>
+<div class="quote"><br>
+ &gt; top) and the blue Z plot (below). Cap B is the blue<br>
+</div><br>
+<br>
+ capacitance trace<br>
+<br>
+<div class="quote"><br>
+ &gt; and the pink Z trace.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; My main question is to wonder what it is that I&#x27;m<br>
+</div><br>
+<br>
+ doing wrong in that<br>
+<br>
+<div class="quote"><br>
+ &gt; I don&#x27;t see a dip at 10Mhz much like the plots in the<br>
+</div><br>
+<br>
+ PDF that Paul<br>
+<br>
+<div class="quote"><br>
+ &gt; wrote. Later I&#x27;d like to test some parallel<br>
+</div><br>
+<br>
+ combinations much like<br>
+<br>
+<div class="quote"><br>
+ &gt; the document did.<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; I thank you all for your help in learning what all is<br>
+</div><br>
+<br>
+ going on here.<br>
+<br>
+<div class="quote"><br>
+ &gt; I&#x27;m just looking to maximize decoupling efficiency<br>
+</div><br>
+<br>
+ and take some of<br>
+<br>
+<div class="quote"><br>
+ &gt; this knowledge into work and improve my designs. I&#x27;m<br>
+</div><br>
+<br>
+ a mostly all<br>
+<br>
+<div class="quote"><br>
+ &gt; digital guy trying to get a better grasp of my analog<br>
+</div><br>
+<br>
+ overlords. ;)<br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; ~Brett (N7MG)<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="7394.html">&larr; Previous: Re: Decoupling Questions</a><a href="7396.html">Next: Single det N2PK w/parallel on Windows 7? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7391.html">
+                    <div class="message-subject">Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7392.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Apr 21, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7393.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Apr 21, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7394.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 21, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7395.html">
+                    <div class="message-subject">Re: Decoupling Questions</div>
+                    <div class="message-meta">
+                        <span class="author">Brett Howard</span> - Apr 22, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

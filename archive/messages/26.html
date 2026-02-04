@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Reflection bridge - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2004/index.html">2004</a> <span>/</span> <a href="../2004/09/index.html">September</a> <span>/</span> Message #26
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Reflection bridge</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> September 07, 2004 at 22:10</div>
+                            <div><strong>Message:</strong> #26</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Davide,<br>
+<div class="quote"><br>
+ &gt; A question, did anybody measure the directivity of the reflection &gt; bridge described at page 21. &gt; Thanks &gt; 73&#x27;s &gt; iw3hev, Davide<br>
+</div><br>
+ The measured directivity on my T1-6T bridge exceeds 53 dB for 0.05 - 10 MHz. Above 10 MHz, it drops at about 12 dB/octave and is 20 dB at 60 MHz.<br>
+Also for reference, the measured (Short-Open) ratio in dB on my T1-6T bridge is about +0.7 dB / -0.0 dB for 0.05 - 60 MHz and about +0.3 dB / -0.0 dB for 0.1 - 30 MHz.<br>
+Here is an easy way to measure bridge directivity:<br>
+--- 1. Pick the desired freq sweep in TRANS. 2. Use the bridge with an OPEN on the DUT port for the cal<br>
+<br>
+THRU. 3. Open the Detector as usual for that cal step. 4. Put the bridge back on with 50 Ohms on the DUT port and<br>
+<br>
+measure it as the DUT. 5. Directivity will be essentially the negative of the<br>
+<br>
+measured gain, so just plot/view that. ---<br>
+This test doesn&#x27;t measure purely bridge directivity since it also includes the effects of source and load match in the VNA RF DDS and Detector RF Input. If desired, these effects can be reduced by inserting some attenuation (pads), say 10 dB, at the RF DDS Output and Detector RF Input. Generally, the addition of these pads would change the measured results by less than 1 dB, I expect.<br>
+Obviously directivity will also depend on the quality of the 50 ohm load standard used in Step #4.<br>
+The (Short-Open) ratio can be measured using the same procedure, but use the Short calibration standard in Step #4 in place of the 50 Ohm load standard.<br>
+My tests were performed with the two 8 pF capacitors called for on Fig. 11 of Part 2. Other measured results with the same nominal capacitors will likely be different depending on component tolerances.<br>
+Most of this is of little consequence when the bridge is used with the VNA software since the OSL calibration accounts for these and other (linear) errors The main utility of good bridge directivity is if the bridge is used in other non-VNA apllications.<br>
+-- 73, Paul N2PK<br>
+<a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="25.html">&larr; Previous: Reflection bridge</a><a href="27.html">Next: MCL transformers &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="25.html">
+                    <div class="message-subject">Reflection bridge</div>
+                    <div class="message-meta">
+                        <span class="author">datosa2001</span> - Sep 06, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="26.html">
+                    <div class="message-subject">Re: Reflection bridge</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 07, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="29.html">
+                    <div class="message-subject">Re: Reflection bridge</div>
+                    <div class="message-meta">
+                        <span class="author">datosa2001</span> - Sep 09, 2004
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1290.html">
+                    <div class="message-subject">Re: Reflection bridge</div>
+                    <div class="message-meta">
+                        <span class="author">sis108</span> - Dec 30, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

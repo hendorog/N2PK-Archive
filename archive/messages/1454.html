@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Level at J180, LO DDS OUT - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/02/index.html">February</a> <span>/</span> Message #1454
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Level at J180, LO DDS OUT</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Mark Marsden</div>
+                            <div><strong>Date:</strong> February 04, 2006 at 13:48</div>
+                            <div><strong>Message:</strong> #1454</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Steve, Paul and VNA’ers<br>
+<br>
+ <br>
+ For comparison you might be interested in some work I did  yesterday and this afternoon. Last night I cal’d my VNA from 1 to 3 MHz and 1 to 10 MHz in a warm heated room at about 24 deg C.<br>
+<br>
+ <br>
+ This afternoon was spent measuring 2 topband Beverages in a field at about +2 to +4 deg C. I very carefully measured my standards using the cal files made the previous evening. There was no measurable difference despite the temperature difference.<br>
+<br>
+ <br>
+ Steve, the shift in readings you’re seeing look disturbingly large to me.<br>
+<br>
+ <br>
+ 73, Mark G4AXX<br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+ From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] On Behalf Of Steve Sent: 04 February 2006 20:25 To: N2PK-VNA@yahoogroups.com Subject: Re: [N2PK-VNA] Level at J180, LO DDS OUT<br>
+<br>
+ <br>
+ Thanks Paul. And my apologies for bothering you with that question. I<br>
+should have found that information on my own.<br>
+I would appreciate your insight on another aspect of the VNA<br>
+performance. I have progresed to the point of being able to display DUT<br>
+data with REFLR.EXE. The VNA, power interface board and T1-6T bridge are<br>
+laying on my workbench, no enclosure for anything yet.<br>
+More or less accidentally I observed some significant changes in DUT<br>
+readings (using REFLR.EXE) with temperature. I have looked at the<br>
+&quot;Warmup and Temperature Sensitivities&quot; section of Part 1, but I confess<br>
+that I do not have a good grasp of their meanings or how to apply them<br>
+to this situation.<br>
+Consider this: I have a KW dummy load that is rated for a KW in the HF<br>
+range. I&#x27;m using it as a DUT and making observations at 2, 4, 7, 14, 21,<br>
+24 and 28MHz. After the VNA has been on for an hour or so at room<br>
+temperature, the magnitude of Z for the frequencies just noted is 62,<br>
+61, 61, 59, 56, 53 and 49 ohms, respectively.<br>
+I find that if I put a 40 watt lamp with a refector a few inches above<br>
+the VNA board and leave it for about ten minutes, those readings change<br>
+to 40, 40, 40, 45, 63, 72, and 79 ohms for the same seven frequencies.<br>
+I do not have a quantative way to measure the temperature rise of the<br>
+VNA board. To the touch, it is quite a bit warmer, I&#x27;d estimate several<br>
+ten&#x27;s of degrees F.<br>
+Do variations in readings of this magnitude seem normal? Thought I&#x27;d run<br>
+it by you before I go any farther. If my VNA is overly sensitive to<br>
+temperature changes, I&#x27;d like to know it now and try to address the<br>
+issue before moving on.<br>
+Thanks for all your help!<br>
+Steve K8JQ<br>
+Paul Kiciak wrote: &gt; Hi Steve, &gt;  &gt; What is the expected peak-to-peak output voltage at J180, LO DDS OUT, &gt;  &gt; when it is on-board jumpered to J210, Det1 LO in? &gt;<br>
+<div class="quote"><br>
+&gt; It should be about 0.5 Vpp at low frequencies and roll-off as 60 MHz &gt; is approached. See Part 1, pg 12. &gt;<br>
+&gt; --<br>
+&gt; 73, &gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+&gt;<br>
+&gt; SPONSORED LINKS &gt; Ham radio<br>
+&gt; <br>
+&gt;       Network analyzers<br>
+&gt; <br>
+&gt;       Craft hobby<br>
+&gt; <br>
+&gt;<br>
+&gt; Hobby and craft supply<br>
+&gt; <br>
+&gt;       Icom ham radio<br>
+&gt; <br>
+&gt;       Yaesu ham radio<br>
+&gt; <br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; ------------------------------------------------------------------------ &gt; YAHOO! GROUPS LINKS &gt;<br>
+&gt;     *  Visit your group &quot;N2PK-VNA &gt;       &quot; on the web. &gt;       <br>
+&gt;     *  To unsubscribe from this group, send an email to: &gt;        N2PK-VNA-unsubscribe@yahoogroups.com &gt;        &gt;       <br>
+&gt;     *  Your use of Yahoo! Groups is subject to the Yahoo! Terms of &gt;       Service . &gt;<br>
+&gt;<br>
+&gt; ------------------------------------------------------------------------ &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="1453.html">&larr; Previous: Re: Level at J180, LO DDS OUT</a><a href="1455.html">Next: Re: Level at J180, LO DDS OUT &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1449.html">
+                    <div class="message-subject">Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Feb 03, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1450.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 03, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1453.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Feb 04, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1454.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Feb 04, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1455.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 04, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1456.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Feb 04, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1457.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 05, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1458.html">
+                    <div class="message-subject">Re: Level at J180, LO DDS OUT</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Feb 05, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

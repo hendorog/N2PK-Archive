@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Testing Baluns - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/07/index.html">July</a> <span>/</span> Message #5815
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Testing Baluns</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Erik Jakobsen</div>
+                            <div><strong>Date:</strong> July 22, 2010 at 09:45</div>
+                            <div><strong>Message:</strong> #5815</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Many tnx Sam.<br>
+/Erik<br>
+<div class="quote"><br>
+&gt; This setup should work with any device that is balanced on one side and unbalanced on the other. I think what you might have in mind is testing the device in the opposite direction, with the test signal sent to the unbalance side and the output taken from the balanced side. This would just involve moving the transformer and its attenuator to the Rx terminal, basically flipping the test setup. &gt; &gt; Keep in mind that my goal here is just to measure insertion loss and return loss. There are other things that could be measured, such as common mode rejection or output balance. The setup could be adjusted to measure such things. However, if you want to measure many characteristics, you may be better off using 3-port analysis, and then examining the various characteristics by simulation. &gt; &gt; Sam W. &gt; &gt; --- In N2PK-VNA@yahoogroups.com, Erik Jakobsen<br>
+</div><br>
+wrote: &gt;&gt;<br>
+<br>
+How does the circuit diagram look if it&#x27;s a current balun ? &gt;&gt; &gt;&gt; Erik &gt;&gt;&gt; The issue of testing baluns has come up periodically. One suggested method is to use two back-to-back baluns and average their response. This depends on the two baluns being identical. The myVNA software has a way to do the testing by treating the balun as a 3-port device. That should also work, but may measure more things than the user is interested in. I think the user is normally interested primarily in the insertion loss, and perhaps return loss, over frequency. I have uploaded a file showing a possible method of making these measurements: &gt;&gt;&gt; &gt;&gt;&gt;  &gt;&gt;&gt; &gt;&gt;&gt; I haven&#x27;t tested this, and perhaps someone can point out a fatal flaw. &gt;&gt;&gt; &gt;&gt;&gt; The basic idea is to interpose an ordinary transformer between the VNA and the DUT (or, in the case of return loss, between the bridge and the DUT). It seems to me that proper calibration will make this transformer transparent. The transmission measurement also utilizes attenuators, one of which is a differential attenuator. I did not show the exact design, but it involves just a couple of extra resistors beyond those in a normal attenuator. The attenuators are used to deal with the previously discussed issue that small insertion loss is difficult to measure if the VNA output or input do not have high return losses. With dual detectors and fancy calibration, the transmission and reflection measurements could be combined into one without attenuators. &gt;&gt;&gt; &gt;&gt;&gt; Any comments would be appreciated. &gt;&gt;&gt; &gt;&gt;&gt; Sam W. &gt;&gt;&gt; &gt;&gt;&gt; &gt;&gt;&gt; &gt;&gt;&gt; ------------------------------------ &gt;&gt;&gt; &gt;&gt;&gt; Yahoo! Groups Links &gt;&gt;&gt; &gt;&gt;&gt; &gt;&gt;&gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt;</div>
+                    <div class="thread-nav"><a href="5814.html">&larr; Previous: Re: Testing Baluns</a><a href="5816.html">Next: Zplots can now read s1p/s2p files &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5812.html">
+                    <div class="message-subject">Testing Baluns</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Jul 21, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5813.html">
+                    <div class="message-subject">Re: Testing Baluns</div>
+                    <div class="message-meta">
+                        <span class="author">Erik Jakobsen</span> - Jul 22, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5814.html">
+                    <div class="message-subject">Re: Testing Baluns</div>
+                    <div class="message-meta">
+                        <span class="author">Sam</span> - Jul 22, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5815.html">
+                    <div class="message-subject">Re: Testing Baluns</div>
+                    <div class="message-meta">
+                        <span class="author">Erik Jakobsen</span> - Jul 22, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

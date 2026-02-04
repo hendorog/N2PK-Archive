@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Reflection Bridge Balun/Transformer - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/12/index.html">December</a> <span>/</span> Message #4333
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Reflection Bridge Balun/Transformer</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Bob Hagenbach</div>
+                            <div><strong>Date:</strong> December 14, 2008 at 14:39</div>
+                            <div><strong>Message:</strong> #4333</div>
+                        </div>
+                    </div>
+                    <div class="message-body">&quot; I also made a balun instead of using the T1-6T device.&quot;Maybe that will also improve the low frequency response (below 100 KHz)?Bob HagenbachLargo, Fl --- On Sun, 12/14/08, kerrypwr <br>
+<br>
+ wrote:From: kerrypwr <br>
+<br>
+Subject: [N2PK-VNA] Reflection Bridge Balun/TransformerTo: N2PK-VNA@yahoogroups.comDate: Sunday, December 14, 2008, 4:05 PM<br>
+<br>
+ As I mentioned in another post, I made a new PCB for one of my two bridges.<br>
+The design is as per Ivan&#x27;s PCB except that it is mirror-reversed; now Bridge #1 can be used on RF Out/Detector 1 and Bridge #2 can be used on RF Out/Detector 2 and each will be &quot;right-way-up&quot; .<br>
+I also made a balun instead of using the T1-6T device.<br>
+The balun is 10 bifilar turns of 0.3mm ecw on a FB-73-2401; I confess that I &quot;stole&quot; the design from EMRFD (pp7.23 &amp; 7.24).<br>
+The difference in bridge directivity between Bridge #1 (with the &quot;homebrew&quot; balun) and Bridge #2 (with the T1-6T) is profound.<br>
+#1 has 38 dB (+/- about 0.5 dB) directivity across the VNA frequency range; #2 has 40 dB at 10 MHz but falls steeply from there to only 20 dB at 70 MHz.<br>
+#1 hasn&#x27;t fallen to 20 dB until over 500 MHz.<br>
+The VNA cal procedure removes directivity from the measurement but I like to have all parts of a system operating as well as they can.<br>
+Bridge #1 would be useable as a stand-alone RLB to higher-than- VNA-frequencies if required.<br>
+But the other advantage is cost; Art&#x27;s comments about cost-saving on the bridge enclosures made me think about this.<br>
+A ferrite bead and a bit of wire would almost certainly be cheaper than the MiniCircuits part and, in the tradition of home-brewing, better.</div>
+                    <div class="thread-nav"><a href="4332.html">&larr; Previous: Reflection Bridge Balun/Transformer</a><a href="4334.html">Next: Re: Reflection Bridge Balun/Transformer &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4332.html">
+                    <div class="message-subject">Reflection Bridge Balun/Transformer</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 14, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4333.html">
+                    <div class="message-subject">Re: Reflection Bridge Balun/Transformer</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Hagenbach</span> - Dec 14, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4334.html">
+                    <div class="message-subject">Re: Reflection Bridge Balun/Transformer</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - Dec 14, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

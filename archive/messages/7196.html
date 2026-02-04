@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: finding wire ressonance using vna - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/02/index.html">February</a> <span>/</span> Message #7196
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: finding wire ressonance using vna</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Don Wilhelm</div>
+                            <div><strong>Date:</strong> February 22, 2012 at 16:25</div>
+                            <div><strong>Message:</strong> #7196</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Jeff and all,<br>
+<br>
+It may not be coupling to nearby objects that caused you problems.<br>
+<br>
+There is the problem of the antenna wire picking up signals and<br>
+<br>
+ noise from the air which will skew the results or overload the<br>
+<br>
+ measurement equipment.  Using bandpass filters at the approximate<br>
+<br>
+ resonance point is the only way I know of to eliminate that<br>
+<br>
+ interference.<br>
+<br>
+73,<br>
+<br>
+ Don W3FPR<br>
+<br>
+ On 2/22/2012 6:12 PM, Jeff Blaine wrote:<br>
+<br>
+ <br>
+<br>
+ Felipe,<br>
+<br>
+  <br>
+<br>
+ I would be very interested to see how this works<br>
+<br>
+ for you.  I had attempted the exact same thing, for<br>
+<br>
+ the same reason, when building a reversable beam.  But<br>
+<br>
+ I did not have good luck “dipping” the elements with<br>
+<br>
+ the VNA because of nearby objects coupling.  In my<br>
+<br>
+ case, I could not move the antenna to a clear opening<br>
+<br>
+ far from other metals.  So I had to use another method<br>
+<br>
+ in the end.<br>
+<br>
+  <br>
+<br>
+ 73/jeff/ac0c<br>
+<br>
+ www.ac0c.com<br>
+<br>
+alpha-charlie-zero-charlie<br>
+<br>
+  <br>
+<br>
+From: Felipe<br>
+<br>
+ Ceglia<br>
+<br>
+Sent: Wednesday, February 22, 2012<br>
+<br>
+ 2:42 PM<br>
+<br>
+ To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Subject: Re: [N2PK-VNA] finding wire<br>
+<br>
+ ressonance using vna<br>
+<br>
+  <br>
+<br>
+ <br>
+<br>
+Hi Tom,<br>
+<br>
+Thank you for the description.<br>
+<br>
+Actually, I am working on a 10m yagi project which<br>
+<br>
+ I will float some of the directors by cutting them<br>
+<br>
+ in half so they will become non-ressonant.<br>
+<br>
+I&#x27;d like to measure the original element, then<br>
+<br>
+ measure it cutted in half with a relay connecting<br>
+<br>
+ the two pieces. I need to know how much correction<br>
+<br>
+ I need in element&#x27;s tips to correct their original<br>
+<br>
+ lengths for the presence of the relay, its<br>
+<br>
+ internal structure and connections.<br>
+<br>
+73,<br>
+<br>
+Felipe Ceglia - PY1NB -------------------------------------------------------------------------------------<br>
+<br>
+ PR1T team member /// Rio DX Group member ///<br>
+<br>
+ Araucaria DX Group member<br>
+<br>
+ <a href="http://dxwatch.com" target="_blank" rel="noopener">http://dxwatch.com</a><br>
+<br>
+ /// <a href="http://reversebeacon.net" target="_blank" rel="noopener">http://reversebeacon.net</a><br>
+<br>
+ /// <a href="http://riodxgroup.com" target="_blank" rel="noopener">http://riodxgroup.com</a><br>
+<br>
+ On Wed, Feb 22, 2012 at<br>
+<br>
+ 3:52 PM, Tom Bruhns <br>
+<br>
+ wrote:<br>
+<br>
+Hi Felipe,<br>
+<br>
+I think first you need to be careful exactly<br>
+<br>
+ what you mean by &quot;resonant frequency.&quot;  That&#x27;s<br>
+<br>
+ because the resonance will definitely be<br>
+<br>
+ affected by the environment the conductor is<br>
+<br>
+ in.  You say you want the &quot;exact&quot; resonant<br>
+<br>
+ frequency, but as Paul wrote, the point of<br>
+<br>
+ maximum return loss will only be &quot;pretty<br>
+<br>
+ close&quot; to the tuned circuit resonant<br>
+<br>
+ frequency.  I&#x27;ve seen plenty of cases where<br>
+<br>
+ you can be fooled by the return loss<br>
+<br>
+ measurement, for various reasons.<br>
+<br>
+In antenna work, IF you have a feed point into<br>
+<br>
+ which you can put power, or from which you can<br>
+<br>
+ take signals, then you can determine the<br>
+<br>
+ frequency (usually many frequencies:  a<br>
+<br>
+ fundamental and higher harmonics) at which the<br>
+<br>
+ feed point impedance has no reactance.  That<br>
+<br>
+ generally would be taken as the &quot;resonant<br>
+<br>
+ frequency.&quot;<br>
+<br>
+The way that I use to accurately determine the<br>
+<br>
+ resonant frequency and Q of high-Q resonators<br>
+<br>
+ (L-C tank circuits or resonant cavities or<br>
+<br>
+ whatever) is to very loosely couple energy<br>
+<br>
+ into the resonator from a source, and<br>
+<br>
+ similarly couple energy out to a receiver<br>
+<br>
+ (preferably in a way that there is very little<br>
+<br>
+ or no coupling directly from source to<br>
+<br>
+ receiver, only through the resonator), and<br>
+<br>
+ then tune the source for maximum response in<br>
+<br>
+ the receiver.  Note that a VNA is a source and<br>
+<br>
+ a receiver that tune together.  So to most<br>
+<br>
+ accurately determine the natural response of<br>
+<br>
+ your aluminum tube, I would be inclined to do<br>
+<br>
+ this:  wind two small loops; you only need a<br>
+<br>
+ few turns in each (depends on the frequency). <br>
+<br>
+ I don&#x27;t know how large your aluminum tube is,<br>
+<br>
+ but let&#x27;s say it is 5 meters long (so its<br>
+<br>
+ resonance will be about 30MHz.)  I&#x27;d wind<br>
+<br>
+ loops of maybe 5 turns, 2 or 3 cm diameter. <br>
+<br>
+ Connect each loop to one end of a length of<br>
+<br>
+ coax (suggest 50 ohm)...in this case, each<br>
+<br>
+ maybe 5 or 10 meters long so you can be well<br>
+<br>
+ away from the tubing you are measuring. <br>
+<br>
+ Before bringing them close to the tubing,<br>
+<br>
+ experiment with them connected to the source<br>
+<br>
+ and a receiver of the VNA.  Start with the<br>
+<br>
+ loops perhaps10cm apart, lying in the same<br>
+<br>
+ plane.  You should see considerable response<br>
+<br>
+ in the VNA.  Now rotate one loop slowly so it<br>
+<br>
+ is centered in the plane of the other loop,<br>
+<br>
+ but its own plane is perpendicular to the<br>
+<br>
+ plane of the other loop.  You should see the<br>
+<br>
+ VNA response dip to practically nothing.  Now<br>
+<br>
+ if you put the &quot;source&quot; loop several cm away<br>
+<br>
+ from the aluminum tube, at the center of the<br>
+<br>
+ tube, but oriented at 45 degrees to the tube,<br>
+<br>
+ and the &quot;receiver&quot; loop on the other side of<br>
+<br>
+ the tube, oriented 45 degrees the other way so<br>
+<br>
+ it&#x27;s perpendicular to the plane of the<br>
+<br>
+ &quot;source&quot; loop, you should see a peak in the<br>
+<br>
+ VNA response.  The maximum response will be at<br>
+<br>
+ the tube&#x27;s resonance in that environment<br>
+<br>
+ (including the loops you&#x27;re probing it with). <br>
+<br>
+ You should probably keep the coax to the loops<br>
+<br>
+ running perpendicular to the axis of the tube,<br>
+<br>
+ to minimize the tube&#x27;s coupling to them.<br>
+<br>
+That arrangement of the loops keeps them from<br>
+<br>
+ coupling to each other, and it&#x27;s only through<br>
+<br>
+ the resonator (the aluminum tube) that energy<br>
+<br>
+ is coupled from one loop to the other.<br>
+<br>
+I hope others also find this idea, generalized<br>
+<br>
+ to coupling methods other than just loops,<br>
+<br>
+ useful for finding resonances accurately.<br>
+<br>
+ Cheers,<br>
+<br>
+ Tom<br>
+<br>
+ On 2/22/2012 8:04 AM, Felipe Ceglia wrote:<br>
+<br>
+  <br>
+<br>
+Hello folks,<br>
+<br>
+I need to find out the exact<br>
+<br>
+ ressonant frequency of a half wave<br>
+<br>
+ aluminum tapered tubing.<br>
+<br>
+Is the method described below by<br>
+<br>
+ Paul adequate to this job? Would<br>
+<br>
+ there be another or better way to do<br>
+<br>
+ it?<br>
+<br>
+  <br>
+<br>
+(...)<br>
+<br>
+BTW, you can still use your VNA<br>
+<br>
+ like the old grid(gate) dip meters -<br>
+<br>
+ but without<br>
+<br>
+ the frequency pulling.<br>
+<br>
+Just OSL reflection calibrate it out<br>
+<br>
+ at the end of a coax. Then replace<br>
+<br>
+ the cal<br>
+<br>
+ standards with a small loop.<br>
+<br>
+Loosely couple that loop to some<br>
+<br>
+ tuned circuit and measure return<br>
+<br>
+ loss.<br>
+<br>
+As the VNA frequency approaches the<br>
+<br>
+ tuned circuit resonant frequency,<br>
+<br>
+ the tuned<br>
+<br>
+ circuit will absorb more power from<br>
+<br>
+ the loop and the return loss will<br>
+<br>
+ increase.<br>
+<br>
+ The maximum return loss should occur<br>
+<br>
+ at a frequency that&#x27;s pretty close<br>
+<br>
+ to the<br>
+<br>
+ tuned circuit resonant frequency.<br>
+<br>
+This is just one of many possible<br>
+<br>
+ uses of your VNA(s).<br>
+<br>
+Anyway, have fun with your new toys!<br>
+<br>
+73,<br>
+<br>
+ Paul N2PK<br>
+<br>
+ 73,<br>
+<br>
+Felipe Ceglia - PY1NB -------------------------------------------------------------------------------------<br>
+<br>
+ PR1T team member /// Rio DX Group<br>
+<br>
+ member /// Araucaria DX Group member<br>
+<br>
+ <a href="http://dxwatch.com" target="_blank" rel="noopener">http://dxwatch.com</a><br>
+<br>
+ /// <a href="http://reversebeacon.net" target="_blank" rel="noopener">http://reversebeacon.net</a><br>
+<br>
+ /// <a href="http://riodxgroup.com" target="_blank" rel="noopener">http://riodxgroup.com</a></div>
+                    <div class="thread-nav"><a href="7195.html">&larr; Previous: Re: finding wire ressonance using vna</a><a href="7197.html">Next: Re: finding wire ressonance using vna &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7192.html">
+                    <div class="message-subject">finding wire ressonance using vna</div>
+                    <div class="message-meta">
+                        <span class="author">Felipe Ceglia</span> - Feb 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7193.html">
+                    <div class="message-subject">Re: finding wire ressonance using vna</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Feb 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7194.html">
+                    <div class="message-subject">Re: finding wire ressonance using vna</div>
+                    <div class="message-meta">
+                        <span class="author">Felipe Ceglia</span> - Feb 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7195.html">
+                    <div class="message-subject">Re: finding wire ressonance using vna</div>
+                    <div class="message-meta">
+                        <span class="author">Jeff Blaine</span> - Feb 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7196.html">
+                    <div class="message-subject">Re: finding wire ressonance using vna</div>
+                    <div class="message-meta">
+                        <span class="author">Don Wilhelm</span> - Feb 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7197.html">
+                    <div class="message-subject">Re: finding wire ressonance using vna</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall ML emails</span> - Feb 22, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just completed my N2PK VNA - how to (correctly) test the noise floor - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/06/index.html">June</a> <span>/</span> Message #7474
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Just completed my N2PK VNA - how to (correctly) test the noise floor</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> jezinho</div>
+                            <div><strong>Date:</strong> June 15, 2012 at 05:07</div>
+                            <div><strong>Message:</strong> #7474</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :det2.pngdet1.pngHi all,<br>
+I just finished soldering on my v5.2 board I ordered from Ivan and managed to let myVNA talk to the board. So the next step is to test the whole setup to see which bugs I managed to implement - I already tried out some things with myVNA and found that depending on the settings, the results e.g. for measuring the noise level can differ a lot.<br>
+From what I&#x27;ve read, -120 dB seems to be the magic mark for the noise level, which a N2PK VNA roughly should achieve. Though which settings are you succesful N2PK builders all using in myVNA when doing this test?<br>
+ADC speed = 1 ? Configure CDS /Harmonic mode = Harmonic Supression, Fundamental, 4 Samples ? Other important settings? I did set &quot;Averages&quot; to 10 for calibrating, though that shouldn&#x27;t matter here I guess<br>
+Those were the settings I set myVNA to and produced the attached results for detector 1 and 2. Detector 2 looks quite ok I think, below -120 dB up to 55 Mhz. Though detector 1 does not. Starting from 25 MHz it goes above -120 dB, and from 50 MHz upwards it&#x27;s really bad (I think), as it goes to -93 dB at 60 MHz.<br>
+Might this be caused by any (wrong) settings in myVNA, or what else could be the problem?<br>
+<br>
+Sorry for any maybe dumb question, I&#x27;m still a bit lost with all the settings myVNA allows me to do!<br>
+73, Thomas</div>
+                    <div class="thread-nav"><a href="7473.html">&larr; Previous: Interesting Smith Chart Videos...</a><a href="7475.html">Next: Re: Just completed my N2PK VNA - how to (correctly &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7474.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7475.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7476.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">Tsvetelin Velkov</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7477.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 15, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7481.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jun 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7482.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly)  test the noise </div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Jun 19, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7483.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly)  test the noise floo</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7484.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7485.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7486.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 20, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7487.html">
+                    <div class="message-subject">Re: Just completed my N2PK VNA - how to (correctly) test the noise f</div>
+                    <div class="message-meta">
+                        <span class="author">jezinho</span> - Jun 22, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7488.html">
+                    <div class="message-subject">Just completed my N2PK VNA - how to (correctly) test the noise floor</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 27, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

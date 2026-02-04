@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Detector&#x27;s screening - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/09/index.html">September</a> <span>/</span> Message #4016
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Detector&#x27;s screening</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul_group</div>
+                            <div><strong>Date:</strong> September 29, 2008 at 04:06</div>
+                            <div><strong>Message:</strong> #4016</div>
+                        </div>
+                    </div>
+                    <div class="message-body">hecker_e wrote:<br>
+<div class="quote"><br>
+&gt; Hi Paul, &gt;<br>
+&gt; I`m impressed by the isolation you achieved. &gt;<br>
+</div><br>
+ Hah! so was I in the end but the cost in terms of arguments with my wife<br>
+about the length of time it took to finish maybe outweigh the few db<br>
+achieved :-)<br>
+<div class="quote"><br>
+ &gt;&gt; a little time selecting the resistors in the detector I went from<br>
+&gt;&gt; the first plot to the second below. &gt;<br>
+&gt; what exactly did you do in selecting resistors and which resistors did &gt; you select ?<br>
+</div><br>
+<br>
+OK I started off from a bad place, I didn&#x27;t have the hi accuracy<br>
+resistors that Paul specified in the build but hey.. smt resistors are<br>
+pretty good anyway so as I *always* know best I&#x27;ll use what I&#x27;ve got in<br>
+stock. The result was abysmal! Thermal drift meant constant calibration<br>
+and noise level varied all over the place.<br>
+I eventually bought a whole series of the correct resistors. So on this<br>
+very rare occasion I was wrong, now my wife does tell me this isn&#x27;t a<br>
+rare occasion :-)<br>
+Separating the dc / thermal drift and rf screening was the first issue.<br>
+Changing all the resistors round the detector to 0.1% 20ppm incl r231<br>
+r232 got things more repeatable / stable. Also placed 0.01u right across<br>
+D270 ref diode. R216 and r272 got some pretty none scientific select on<br>
+test to get the volts at r241/231 to track together. These changes were<br>
+the resistor changes I mentioned in the OP. I used the values in the cal<br>
+files as a guide to see if I&#x27;d improved things. At first build the<br>
+values in the cal files had some fairly big excursions, as things<br>
+improved so the cal files became more even. (value<br>
+v freq)<br>
+Then started a whole series of RF screening things to reduce the noise<br>
+floor, each one making a few db at a time - some changes made no<br>
+difference such as putting cans round the dds section....<br>
+The screen round the detector including a divider between the two<br>
+transformers, making each half of the detector in its own can made a<br>
+remarkable difference on mine.<br>
+One of the next biggest improvements came by replacing the small wires<br>
+that continue the groundplane across the capacitors c127 c103 etc, this<br>
+was replaced by a Kapton tape insulator and a small piece of copper<br>
+foil. That made a remarkable difference.<br>
+I never got the noise floor flat above 50MHz until finally changing to<br>
+the new dds filter values - which resulted in the second plot. Lids are<br>
+now on and I&#x27;ve declared it finished ....<br>
+ --<br>
+73 de Paul GW8IZR IO73TI <a href="http://www.gw8izr.com" target="_blank" rel="noopener">http://www.gw8izr.com</a></div>
+                    <div class="thread-nav"><a href="4015.html">&larr; Previous: Re: New N2PK VNA software, betatesters wanted!</a><a href="4017.html">Next: Re: Detector&#x27;s screening &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4008.html">
+                    <div class="message-subject">Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Waldemar Sznajder</span> - Sep 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4009.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4010.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4011.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - Sep 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4012.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Paul_group</span> - Sep 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4014.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Sep 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4016.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Paul_group</span> - Sep 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4017.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4018.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Paul_group</span> - Sep 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4019.html">
+                    <div class="message-subject">Re: Detector&#x27;s screening</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 29, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

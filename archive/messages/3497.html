@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Extending CDS - &quot;Harmonic Suppression&quot; - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3497
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Extending CDS - &quot;Harmonic Suppression&quot;</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 21, 2008 at 22:07</div>
+                            <div><strong>Message:</strong> #3497</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I have a preliminary version of my VNA transmission program running now with Harmonic Suppression and it is working nicely!<br>
+To see some test results, see the following three images in the N2PK folder in the group&#x27;s photos area:<br>
+1. 80m_BPF_Without_HS.jpg 2. 80m_BPF_With_16_Sample_HS.jpg 3. 80m_BPF_With_8_Sample_HS.jpg<br>
+The first image is taken from my website which shows the ghost passbands without harmonic suppression:<br>
+<br>
+The second image shows harmonic suppression using 16 phase samples. All of the ghost passbands are gone, the dynamic range is about 140 dB, and the phase looks better once the signal gets above the noise floor.<br>
+The third image show harmonic suppression using 8 phase samples. The 7th harmonic ghost passband is clearly visible out of the lower noise floor. The reason that the 7th harmonic is visible is that 8 phase samples can only determine harmonics up to the 3rd. Above the 3rd harmonic, there is aliasing of these higher harmonics into the lower ones. The 5th harmonic aliases to the 3rd and doesn&#x27;t affect this plot. But the 7th harmonic aliases to the 1st or fundamental and does affect the plot.<br>
+The number of phase samples needed for Harmonic Suppression, then, will depend on which harmonics are actually present and whether they significantly affect the measured results.<br>
+The software I am writing allows the user to select the number of samples from [4, 8, 16, or 32] in addition to the normal 0/90 degree sampling. 4 samples is the same as what has been called &quot;Correlated Double Sampling&quot; or CDS here.<br>
+The performance hit to perform the harmonic suppression calculations with today&#x27;s processors is negligible compared to the time needed to collect the data for the phase samples. But the added time for sample collection is not negligible. For example, 16 sample HS will be 4x slower than CDS and 8x slower than normal 0/90 degree sampling.<br>
+Depending on what is being measured though, that performance hit may be worthwhile.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3496.html">&larr; Previous: Re: OM3LZ Power Suppy file</a><a href="3498.html">Next: 70cm transverter kit &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3452.html">
+                    <div class="message-subject">Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 05, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3455.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3457.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3459.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3460.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3461.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3462.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Johnson</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3463.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 06, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3497.html">
+                    <div class="message-subject">Re: Extending CDS - &quot;Harmonic Suppression&quot;</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 21, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

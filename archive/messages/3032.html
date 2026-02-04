@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Correlated double sampling - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/12/index.html">December</a> <span>/</span> Message #3032
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Correlated double sampling</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> December 22, 2007 at 10:34</div>
+                            <div><strong>Message:</strong> #3032</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Sam,<br>
+<div class="quote"><br>
+ &gt; However, you &gt; can achieve 90% of its benefit by automatically using it periodically. &gt; For example, determine the DC offset for the first few points of a &gt; scan, and assume it remains the same for the remainder of the scan.<br>
+</div><br>
+ If the frequency scan range is wide, this won&#x27;t work due to the offset dependency on frequency that I observe.<br>
+For example, here are some measured detector offsets vs frequency with the LO port driven and the RF port open:<br>
+MHz<br>
+ uV ---<br>
+----<br>
+ 1<br>
+ 318<br>
+ 2<br>
+ 317<br>
+ 4<br>
+ 314<br>
+ 7<br>
+ 307<br>
+10<br>
+ 300<br>
+20<br>
+ 274<br>
+40<br>
+ 234<br>
+50<br>
+ 212<br>
+ These values are essentially independent of relative DDS phase indicating good balance in the detector and negligible cross- coupling.<br>
+I don&#x27;t look at this all that often but I seem to recall seeing even larger changes with frequency on other detectors.<br>
+Obviously, ignoring these changes would result in significant measurement error in most cases.<br>
+For example, in a transmission measurement with a thru reading of 1 VDC magnitude and using the offset at 1 MHz for a 1-50 MHz scan would result in a -120 dB measurement floor being shifted by 43.5 dB to -76.5 dB at 50 MHz.<br>
+If you&#x27;re measuring a filter that is down only say 50 dB at 50 MHz, this error makes little difference.<br>
+But, if you are measuring a filter that is 100 dB down at 50 MHz, then the measured attenuation will only be about 77 dB down and neglecting the offset change with frequency results in a significant 23 dB measurement error.<br>
+<br>
+<div class="quote"><br>
+&gt; Or use it for a full scan, but only every 10th scan.<br>
+</div><br>
+ This could probably work in general.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3031.html">&larr; Previous: Correlated double sampling</a><a href="3033.html">Next: Re: Correlated double sampling &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3031.html">
+                    <div class="message-subject">Correlated double sampling</div>
+                    <div class="message-meta">
+                        <span class="author">Sam Wetterlin</span> - Dec 22, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3032.html">
+                    <div class="message-subject">Re: Correlated double sampling</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 22, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3033.html">
+                    <div class="message-subject">Re: Correlated double sampling</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Dec 22, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

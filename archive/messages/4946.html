@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RF-IV sensor boards - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/08/index.html">August</a> <span>/</span> Message #4946
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RF-IV sensor boards</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> August 22, 2009 at 18:53</div>
+                            <div><strong>Message:</strong> #4946</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Roderick,<br>
+yes I had Hammond 1455C801 small enclosure in mind, but placed the<br>
+connectors a bit<br>
+too far apart. The box still can be used if to solder J120<br>
+and J130 closer to each other which may require a little PCB rework.<br>
+Best regards, Ivan<br>
+<br>
+----- Original Message -----<br>
+From: &quot;R Wall&quot;  To:  Sent: Saturday, August 22, 2009 6:21 AM Subject: Re: [N2PK-VNA] RF-IV sensor boards<br>
+ Hi Ivan,<br>
+Great, another improvement to the N2PK VNA.<br>
+What size is the RF-VI board, was it made to fit inside a Hammond box?<br>
+Thanks, Paul, Ivan and Dave, (myVNA already has RF-VI Instrument mode<br>
+installed).<br>
+Regards,<br>
+Roderick Wall, vk3yc.<br>
+<br>
+----- Original Message -----<br>
+<br>
+From: Ivan Makarov<br>
+ To: N2PK-VNA@yahoogroups.com<br>
+ Sent: Saturday, August 22, 2009 2:05 PM<br>
+ Subject: Re: [N2PK-VNA] RF-IV sensor boards<br>
+<br>
+ Some pictures<br>
+<br>
+<a href="http://www.makarov.ca/download/vna/rfiv/rfiv001.jpg" target="_blank" rel="noopener">http://www.makarov.ca/download/vna/rfiv/rfiv001.jpg</a><br>
+ <a href="http://www.makarov.ca/download/vna/rfiv/rfiv002.jpg" target="_blank" rel="noopener">http://www.makarov.ca/download/vna/rfiv/rfiv002.jpg</a><br>
+ <a href="http://www.makarov.ca/download/vna/rfiv/rfiv003.jpg" target="_blank" rel="noopener">http://www.makarov.ca/download/vna/rfiv/rfiv003.jpg</a><br>
+<br>
+Regards,<br>
+ iVM<br>
+<br>
+----- Original Message -----<br>
+<br>
+From: &quot;Ivan Makarov&quot; <br>
+ To: <br>
+ Sent: Friday, August 21, 2009 11:50 PM<br>
+ Subject: Re: [N2PK-VNA] RF-IV sensor boards<br>
+<br>
+<div class="quote"><br>
+&gt;I will probably will be throwing bits of information about the RF-IV<br>
+</div><br>
+board<br>
+<div class="quote"><br>
+ &gt; build, until I put together a WEB page.<br>
+ &gt;<br>
+ &gt; Here is the first one. The Peregrine switch ICs supplied with the kit<br>
+</div><br>
+are<br>
+<div class="quote"><br>
+ &gt; 5V<br>
+ &gt; tolerant ones, and can safely be used with TTL drive level. Either<br>
+ &gt; parallel<br>
+ &gt; port or USB chip will work with the board.<br>
+ &gt;<br>
+ &gt; I guess here is the second one.<br>
+ &gt; For those who has a parallel port only VNA, pin 13 of the DB-25 is the<br>
+ &gt; RF-IV<br>
+ &gt; control line.<br>
+ &gt; For USB-only boards v5.x the control line is pin 7 of J702.<br>
+ &gt; For the standalone G8KBB USB controller it is pin 9 of the 40-pin<br>
+</div><br>
+on-board<br>
+<div class="quote"><br>
+ &gt; connector.<br>
+ &gt; I am not sure about any other standalone USB controller builds, other<br>
+</div><br>
+than<br>
+<div class="quote"><br>
+ &gt; G8KBB ones.<br>
+ &gt; Note on the USB controllers and v5/x boards it comes out directly from<br>
+</div><br>
+the<br>
+<div class="quote"><br>
+ &gt; USB chip and is not buffered, so if your RF IV board wil be external to<br>
+ &gt; the<br>
+ &gt; VNA box, you may want to buffer it with a transistor powered from ether<br>
+</div><br>
+5V<br>
+<div class="quote"><br>
+ &gt; or 3.3V or at least a 1kOhm current limiting resistor.<br>
+ &gt;<br>
+ &gt; Software support:<br>
+ &gt; Windows-based: myVNA<br>
+ &gt; DOS-based: Paul N2PK&#x27;s DOS-based programs<br>
+ &gt; I am not sure if RF-IV was implemented in any other software.<br>
+ &gt;<br>
+ &gt; Regards,<br>
+ &gt; Ivan<br>
+ &gt; VE3iVM<br>
+ &gt;<br>
+ &gt; ----- Original Message -----<br>
+</div><br>
+<br>
+<div class="quote"><br>
+&gt; From: &quot;Ivan Makarov&quot; <br>
+ &gt; To: <br>
+ &gt; Sent: Friday, August 21, 2009 10:03 PM<br>
+ &gt; Subject: [N2PK-VNA] RF-IV sensor boards<br>
+ &gt;<br>
+ &gt;<br>
+ &gt;&gt; Hi All,<br>
+ &gt;&gt;<br>
+ &gt;&gt; RF-IV sensor boards kits are now available<br>
+ &gt;&gt; <a href="http://www.makarov.ca/vna_payment.htm" target="_blank" rel="noopener">http://www.makarov.ca/vna_payment.htm</a><br>
+ &gt;&gt;<br>
+ &gt;&gt; Paul N2PK&#x27;s RF-IV sensor design document can be downloaded from Paul&#x27;s<br>
+ &gt;&gt; WEB<br>
+ &gt;&gt; site<br>
+ &gt;&gt;<br>
+</div><br>
+<a href="http://www.n2pk.com/VNA/RFIV_Single_%20Detector_Switch_%20and_%20Sensors_V1c.pdf" target="_blank" rel="noopener">http://www.n2pk.com/VNA/RFIV_Single_%20Detector_Switch_%20and_%20Sensors_V1c.pdf</a><br>
+<div class="quote"><br>
+ &gt;&gt;<br>
+ &gt;&gt; Agilent/HP employs the method in its analyzers and LCP meters. Some<br>
+</div><br>
+more<br>
+<div class="quote"><br>
+ &gt;&gt; links on the subject:<br>
+ &gt;&gt; <a href="http://cp.literature.agilent.com/litweb/pdf/5950-3000.pdf" target="_blank" rel="noopener">http://cp.literature.agilent.com/litweb/pdf/5950-3000.pdf</a><br>
+ &gt;&gt; <a href="http://cp.literature.agilent.com/litweb/pdf/5966-2046E.pdf" target="_blank" rel="noopener">http://cp.literature.agilent.com/litweb/pdf/5966-2046E.pdf</a><br>
+ &gt;&gt; <a href="http://cp.literature.agilent.com/litweb/pdf/5988-0728EN.pdf" target="_blank" rel="noopener">http://cp.literature.agilent.com/litweb/pdf/5988-0728EN.pdf</a><br>
+ &gt;&gt;<br>
+ &gt;&gt; <a href="http://palgong.kyungpook.ac.kr/~ysyoon/Pdf/LCR.pdf" target="_blank" rel="noopener">http://palgong.kyungpook.ac.kr/~ysyoon/Pdf/LCR.pdf</a><br>
+ &gt;&gt;<br>
+ &gt;&gt; The sensor can be used for generic impedance measurements in place of<br>
+ &gt;&gt; T1-6T<br>
+ &gt;&gt; bridge with a better calibration stability and measurement accuracy.<br>
+</div><br>
+The<br>
+<div class="quote"><br>
+ &gt;&gt; advantage of the method is linear sensitivity, not like with a<br>
+</div><br>
+reflection<br>
+<div class="quote"><br>
+ &gt;&gt; bridge - refer to the above papers for explanation. The method may<br>
+</div><br>
+prove<br>
+<div class="quote"><br>
+ &gt;&gt; suitable for measurements of coils and caps Q. Though I personally did<br>
+ &gt;&gt; not<br>
+ &gt;&gt; experiment with crystals, the sensor will probably do the job there as<br>
+ &gt;&gt; well.<br>
+ &gt;&gt;<br>
+ &gt;&gt; Regards,<br>
+ &gt;&gt; Ivan<br>
+ &gt;&gt; VE3iVM<br>
+ &gt;&gt;<br>
+</div><br>
+<br>
+ ------------------------------------------------------------------------------<br>
+<br>
+No virus found in this incoming message.<br>
+ Checked by AVG - www.avg.com<br>
+ Version: 8.5.392 / Virus Database: 270.13.64/2318 - Release Date: 08/21/09<br>
+18:06:00</div>
+                    <div class="thread-nav"><a href="4945.html">&larr; Previous: Re: RF-IV sensor boards</a><a href="4947.html">Next: V-I option. &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4940.html">
+                    <div class="message-subject">RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4941.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4942.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4943.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Aug 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4944.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4945.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Aug 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4946.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5521.html">
+                    <div class="message-subject">Re: RF-IV sensor boards</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 28, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>do you get expected noise performance from LTC2440 ADC? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2011/index.html">2011</a> <span>/</span> <a href="../2011/05/index.html">May</a> <span>/</span> Message #6689
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>do you get expected noise performance from LTC2440 ADC?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> jpbeale</div>
+                            <div><strong>Date:</strong> May 25, 2011 at 10:38</div>
+                            <div><strong>Message:</strong> #6689</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I&#x27;m just curious, for those who have built using the LTC2440 24-bit ADC, do you get the expected level of noise performance from your ADC? In particular, at the lowest speed (6.9 samples per second), Linear Tech claims their LTC2440 will give you 200 nV rms noise.<br>
+I built a prototype LTC2440 circuit and it is giving me about 1.1 uV rms noise with a very distinct pattern; not at all white noise. I don&#x27;t know if I can post a link, but the noise looks like this: <a href="https://picasaweb.google.com/bealevideo/Electronics#5610658885355483218" target="_blank" rel="noopener">https://picasaweb.google.com/bealevideo/Electronics#5610658885355483218</a><br>
+I have a simple resistive divider at the ADC inputs, it has Z=500 ohms, so the Johnson noise should be around 7 nV in the LTC2440&#x27;s effective noise bandwidth of 6.2 Hz at my 6.9 Hz sample rate. I tried 0.1 uF and 10 uF caps to ground on the input, with no effect on the noise level. I&#x27;m using the part with internal serial clock (pin 10: EXT/ tied high), so the chip&#x27;s digital interface is all outputs. I added 300 ohm series resistors on all signal &amp; ground lines to the digital side to check for digital noise injection- no change in noise level. My 5V power supply rail is fairly clean (50 uVrms noise in 1 kHz BW, 10 uV in 100 Hz BW measured using ProbeMaster 4261 optoisolated preamp at 100x).<br>
+I just wanted to check to see if anyone here was familiar with this sort of noise and could tell immediately that I must have a XYZ noise-generating capacitor in my circuit, or something like that.<br>
+ regards, John Beale<br>
+(n8juf)</div>
+                    <div class="thread-nav"><a href="6688.html">&larr; Previous: Re: Disaster</a><a href="6690.html">Next: Exeter - Makarov v5.2 USB Setup &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6689.html">
+                    <div class="message-subject">do you get expected noise performance from LTC2440 ADC?</div>
+                    <div class="message-meta">
+                        <span class="author">jpbeale</span> - May 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6695.html">
+                    <div class="message-subject">Re: do you get expected noise performance from LTC2440 ADC?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6697.html">
+                    <div class="message-subject">Re: do you get expected noise performance from LTC2440 ADC?</div>
+                    <div class="message-meta">
+                        <span class="author">jpbeale</span> - May 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6698.html">
+                    <div class="message-subject">Re: do you get expected noise performance from LTC2440 ADC?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 25, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6700.html">
+                    <div class="message-subject">Re: do you get expected noise performance from LTC2440 ADC?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - May 25, 2011
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

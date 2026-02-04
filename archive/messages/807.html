@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Which Version to Build? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/11/index.html">November</a> <span>/</span> Message #807
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Which Version to Build?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> November 04, 2005 at 13:20</div>
+                            <div><strong>Message:</strong> #807</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :<br>
+<br>
+ Hi Brian,<br>
+<br>
+Now, I saw the image on our groups page, and that looks like one<br>
+sweet piece of equipment. Hats off to the builder :)<br>
+<br>
+Yes, that&#x27;s a recent photo provided by Hans (SM0CFO) &amp; Christer (SM6PXJ) of their VNAs. Their VNA construction is superb!<br>
+I assume that the VHF/UHV expanded version requires an external<br>
+source for the higher frequencies. That must be a very stable and low<br>
+noise source to really be usable.<br>
+<br>
+Yes, stability &amp; low noise will help dynamic range, but I have used a signal generator that has a very poor beatnote to produce good results like this 20 MHz sweep of a 433 MHz pre-amp + filter:<br>
+<br>
+The low end dynamic range is limited by the transverter bandpass filter, not the oscillator stability. If the transverter bandpass filter were centered on 433 MHz, then the low-end rolloff would be similar to the high-end roll-off.<br>
+I&#x27;ll post this image in my photos folder since it will probably not appear in everyone&#x27;s e-mail.<br>
+The fast dual detector version looks interesting. If someone gracious<br>
+enough to explain the differences, I would appreciate it.<br>
+<br>
+I think that there is the original VNA with the slow detector.<br>
+<br>
+Then there is the fast detector, which facilitates faster, real-time<br>
+measurements (the difference of maybe 7 sweeps per second vs. 200 per<br>
+second?) maybe a loss of dynamic range, but no other new capabilities.<br>
+<br>
+While the conversion rate of the &#x27;slow&#x27; detector is fixed, the &#x27;fast&#x27; detector rate is variable and controllable by the user. The rate used for any given measurement could be set by the user based on balancing the accuracy<br>
+required with the time needed to collect the data. For some measurements, such as reflection measurements of a broadband device, little accuracy is lost at the detector&#x27;s fastest rate. But for other measurements, such as filters with high isolation or very narrowband devices, the fast detector can be slowed down to provide accuracy actually slightly better than the slow detector in<br>
+most cases.<br>
+ The one application where the slow detector may still potentially have an advantage is antenna testing in the presence of strong ambient signals. The slow detector&#x27;s narrower analog bandwidth may offer better immunity, but this conjecture has yet to be verified.<br>
+Then there is the dual fast detector version for facilitating<br>
+enhanced error correction. Are there any other added benefits, or<br>
+what are the real benefits there?<br>
+<br>
+In addition, a dual detector VNA provides the option for simultaneous reflection<br>
+and transmission measurements.<br>
+ Last, the VHF/UHF expansion, which would require the transverter and<br>
+external source with either the slow, fast, or dual detectors being<br>
+supported?<br>
+<br>
+Yes, but software dependent of course. There are also a couple of transverter options. One is shown in the fast detector PDF. A simpler transverter, as was used to collect the filter plot data above, uses a single detector VNA. I plan to document that as well.<br>
+ There was also mention of an S-parameter test set in the expanded<br>
+info. I am not really sure what that means, other than it facilitates<br>
+12-term measurements for higher accuracy in transmission measurements?<br>
+<br>
+Yes, the S-Parameter Test Set is absolutely necessary for 12-term error correction since all four corrected S-parameters depend, in general, on measurements made in both directions - forward and reverse. The user would quickly tire of having to manually reverse the DUT in the test fixture.<br>
+Even without 12-term error correction, the S-Parameter Test Set facilitates collection of all four S-Parameters using the current simpler calibration procedures.<br>
+The bottom line, as has been written before, is  - what you build depends a lot on what you would like to do with your VNA when it&#x27;s done.<br>
+<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="806.html">&larr; Previous: Which Version to Build?</a><a href="808.html">Next: Re: Which Version to Build? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="806.html">
+                    <div class="message-subject">Which Version to Build?</div>
+                    <div class="message-meta">
+                        <span class="author">Cuc Tu</span> - Nov 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="807.html">
+                    <div class="message-subject">Re: Which Version to Build?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="808.html">
+                    <div class="message-subject">Re: Which Version to Build?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 04, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="839.html">
+                    <div class="message-subject">Re: Which Version to Build?</div>
+                    <div class="message-meta">
+                        <span class="author">Cuc Tu</span> - Nov 07, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

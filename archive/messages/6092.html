@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bringing up the VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/09/index.html">September</a> <span>/</span> Message #6092
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Bringing up the VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> kevcav</div>
+                            <div><strong>Date:</strong> September 26, 2010 at 23:01</div>
+                            <div><strong>Message:</strong> #6092</div>
+                        </div>
+                    </div>
+                    <div class="message-body">For the past 2 days I have been battling an issue early in the<br>
+bringing up phase of the VNA. Its a<br>
+4 series board that has the<br>
+additional capacitors and 150nH chokes in the filter sections of the DDS<br>
+outputs.<br>
+Following Ivans documentation the initial DC voltage tests have all<br>
+passed as being spot on. (+5A, +5D,<br>
+-5, +5, +2.5 and 12 volts)<br>
+Then placed myVNA into signal generator mode. I have output at J170 but<br>
+zero output on J120 and J180.<br>
+Confirmed the clock signal to pin 9 of both DDS chips.<br>
+Using myVNA I set FQ_UD, W_Clk and reset Reset into fast toggle mode and<br>
+conformed the presence of the appropriate signal toggling on the DDS chip.<br>
+The data D7 is also present and toggles on both chips.<br>
+I have concluded that U110 is operating normally as J170 appears OK.<br>
+U120 pin 20 and 21 have a residual DC of approx 500 mV. Superimposed on<br>
+this is an extremely low level output that follows the frequency setting<br>
+of the LO signal generator. The signal is so low level that the scope a<br>
+400 mHZ Tek will not sync.<br>
+I do have a spare 9851 and was about to replace U120 when I decided to<br>
+remove the L180 C186 components of the U120 output filter. After removal<br>
+the voltages measured at<br>
+the<br>
+output side of C185 showed I now have 1<br>
+volt of RF present at this point. I did check the removed RFC and it<br>
+measured 150 nH on the AADE LC meter and 12 pf capacitor was 13+ pf.<br>
+My theory on replacing U120 has gone out the window and my theory on<br>
+filters is sadly lacking therefore all suggestions welcome.<br>
+Thanks for reading<br>
+Kevin VK4SP</div>
+                    <div class="thread-nav"><a href="6091.html">&larr; Previous: Re: VNA Software</a><a href="6093.html">Next: Re: Bringing up the VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="6090.html">
+                    <div class="message-subject">VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Bownes</span> - Sep 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6091.html">
+                    <div class="message-subject">Re: VNA Software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="6092.html">
+                    <div class="message-subject">Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">kevcav</span> - Sep 26, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6093.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6094.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">kevcav</span> - Sep 27, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6095.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6160.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - Oct 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6161.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6162.html">
+                    <div class="message-subject">Re: Bringing up the VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="6239.html">
+                    <div class="message-subject">Re: VNA Software: Linux and myVNA</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - Oct 21, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

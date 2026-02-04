@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/01/index.html">January</a> <span>/</span> Message #7038
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 03, 2012 at 12:23</div>
+                            <div><strong>Message:</strong> #7038</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Bob,<br>
+<br>
+The T1-6T transformer was the only one ever used during<br>
+<br>
+ the VNA design. So there was never an evaluation of its<br>
+<br>
+ sensitivity to imbalance. I would expect that both amplitude<br>
+<br>
+ and phase imbalance would be important. One way to see<br>
+<br>
+ how effective the balance of both detector transformer<br>
+<br>
+ is would be to measure the drive only a detector&#x27;s LO<br>
+<br>
+ input from the LO DDS and measure the signal level at the<br>
+<br>
+ detector&#x27;s RF input. I believe you will find it to be<br>
+<br>
+ extremely low over the 0.05-60 MHz range of the VNA.<br>
+<br>
+ I don&#x27;t have my data handy when I performed that test<br>
+<br>
+ at a few spot frequencies many years ago and I don&#x27;t<br>
+<br>
+ remember much about it anymore either. I believe I<br>
+<br>
+ needed my rig&#x27;s RX to detect it tho.<br>
+<br>
+At this point, all I truly know is that the T1-6T is<br>
+<br>
+ an integral part of satisfying the VNA specs as described<br>
+<br>
+in my Part 1 PDF.<br>
+<br>
+With respect to homebrewing a comparable 1:1 CT transformer,<br>
+<br>
+I have no advice for you beyond carefully opening up a T1-6T<br>
+<br>
+and reverse engineering it. It won&#x27;t be easy tho as the cores<br>
+<br>
+ and wires used in these wideband transformers are typically<br>
+<br>
+ extremely small.<br>
+<br>
+In my experience with other wideband transformers of<br>
+<br>
+ other non-standard impedance transformations such as 100ohms CT<br>
+<br>
+ to 50 ohms, it generally takes more than two windings to make<br>
+<br>
+these things work well. I don&#x27;t think even texts like Jerry<br>
+<br>
+ Sevick&#x27;s will help as most don&#x27;t deal with center-tapped windings.<br>
+<br>
+Unless you are TRULY motivated here, I suggest you stay with<br>
+<br>
+ the T1-6T!<br>
+<br>
+73,<br>
+<br>
+ Paul N2PK<br>
+<br>
+ On 01/03/12 1724, Robert Cerreto wrote:<br>
+<br>
+ <br>
+<br>
+Hey Paul,<br>
+<br>
+ Are you talking about amplitude or phase imbalance?<br>
+<br>
+ Or, both? How critical are those parameters to your<br>
+<br>
+ design? If one were to fabricate his own &quot;T1-6T&quot; for the<br>
+<br>
+ detectors, what can be done to assure good<br>
+<br>
+ balance?........ Other than careful mechanical<br>
+<br>
+ construction. Mini-circuits has a good Application paper<br>
+<br>
+ in their stuff for the basics and how one may measure<br>
+<br>
+ balance.<br>
+<br>
+You will have to excuse my inexperience. My career<br>
+<br>
+ in electronics have been DC to 120HZ and I am just<br>
+<br>
+ learning the &quot;RF art&quot;.<br>
+<br>
+ 73, Bob WA1fxt</div>
+                    <div class="thread-nav"><a href="7037.html">&larr; Previous: Re: I am very interested in a built VNA board or a</a><a href="7039.html">Next: Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7018.html">
+                    <div class="message-subject">T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Bob</span> - Dec 31, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7019.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Lasse</span> - Dec 31, 2011
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7020.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Tim W4YN</span> - Jan 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7021.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jan 01, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7023.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">mike</span> - Jan 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7024.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7030.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jan 02, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7031.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7032.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7033.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Kerry</span> - Jan 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7035.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Cerreto</span> - Jan 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7038.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 03, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7039.html">
+                    <div class="message-subject">Re: T1-6T or Equivelant and Ivan&#x27;s version 4 PCB</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 03, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

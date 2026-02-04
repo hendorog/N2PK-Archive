@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RF-IV Test Head Troubleshooting - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2019/index.html">2019</a> <span>/</span> <a href="../2019/03/index.html">March</a> <span>/</span> Message #9553
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RF-IV Test Head Troubleshooting</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> shabaz_yousaf</div>
+                            <div><strong>Date:</strong> March 09, 2019 at 10:06</div>
+                            <div><strong>Message:</strong> #9553</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :Hi Paul,The problem is solved, it was an unsoldered pin on a switch IC. Now I get great results I think.I&#x27;ve got it set in basic mode, not attempted Harmonic Suppression / CDS modes yet, and when I test with the 50 ohm reference, I see it flat to within +-50 milliohm across almost all of 50kHz-10MHz (I&#x27;ve not tested beyond 10MHz yet).The short measures flat to within +-15milliohms across the range.The open still has a wide fluctuation across the spectrum, I&#x27;m using approximately a 600mm length cable.Next, I tried soldering a tantalum capacitor onto a SMA connector plus stub of semi-rigid coax, (it is an inaccurate length currently, but I&#x27;m going to try to shorten it to approximate the length of the type N OSL reference, which for me is about 21mm), and measured that. The screenshot is attached. I used a Kemet T495C476K016ATE300 and when I compare with Kemet&#x27;s online K-SIM tool, the result is approximately the same, although their simulation shows resonant frequency at 1.5MHz, whereas I see 410kHz in the results in the screenshot.As a comparison: At (say) 100kHz, K-SIM estimates the capacitance to be 23uF, and the ESR to be 120 milliohm. The VNA reports at 100kHz the capacitance (Cs) as  23.4uF and the ESR (Rs) as 150 milliohm, which I think are very awesome measurements!Also, probably my stub of coax is not the best way to do this. Anyway, I&#x27;ve drawn up how I&#x27;m doing the calibration and component measurement, and attached a diagram, in case you see any errors in what I&#x27;m doing. I&#x27;m just learning as I go.As you can see from the diagram, I&#x27;m messing about with adaptors to get between SMA and N, because my OSL tool is type N, but my cables are SMA. Maybe I&#x27;m overthinking this, and perhaps I should just assemble SMA OSL using 0603 resistors, and maybe that is fine to 10MHz or so. I&#x27;m curious what&#x27;s a good way to do the calibration and have a test jig or stub of coax to attach small components to.It is exciting I can now explore components and networks in a decent way! I have a LCR meter (it just measures at a few point frequencies) that I can use at low frequencies. The VNA allows me to go well beyond what the LCR meter does. Granted this is a test with no bias voltage, but I can maybe extrapolate that from the LCR meter findings, if needed.I&#x27;m still stunned that I have this capability now. The RF-IV device (as well as the VNA and myVNA software of course) is extremely impressive. Many thanks,Shabaz.</div>
+                    <div class="thread-nav"><a href="9552.html">&larr; Previous: Re: RF-IV Test Head Troubleshooting</a><a href="9554.html">Next: Re: RF-IV Test Head Troubleshooting &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="9542.html">
+                    <div class="message-subject">RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">shabaz_yousaf</span> - Mar 07, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9543.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 07, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9546.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">shabaz_yousaf</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9547.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9548.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9549.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9550.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Shabaz Yousaf</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9551.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">shabaz_yousaf</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9552.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 08, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9553.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">shabaz_yousaf</span> - Mar 09, 2019
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9554.html">
+                    <div class="message-subject">Re: RF-IV Test Head Troubleshooting</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 09, 2019
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

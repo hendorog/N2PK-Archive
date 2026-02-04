@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Another USB MCU - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/09/index.html">September</a> <span>/</span> Message #5976
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Another USB MCU</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> jaime_aranguren</div>
+                            <div><strong>Date:</strong> September 02, 2010 at 08:49</div>
+                            <div><strong>Message:</strong> #5976</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Ivan,<br>
+Thanks for your kind reply. I realy think you have done a great job with your design, and is inedeed the route I would like to follow.<br>
+I want also make clear that I do not pretend to overlook the so many thousand hours of work that several people, which far better experience in RF than me, have invested in the project; I pretend instead just to learn from other&#x27;s experiences. Not so often one has the chance of getting his hands on an open, proven and reliable design, and hopefully, learn from it.<br>
+Regardless of my limited background in RF, I do not want just to buy PCBs, buy components, solder and use the VNA, but also learn how is it all being done. The internals of the electronics are already understood for me, but how the relations between the RF and LO signals make one able to measure the parameters, is what I want to learn as well, going further than the theory. In other words, fill the gap between what you can find on books, App Notes, etc, and practice, real world.<br>
+As I said in another post, I do not want _you_ (or Dave, or anyone else) to repeat their work for me, I am not trying to convice anyone of doing that. I just asked for pointers on how is it done in the N2PK, more than VNAs in general.<br>
+ When I write &quot;I have read as much information as I have been able to&quot; I am talking about N2PK-VNA, not RF, or VNAs in general. And believe me, I already did my homework of reading Agilent/Tek/Anritsu App Notes and other docs, and although they can give a general idea, it is the details of the implentation what makes such a device to work or not. As you said, there is so much to learn about the topic, that pretending to know all the theory before trying to build something useful (or adapt it, in this case) is _far_ from realistic.<br>
+It seems like although the HW design is open, the SW is closed and only available to a few selected guys out there. Or maybe I was not able to find where is that information available, and would appreciate if someone can point to it. Yes, I know there is some LabView library available, which is a good starting point, as well as some DLLs &quot;ready to use&quot;. But then, they hide all the details of, for instance, how a given relationship of the RF and LO waveforms allow to measure the S parameters. It is like: &quot;take this black box, connect and use. Do not ask questions&quot;. Even source code for the original parallel port design is not available, only the executables. Or (again), I was just not able to find it, and (again), would appreciate if someone lets me know how to get -something like- that for studying.<br>
+Nevertheless, thank you all for the good work, and your time to reply.<br>
+Kind regards,<br>
+JaaC<br>
+<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Ivan Makarov&quot;  wrote: &gt; &gt; Hi Jaac, &gt;<br>
+<div class="quote"><br>
+&gt; I suggest you build your N2PK VNA using the current proved design. Hundreds<br>
+&gt; if not thousands of hours of work were invested by several people to create<br>
+&gt; it, test it, write software for it, and make it available. Changing the USB<br>
+&gt; chip does not look a convincing reason to me to repeat the work. Also, you<br>
+&gt; may want to investigate a little bit more on the process of obtaining a code<br>
+&gt; signing certificate from Verisign/Symantec or another Microsoft trusted CA<br>
+&gt; and the associated cost which (will) put your projected savings to dust.<br>
+&gt; Mind you will need to open up a company and get scrutinized by the CA before<br>
+&gt; they will want to sell you one. With MS&#x27;s trend to move to 64-bit OS you<br>
+&gt; will need one for your USB driver code, or the army of the Win7 based<br>
+&gt; computer users will not be able to use it. &gt;<br>
+&gt; Regarding the theory of how VNAs work, it is more than enough information on<br>
+&gt; the Net, just Google the keyword for HP/Agilent and Anritsu Application<br>
+&gt; Notes. With my interest in the subject I am still well behind of reading all<br>
+&gt; of them. &gt;<br>
+&gt; Regards, &gt; Ivan &gt;<br>
+&gt;<br>
+&gt; ----- Original Message -----<br>
+&gt; From: &quot;jaime_aranguren&quot;  &gt; To:  &gt; Sent: Wednesday, September 01, 2010 11:19 AM &gt; Subject: [N2PK-VNA] Another USB MCU &gt;<br>
+&gt;<br>
+&gt; &gt; Hi guys, &gt; &gt; &gt; &gt; I am new to the group and also new to VNAs and specially the N2PK-VNA. I<br>
+&gt; &gt; have read as much information as I have been able to, and am really<br>
+&gt; &gt; wishing to start building my own, based on the USB-only v5.2 PCB from<br>
+&gt; &gt; VE3iVM. &gt; &gt; &gt; &gt; In my experience the Cypress USB MCU is very expensive, hard to find, hard<br>
+&gt; &gt; to deal with, and requires an external EEPROM. I would be interested into<br>
+&gt; &gt; changing that MCU for something in the Atmel&#x27;s AVR USB line (AT90USB162,<br>
+&gt; &gt; for instance), which are easier to use and specially MUCH cheaper. Of<br>
+&gt; &gt; course I would be willing to share back to the group, but without knowing<br>
+&gt; &gt; how does the internals of the SW architecture work, my attempt is<br>
+&gt; &gt; absolutely pointless. &gt; &gt; &gt; &gt; Is it possible to get some collaboration in this regard, in order to get<br>
+&gt; &gt; to learn how to control parameters of the DDSs to perform the required<br>
+&gt; &gt; measurements (not which registers to write to, etc -which is stated in<br>
+&gt; &gt; datasheets-, but instead, the &quot;philosophy&quot; about how parameters are<br>
+&gt; &gt; measured), and based on that, be able to implement USB control with<br>
+&gt; &gt; another, cheaper and easier to use MCU? &gt; &gt; &gt; &gt; Thanks a lot in advance, &gt; &gt; &gt; &gt; JaaC &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; ------------------------------------ &gt; &gt; &gt; &gt; Yahoo! Groups Links &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5975.html">&larr; Previous: Re: Another USB MCU</a><a href="5977.html">Next: Re: Another USB MCU &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5968.html">
+                    <div class="message-subject">Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">jaime_aranguren</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5969.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5971.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 01, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5975.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">jaime_aranguren</span> - Sep 02, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5976.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">jaime_aranguren</span> - Sep 02, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5977.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 02, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5978.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Sep 02, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5989.html">
+                    <div class="message-subject">Re: Another USB MCU</div>
+                    <div class="message-meta">
+                        <span class="author">jaime_aranguren</span> - Sep 03, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5991.html">
+                    <div class="message-subject">Re: Another USB MCU - Not anymore!</div>
+                    <div class="message-meta">
+                        <span class="author">jaime_aranguren</span> - Sep 03, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

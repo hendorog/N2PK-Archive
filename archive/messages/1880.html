@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exeter and USB - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/05/index.html">May</a> <span>/</span> Message #1880
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Exeter and USB</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> g8kbb</div>
+                            <div><strong>Date:</strong> May 23, 2006 at 15:55</div>
+                            <div><strong>Message:</strong> #1880</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all<br>
+If anyone wants to play with USB support and Exeter, I&#x27;ve figured<br>
+out a way to do it.<br>
+Exeter uses VNAccess.dll (also produced by Greg). I&#x27;ve written a<br>
+(partial) clone of it that talks not to the parallel port but to the<br>
+USB port (not the lpt2usb version). The clone only implements those<br>
+functions that Exeter appears to use. Tell me if I have missed any.<br>
+To use it, replace VNAccess.dll with the new version and put a copy<br>
+of vnadll.dll into the same directory. You must have the USB drivers<br>
+installed and (a known bug or it crashes) the USB port of the VNA<br>
+must be connected and running. It&#x27;s definitely not finished polished<br>
+code yet but I&#x27;d be keen to have bug reports from anyone who feels<br>
+like having a go. To switch back to parallel port just replace<br>
+VNAccess.dll with the original version.<br>
+The files are accessible from my website (via the links in the N2PK<br>
+group area)<br>
+When running, a USB sweep takes about the same as an LPT port sweep -<br>
+if we could get USB support built into Exeter itself it would be<br>
+quicker. When averaging sweeps it is marginally slower.<br>
+Regards<br>
+Dave</div>
+                    <div class="thread-nav"><a href="1879.html">&larr; Previous: Re: OT Capacitors in an Butterworth filter</a><a href="1881.html">Next: Re: Exeter and USB &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1880.html">
+                    <div class="message-subject">Exeter and USB</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - May 23, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1881.html">
+                    <div class="message-subject">Re: Exeter and USB</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - May 23, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Using VNA to measure crystal parameters - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/08/index.html">August</a> <span>/</span> Message #606
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Using VNA to measure crystal parameters</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> August 14, 2005 at 03:54</div>
+                            <div><strong>Message:</strong> #606</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Pete,<br>
+<div class="quote"><br>
+ &gt;<br>
+</div><br>
+Does anyone have experience of measuring crystal motional parameters? &gt; I would be interested to hear from anyone who can recommend a &gt; procedure for doing this using the N2PK VNA. I can see how to measure &gt; C0 and Rs, but I am not sure of the best approach for measuring Lm and &gt; Cm.<br>
+ I&#x27;ve measured many crystals with my VNA. Have built several filters based on those measurements that performed as expected.<br>
+Without going into a lot of detail here, there are several published works by Wes Hayward, Bill Carver, Doug DeMaw, JA Hardcastle, and others that offer crystal model values based on various measurements, as well as filter design techniques.<br>
+Generally I do my calcs in a 123 spreadsheet, based on reflection measurements as follows:<br>
+1. Measure Co at a frequency sufficiently far from the crystal resonant<br>
+<br>
+frequencies. If you vary the frequency and Co stays the same, then you&#x27;re<br>
+<br>
+far enough away. 2. Calibrate the VNA near the expected series resonance. Make sure you have<br>
+<br>
+the VNA frequency calibrated using a counter, WWV, WWVB, or whatever. 3. Measure Fs where Z=R+jX=R+j0. This also determines Rs=R. 4. Measure the frequency, F1, where angle(Z)=-45 deg. If F1 isn&#x27;t less than<br>
+<br>
+Fs, then something&#x27;s wrong. 6. Most of the computations in the references determine Lm and Cm based on<br>
+<br>
+transmission measurements.<br>
+<br>
+ Instead, my reflection measurement uses:<br>
+<br>
+ Cm = (Fs-F1)/(Rs*PI*Fs^2)<br>
+<br>
+ and<br>
+<br>
+ Lm = 1/(((2*PI*Fs)^2)*Cm)<br>
+<br>
+ and<br>
+<br>
+ Q = Fs/(2*(Fs-F1))<br>
+Most crystals are very sensitive to heating from your fingers, so handle them only with tweezers or needlenose pliers.<br>
+I have also made pi holder capacitance model parameters using a transmission at the frequency where Co was determined to separate out lead to lead capacitance from the two lead to case capacitances.<br>
+VNA frequency calibration accuracy can be critical, especially for narrow filters. If you measure crystals on different days, re-check frequecny calibration and try tp maintain the same room temperature as well.<br>
+Hope I translated my spreadsheet into the equations here correctly.<br>
+-- 73, Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="605.html">&larr; Previous: Using VNA to measure crystal parameters</a><a href="607.html">Next: Re: Using VNA to measure crystal parameters &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="605.html">
+                    <div class="message-subject">Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="606.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="607.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="608.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="609.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Aug 14, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="611.html">
+                    <div class="message-subject">Re: Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Aug 15, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="617.html">
+                    <div class="message-subject">Using VNA to measure crystal parameters</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Aug 17, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>64 bit USB drivers - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/02/index.html">February</a> <span>/</span> Message #5581
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>64 bit USB drivers</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> david529007</div>
+                            <div><strong>Date:</strong> February 24, 2010 at 16:36</div>
+                            <div><strong>Message:</strong> #5581</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all<br>
+No, this is not to announce that it&#x27;s finished, but I now have a working set of drivers test signed for XP, Vista &amp; Windows 7 for in each case 32 and 64 bit. To use it you need to switch on test signing support (a single command line option) then load the drivers.<br>
+Mike N2MS kindly tested it on Windows 7 (64 bit) and I tried it on Vista-64 bit it needs a few more people to give it a kicking.<br>
+So it is NOT yet ready for widespread use but if anyone else fancies a go, it&#x27;s on my website for download<br>
+ <a href="http://g8kbb.roberts-family-home.co.uk/64-32_bit_test_signed_drivers_0.22.zip" target="_blank" rel="noopener">http://g8kbb.roberts-family-home.co.uk/64-32_bit_test_signed_drivers_0.22.zip</a><br>
+I would suggest you only try it if you are a bit of a wizz with computers :-)<br>
+Instructions enclosed with the zip file. In summary, you open a command prompt (as administrator) then run &quot;bcdedit /set testsigning on&quot; to enable test signed drivers to load. Then load the test key into the certificate store (via certmgr.msc) and finally load the drivers.<br>
+There is a new version of USBconfigure that understands both new and old driver stacks and - importantly - a new version of vnadll.dll that replaces the one installed by myVNA.<br>
+Next todo is to get a live signing key (anyone already got one??????) and when a few more people have tried it out I&#x27;ll do a final release.<br>
+I&#x27;ll also include it in the installer for the next version of myVNA. That is (almost) ready - it&#x27;s quite a few changes proposed by Paul, some other tweaks such as auto Q measuring markers, signal on/off in signal generator but not yet a tooltip on the mouse pointer for the main display - I just can&#x27;t get that one to work right :-(<br>
+Regards Dave</div>
+                    <div class="thread-nav"><a href="5580.html">&larr; Previous: Re: RF I-V multi-aperture cores -- material select</a><a href="5582.html">Next: Re: RF I-V multi-aperture cores -- material select &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5581.html">
+                    <div class="message-subject">64 bit USB drivers</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Feb 24, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5633.html">
+                    <div class="message-subject">Re: 64 bit USB drivers</div>
+                    <div class="message-meta">
+                        <span class="author">__A_YAHOO_USER__</span> - Mar 28, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5634.html">
+                    <div class="message-subject">Re: 64 bit USB drivers</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Mar 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5635.html">
+                    <div class="message-subject">Re: 64 bit USB drivers</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 29, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5636.html">
+                    <div class="message-subject">Re: 64 bit USB drivers</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 29, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

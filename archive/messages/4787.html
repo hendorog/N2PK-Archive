@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Another N2PK VNA commissioned - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/05/index.html">May</a> <span>/</span> Message #4787
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Another N2PK VNA commissioned</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> dgiddy</div>
+                            <div><strong>Date:</strong> May 06, 2009 at 06:12</div>
+                            <div><strong>Message:</strong> #4787</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+I&#x27;m pleased to say that I&#x27;ve finally got my N2PK VNA working! In my case, I&#x27;ve used Ivan&#x27;s v4.3 board, the CWX oscillator, WB6DHW&#x27;s USB interface, Miro&#x27;s (OM3LZ) new triple output power supply in a black version of the recommended Hammond case. I&#x27;m using Dave&#x27;s myVNA software. The front and rear panels were laser engraved which gives a nice effect on the black anodized surface. I chose N connectors for the main output and detector inputs for their robustness and used SMA for the LO loops on the back panel. The back panel also has a 9V output from Miro&#x27;s power supply to feed future transverters.<br>
+I&#x27;ve placed shield walls around both detectors and the bottom of the case forms the lid for the shields.<br>
+For interest, here are the challenges I had building it:<br>
+- I found I had a 90kHz oscillation in the 3.3v regulator for the CWX master oscillator. This appeared as a 10mV ripple on both the 3.3V and 5V supply lines. It was cured by increasing the output capacitor from 10uF to 14.7uF (stacking 4.7uF capacitor on top). The 10uF capacitor should have been enough by the data sheet for the regulator, but maybe I had a low spec unit.<br>
+- I managed to destroy one DDS chip whilst probing the pins. I think I shorted two pins causing a latchup condition and effectively short circuiting the 5V supply. Lessons learned - don&#x27;t probe fine pitch IC pins if you can avoid it! - use a current limited power supply during testing. (Thanks Art for quickly getting me a replacement chip!)<br>
+- I had 2 dry joints in detector 1<br>
+I&#x27;ve run some noise floor tests and seem to be getting a noise floor of better than 130dB across the 0.05 - 60 MHz range (using 7 samples/sec, Harmonic supression with 32 samples and performing both through and isolation calibrations after allowing the temperature to stabilise over &gt;2 hours).<br>
+I&#x27;ve placed a number of photos in the group photos folder (under VK3IL).<br>
+Many many thanks to Paul, Ivan, Dave, Miro, Art and others who have put the effort in to enabling us to build such a great piece of test gear.<br>
+73<br>
+David VK3IL</div>
+                    <div class="thread-nav"><a href="4786.html">&larr; Previous: Re: test-set</a><a href="4788.html">Next: Re: test-set &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4787.html">
+                    <div class="message-subject">Another N2PK VNA commissioned</div>
+                    <div class="message-meta">
+                        <span class="author">dgiddy</span> - May 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4789.html">
+                    <div class="message-subject">Re: Another N2PK VNA commissioned</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - May 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4790.html">
+                    <div class="message-subject">Re: Another N2PK VNA commissioned</div>
+                    <div class="message-meta">
+                        <span class="author">left@rogers.com</span> - May 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4791.html">
+                    <div class="message-subject">Re: Another N2PK VNA commissioned</div>
+                    <div class="message-meta">
+                        <span class="author">David Giddy</span> - May 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4792.html">
+                    <div class="message-subject">Re: Another N2PK VNA commissioned</div>
+                    <div class="message-meta">
+                        <span class="author">David Giddy</span> - May 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4793.html">
+                    <div class="message-subject">Re: Another N2PK VNA commissioned</div>
+                    <div class="message-meta">
+                        <span class="author">Art</span> - May 06, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4796.html">
+                    <div class="message-subject">Re: LDO capacitors</div>
+                    <div class="message-meta">
+                        <span class="author">William Carver</span> - May 08, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4797.html">
+                    <div class="message-subject">Re: LDO capacitors</div>
+                    <div class="message-meta">
+                        <span class="author">Jack Smith</span> - May 08, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4798.html">
+                    <div class="message-subject">Re: LDO capacitors</div>
+                    <div class="message-meta">
+                        <span class="author">brian_ve7jkz</span> - May 09, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

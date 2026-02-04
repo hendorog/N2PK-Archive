@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intentional Harmonic Mixing - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3539
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Intentional Harmonic Mixing</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> May 29, 2008 at 08:14</div>
+                            <div><strong>Message:</strong> #3539</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+This is to update you on yet another extension of Harmonic Suppression that effectively triples the N2PK VNA&#x27;s frequency range to an upper limit of 180 MHz.<br>
+A couple of days ago, I was using a nearly square wave RF DDS source to really push harmonic suppression to the limit, on a suggestion from Eric Hecker. The test results showed that the 3rd harmonic &#x27;ghost&#x27; passband of my 80m BPF, which was now only about 25 dB below the desired passband with normal 0/90 degree sampling, was attenuated by about 80 dB into the noise floor with harmonic suppression!<br>
+Tom Baier, DG8SAQ, saw that test result and asked if if it couldn&#x27;t be used in reverse. In other words, instead of extracting the fundamental using harmonic suppression, extract the 3rd harmonic to extend the VNA frequency range by 3x the fundamental limit of 60 MHz, or 180 MHz.<br>
+I thought about that, figured it would work, modified my transmission program which already had a harmonic mixing mode (most do), and tested it.<br>
+Some initial test results are shown in the N2PK folder of the photos areas here. See:<br>
+1. 2m_BPF_VNA.JPG (100-200 MHz) 2. 2m_BPF-SA_vs_VNA.jpg (110-190 MHz)<br>
+To be on the safe side, 32 phase samples were collected for harmonic suppression of all but the 3rd harmonic here. I estimated that the 29th harmonic of the RF source, which aliases to the 3rd with 32 samples, would be much lower than the 13th harmonic which aliases to the 3rd with 16 samples. 8 samples could be used but, since the 5th harmonic aliases to the 3rd with 8 samples, a very good bandpass filter would be needed to reject the 5th harmonic.<br>
+These two images show dynamic range on the order of 100 dB and very good correlation between spectrum analyzer and VNA data for the DUT tested over a VERY wide frequency range.<br>
+All of the testing here was done with the re-designed anti- alias filters.<br>
+As I said, my VNA programs always had the ability to do harmonic mixing. But, like transverter mode, they would previously required a bandpass filter to select the desired harmonic and minimize undesired harmonic mixing from other harmonics.<br>
+The presence of the bandpass filter in both test setups means that only sweeps within the filter&#x27;s passband can be done. For 2m ham band testing, that&#x27;s not really a problem. But wider range sweeps require multiple bandpass filters.<br>
+What makes any of this harmonic mixing (desired or undesired) work is the over-driven LO input on the detectors that results in relatively efficient mixing at the 3rd and higher harmonics.<br>
+The approx. 170 MHz RF BW of the VNA detectors also helps. The detector RF In return loss degrades above 60 MHz tho, so a 10 dB pad is used to improve the load for the DUT.<br>
+The beauty of the approach here with harmonic suppression of all but the 3rd harmonic is that no external bandpass filter is required as part of the test set-up. This also means that wideband single sweeps from even 50 kHz to 180 MHz are possible with this new INTENTIONAL harmonic mixing capability!<br>
+BTW, I expect this can also be done for reflection measurements.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3538.html">&larr; Previous: Re: Group Buy #1 order cancelled, VNA kit availabl</a><a href="3540.html">Next: Re: Intentional Harmonic Mixing &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3539.html">
+                    <div class="message-subject">Intentional Harmonic Mixing</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - May 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3540.html">
+                    <div class="message-subject">Re: Intentional Harmonic Mixing</div>
+                    <div class="message-meta">
+                        <span class="author">Rob Frohne</span> - May 29, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

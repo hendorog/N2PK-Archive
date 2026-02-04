@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VF oscillators available! - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/10/index.html">October</a> <span>/</span> Message #2145
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VF oscillators available!</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> October 24, 2006 at 19:18</div>
+                            <div><strong>Message:</strong> #2145</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi, I sent a reply directly to Dan, but may be somebody else on the group was interested in the subject. Basically, since the 3rd harmonic is below the fundamental by 20...25dB for an off-shelf oscillator, and the fundamental is around +20dBm for a TTL level oscillator, the output of the oscillator needs to be either brought to 0dBm by attenuation, or the fundamental needs to be filtered out with a reject filter before feeding the signal to the SAW filter.<br>
+This is because the SAW filter can tolerate 0dBm max. So the composite signal must not go over 0dBm ( 0.223 V to 50Ohm). Additionally, the SAW filter impedance needs to be matched using<br>
+external elements ( unless it has the required impedance off-shelf), and the board layout carefully evaluated to minimize stray In-Out coupling. All this may not worth efforts compare to purchasing a relatively expensive commercial oscillator, but definitely is a nice case study and learning experience.<br>
+Regards, Ivan VE3iVM<br>
+ ----- Original Message ----- From: &quot;Dan Rae&quot;  To:  Sent: Tuesday, October 24, 2006 4:29 PM Subject: Re: [N2PK-VNA] VF oscillators available!<br>
+<div class="quote"><br>
+ &gt; Ivan Makarov wrote: &gt; &gt; &gt;Dan, &gt; &gt; &gt; &gt;did you check the specs for the SAW filter you ordered &gt; &gt;for the max drive level? If the SAW, say, is able to &gt; &gt;handle only around 0dBm, the 133MHz oscillator output &gt; &gt;would need to be attenuated or prefiltered first, then &gt; &gt;boosted after filtering, then conditioned to produce a &gt; &gt;fast raising clock pulse for the DDS. Beause of that &gt; &gt;the curcuit may become complicated and the noise level &gt; &gt;may actually increase. &gt; &gt; &gt; &gt;Regards, &gt; &gt;Ivan &gt; &gt;VE3iVM &gt; &gt; &gt; &gt; &gt; &gt; &gt; Ivan, my plan was to put the SAW filter immediately after the Osc unit, &gt; which should pick of the third harmonic nicely, then amplify<br>
+</div><br>
+after to &gt; drive the 9951.<br>
+I&#x27;ll investigate further as to levels etc., when the &gt; things arrive, I don&#x27;t remember where they were in the digikey catalog &gt; now :^( &gt; &gt; Thanks for your input, &gt; Dan &gt;</div>
+                    <div class="thread-nav"><a href="2144.html">&larr; Previous: Dual detector VNA board schematics</a><a href="2146.html">Next: Re: N2PK-Classic VNA PCB kit &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2139.html">
+                    <div class="message-subject">VF oscillators available!</div>
+                    <div class="message-meta">
+                        <span class="author">w1kilofoxtrot</span> - Oct 24, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2140.html">
+                    <div class="message-subject">Re: VF oscillators available!</div>
+                    <div class="message-meta">
+                        <span class="author">Eugene Skopal</span> - Oct 24, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2141.html">
+                    <div class="message-subject">Re: VF oscillators available!</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Oct 24, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2142.html">
+                    <div class="message-subject">Re: VF oscillators available!</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 24, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2143.html">
+                    <div class="message-subject">Re: VF oscillators available!</div>
+                    <div class="message-meta">
+                        <span class="author">Dan Rae</span> - Oct 24, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2145.html">
+                    <div class="message-subject">Re: VF oscillators available!</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Oct 24, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

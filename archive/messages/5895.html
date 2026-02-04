@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: a rookie question - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5895
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: a rookie question</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> August 18, 2010 at 04:30</div>
+                            <div><strong>Message:</strong> #5895</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Carlo,<br>
+Thank you for the reference to the BX-110 VNA.<br>
+I don&#x27;t read German and I&#x27;m not inclined to put that article thru a translator bit by bit.<br>
+ But judging by the schematic, it seems likely that the BX-110 also uses what I called &quot;sequential quadrature&quot; when I first posted the N2PK VNA on the web in Oct. 2003. Then there were articles in RadCom by Ian White and Pat Hawker in Sept and Oct 2004 that described my VNA.<br>
+So, my use of &quot;sequential quadrature&quot; in &quot;amateur literature&quot; precedes the BX-110 by several years.<br>
+Perhaps someone that reads German (hint, Eric ;&gt;) can confirm if the BX-110 uses &quot;sequential quadrature.&quot;<br>
+Regarding the AD9958 DDS in the BX-110, I don&#x27;t recall if that module was available in 1998 when I first started using the AD9850/51. But I don&#x27;t think it was. Assuming so, then the question becomes whether the AD9958 should have been considered for an upgrade. Since all three DDSs have a 10 bit DAC, that wasn&#x27;t likely. More likely and briefly<br>
+considered was a pair of AD9951s which have 14 bit DACs. But the AD9951 with its 2-3X max clock wasn&#x27;t enough to inspire a re-design. Even the 5-10X max clock of the AD9912 and similar wasn&#x27;t enough to inspire a personal interest in directly and actively pursuing a re-design<br>
+effort. My occasional excursions above 60 MHz are easily handled with an<br>
+RF DDS tripler and harmonic mixing which takes the N2PK VNA up to about<br>
+180 MHz, albeit with reduced accuracy.<br>
+What is truly amazing to me in this age of fast change is that there has yet been no NEED to update the N2PK VNA design due to obsolescence<br>
+of major parts. <br>
+ Lastly, judging by the BX-110 schematic and pixes, it is reflection<br>
+only where the current dual detector N2PK VNA PCBs by Ivan, VE3IVM,<br>
+have permitted simultaneous reflection and transmission for some time.<br>
+The dual (fast) detector N2PK VNA was first described on the web in<br>
+2005, as I recall, and I was writing software for it in 2004.<br>
+73, Paul<br>
+hb9aqh wrote:<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote:<br>
+<br>
+ Hi,<br>
+<br>
+why does n2pk vna use two dds chips? a chip like AD9854 can supply I-Q (both) outputs simultaneously.<br>
+<br>
+ Have a look at my website Part 1 and Part 2 PDFs which explain all this detail but the N2PK VNA uses two DDS where one is the signal source to the device under test (DUT) and the other DDS provide an LO to mix the signal back from the DUT to DC. That LO DDS provides either 0 or 90 degrees SEQUENTIALLY to obtain the vector components in the DUT signal.<br>
+The AD9854 can only provide an I and a Q output. While one could imagine a scheme where either the I or the Q outputs are gated to the mixer LO input, that scheme could be no where near as accurate as sequential 0 and 90 degrees from ONE DDS - draw a block diagram of eah to see why.<br>
+Relative phasing of the RF and LO DDSs is not important in the N2PK VNA and can be handled with calibration and NO adjustments. What is important is that the LO phase can be changed by a VERY precise 90 degrees.<br>
+Path delay matching, filter rolloff matching, and gating<br>
+of the AD9854 I and Q outputs would be much more difficult and likely would require adjustments as errors in establishing quadrature could not be corrected with software calibration - don&#x27;t think so anyway.<br>
+No adjustments and much simpler hardware in the N2PK VNA are BIG pluses!<br>
+73, Paul<br>
+<br>
+Hi, maybe you should have asked why not use the AD998? In March 2007 German Magazine FUNKAMATEUR started publishing articles about<br>
+a VNA that uses this chip and later they started selling it as a kit. This VNA uses quadrature sampling and to the best of my knowledge this was the first time that this technique was mentioned in amateur literature.<br>
+You can find the description at: <a href="http://www.box73.de/catalog/pdf/BX-110.pdf?osCsid=1lej14faigbr44qt2acei3t444" target="_blank" rel="noopener">http://www.box73.de/catalog/pdf/BX-110.pdf?osCsid=1lej14faigbr44qt2acei3t444</a> In<br>
+<a href="http://www.box73.de/catalog/pdf/BX-100TD.pdf?osCsid=1lej14faigbr44qt2acei3t444" target="_blank" rel="noopener">http://www.box73.de/catalog/pdf/BX-100TD.pdf?osCsid=1lej14faigbr44qt2acei3t444</a> accuracy is stated against a R&amp;S VNA. Maybe I miss some thing but to my understanding this VNA works along the same principle. 73,<br>
+Carlo HB9AQH</div>
+                    <div class="thread-nav"><a href="5894.html">&larr; Previous: Re: a rookie question</a><a href="5896.html">Next: Re: a rookie question &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5886.html">
+                    <div class="message-subject">a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">ashhar_farhan</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5887.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 16, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5894.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">hb9aqh</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5895.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5896.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5897.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Miroslav Ivan</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5898.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5899.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Ralf Schueler</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5900.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 18, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5901.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">hb9aqh</span> - Aug 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5903.html">
+                    <div class="message-subject">Re: a rookie question</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 20, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

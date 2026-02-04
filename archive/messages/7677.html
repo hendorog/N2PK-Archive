@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: How to measure DUT (mixer + oscillator)? - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2013/index.html">2013</a> <span>/</span> <a href="../2013/01/index.html">January</a> <span>/</span> Message #7677
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: How to measure DUT (mixer + oscillator)?</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 29, 2013 at 07:32</div>
+                            <div><strong>Message:</strong> #7677</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Victor,<br>
+Glad to see that you like your VNA!<br>
+It&#x27;s been some time since I thought about testing mixers but pretty your drawing won&#x27;t work, at least not with gain/phase, since F1 is not synchronous with F0.<br>
+Your drawing &#x27;might work gain only (mixer insertion loss) using the myVNA vector voltmeter mode but I&#x27;m not sure - you could try it and see.<br>
+For gain and phase the only thing I ever imagined that might work is two cascaded identical mixers where F1 is used for both mixers. That means the mixer chain produces its output synchronously at F0 with an F0 input along with the detector LO input at F0. You&#x27;d calibrate with the cascaded mixers and then get gain and phase for both mixers and divide loss in dB and phase in degrees by two to account for two identical mixers. You&#x27;d have to be careful of filtering to ensure that you get the IL you&#x27;re looking for.<br>
+73, Paul</div>
+                    <div class="thread-nav"><a href="7676.html">&larr; Previous: How to measure DUT (mixer + oscillator)?</a><a href="7678.html">Next: Re: How to measure DUT (mixer + oscillator)? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7676.html">
+                    <div class="message-subject">How to measure DUT (mixer + oscillator)?</div>
+                    <div class="message-meta">
+                        <span class="author">ut4uct</span> - Jan 29, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7677.html">
+                    <div class="message-subject">Re: How to measure DUT (mixer + oscillator)?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 29, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7678.html">
+                    <div class="message-subject">Re: How to measure DUT (mixer + oscillator)?</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jan 29, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7679.html">
+                    <div class="message-subject">Re: How to measure DUT (mixer + oscillator)?</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 29, 2013
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7680.html">
+                    <div class="message-subject">Re: How to measure DUT (mixer + oscillator)?</div>
+                    <div class="message-meta">
+                        <span class="author">ut4uct</span> - Jan 29, 2013
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF I-V Impedance Measurements Using A Single VNA Detector - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/08/index.html">August</a> <span>/</span> Message #3887
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>RF I-V Impedance Measurements Using A Single VNA Detector</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> August 12, 2008 at 03:02</div>
+                            <div><strong>Message:</strong> #3887</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+Back in late April, I posted message #3422 titled &quot;RF I-V Impedance Measurements on a Dual Detector VNA.&quot;<br>
+In that post, I noted that the normal 0.03 dB measured RF DDS power-on drift was decreased by better than one order of magnitude to 0.002 dB using ratio measurements from two detectors as in RF I-V.<br>
+Recently, I have been experimenting with a single detector version of RF I-V. The single detector version uses a high isolation solid-state switch to direct each of the original BN61-2402 I and V sensors outputs to the single detector while also providing a 50 ohm termination to the unused sensor. A solid-state switch is essentially in this application as mechanical relays would likely wear-out very quickly due to the switches occurring continuously many times per second.<br>
+I was interested in a single detector version for two reasons. The first was that RF I-V could potentially be used for improved measurement accuracy and stability in my single detector standalone VNA ala Lawrence, VE7IT&#x27;s implementation. The second reason was I suspected that a single detector version would be even more stable than a dual detector version since it doesn&#x27;t rely on detector tracking with temperature changes.<br>
+For the high isolation solid-state switch, I used three switches, each of which are the Peregrine PE4220:<br>
+<br>
+These three switches are controlled using the &quot;Test Set Sw&quot; bit per my<br>
+&quot;FastDetVer1a.pdf&quot;. For one of the &quot;Test Set Sw&quot; bit states, the V-sensor output is connected to the Detector RF Input while the I-sensor output is terminated in 50 ohms. For the other &quot;Test Set Sw&quot; bit state, the I-sensor output is connected to the Detector RF Input while the V-sensor output is terminated in 50 ohms. The isolation exceeds 100 dB over most of the 0.05-60 MHz range and is needed to avoid sensor cross-contamination.<br>
+Since the 50 ohm terminations internal to the switch are likely to be slightly different from that provided by the VNA detector RF Input, I also did a simple MathCAD analysis to assess the accuracy hit of the termination differences using the BN61-2402 1T:12T I-V sensors described in my earlier post. That analysis showed that accuracy hit was quite small.<br>
+So, I built the switch and measured another order of magnitude improvement, i.e. 0.0002 dB, in measured RF DDS power-on drift over the dual detector RF I-V configuration.<br>
+Then I did a rather ugly lash-up of my original I-V sensor assembly and the solid-state switch assembly to perform impedance measurements using a new version of my RFIVR program which has been modified for single detector RF I-V.<br>
+Using this set-up, I have made some believable Q measurements for both isolated inductors and capacitors, as well as confirming RF I-V and transmission measurements using series LC combinations at or near resonance.<br>
+More details on all of this can be supplied to anyone interested by sending me a direct, off-list, email.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="3886.html">&larr; Previous: Re: troubleshooting USB and VNA (success at last)</a><a href="3888.html">Next: Announcement: myVNA v0-29 now available &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3887.html">
+                    <div class="message-subject">RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 12, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3892.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Berger</span> - Aug 15, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3895.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4042.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Oct 03, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4384.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">de_0508</span> - Dec 28, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4385.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4386.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">de_0508</span> - Dec 29, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4396.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4397.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">de_0508</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4398.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4399.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4400.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">de_0508</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4401.html">
+                    <div class="message-subject">Re: RF I-V Impedance Measurements Using A Single VNA Detector</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 30, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

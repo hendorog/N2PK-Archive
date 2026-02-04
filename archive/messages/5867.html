@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: testing rf circuit under power - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/08/index.html">August</a> <span>/</span> Message #5867
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: testing rf circuit under power</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> August 14, 2010 at 19:29</div>
+                            <div><strong>Message:</strong> #5867</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Glen,<br>
+First off, be VERY careful when connecting your VNA to any sort of high power circuits that might feed either high voltage transients during power on or off that could damage the sensitive VNA circuitry.<br>
+I suspect that your neighbor&#x27;s equipment is similar to the old-timey OIB - operational impedance bridge.<br>
+Part of the problem here is that OIB&#x27;s were designed for much higher power levels( to address amplifier non-linearities) than your N2PK VNA<br>
+is capable of.<br>
+I personally haven&#x27;t given much thought to doing anything similar with the VNA but it&#x27;s probably possible.<br>
+There are two circuits that you would likely need. One is an power amplifier (call it PA1) that gains<br>
+up and also buffers the VNA&#x27;s RF DDS output which<br>
+is only about +4 dBm.<br>
+Due to the non-linearities probably present in the GS-35B amplifier input impedance, PA1 should probably drive the GS-35B to at least 10% or its normal output just to get somewhere in the right ballpark.<br>
+Next you would need a high power bridge between the PA1 and the GS-35B amp input. It needs to be capable of<br>
+working properly with the PA1 output and yet provide<br>
+sufficient attenuation for the VNA&#x27;s detector input.<br>
+Assuming you had those two circuits, then you&#x27;d probably need to be able to do OSL calibration at the input to your GS-35B amplifier without damaging PA1.<br>
+Another option for a &#x27;bridge&#x27; would be to separate the V and I sensors of a Tandem type coupler and use the measured |V/I| ratio. That should be pretty close to unity when there is a 50 ohms load at the coupler output. As long as the coupler is close to the GS-35B input, then the phase of the measured V/I should be pretty close to zero degrees with a 50 ohm load on the coupler output.<br>
+The object of using the Tandem type coupler is to avoid having to do OSL calibration which might damage PA1.<br>
+Connecting the coupler output to your GS-35B input and driving it sufficiently with the GS-35B suitably adjusted provides a measured V/I magnitude and phase that can be then scaled by multiplying the magnitude of the V/I ratio by 50 ohms.<br>
+Using a pair of V and I sensors on a one lung SB-220 at 50 watts<br>
+out, here is what I got for the single 3-500Z input impedance:<br>
+Freq  |Ohms|  Deg<br>
+----  ------  ---<br>
+3.5    109    +50<br>
+7.0    166      0<br>
+14.0   168    -20<br>
+ I suspect the lowered |Z| and phase shift at 3.5 MHz was due to<br>
+the filament choke.<br>
+I was able to use this type of data to modify the SB-220 input matching networks for one tube operation and acceptable input SWR.<br>
+Anyway, the bottom line is that specialized test setups like this can be done but not of general use to most users.<br>
+73, Paul</div>
+                    <div class="thread-nav"><a href="5866.html">&larr; Previous: testing rf circuit under power</a><a href="5868.html">Next: Re: testing rf circuit under power &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5866.html">
+                    <div class="message-subject">testing rf circuit under power</div>
+                    <div class="message-meta">
+                        <span class="author">K4KV</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5867.html">
+                    <div class="message-subject">Re: testing rf circuit under power</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5868.html">
+                    <div class="message-subject">Re: testing rf circuit under power</div>
+                    <div class="message-meta">
+                        <span class="author">Don Hackler</span> - Aug 14, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5902.html">
+                    <div class="message-subject">Re: testing rf circuit under power</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Aug 19, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termination of Crystal Filters - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/04/index.html">April</a> <span>/</span> Message #473
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Termination of Crystal Filters</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> w0lwa</div>
+                            <div><strong>Date:</strong> April 26, 2005 at 13:18</div>
+                            <div><strong>Message:</strong> #473</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi<br>
+I pass on some advice given to me by Harold.<br>
+How can the termination resistance of an unknown crystal filter be determined with the VNA?<br>
+Actually this will work for any two port network if you know about what is supposed to happen for certain frequencies.<br>
+Use the VNA in &quot;through&quot; mode.<br>
+<br>
+Guess the termination resistances at each port and wire things up:<br>
+VNA RFO -&gt; input resistor -&gt; filter -&gt; output resistor -&gt; VNA DET.<br>
+Run a scan over the passband of the filter.<br>
+Look at the passband ripple of the filter.<br>
+ Do not worry that attenuation is large.<br>
+It is the ripple that counts here.<br>
+ Keep changing the resistors until the ripple is minimized.<br>
+<br>
+The final &quot;minimum ripple&quot; resistances are the termination impedances of the filter.<br>
+The filter can now be checked by winding at appropriate toroidal transformer matching the VNA impedance to the filter impedance.<br>
+Harold says that a few pf of shunt capacitance across the termination can improve the ripple in the final product.<br>
+I haven&#x27;t got to that point yet.<br>
+He says he usually can get the ripple down to 1/2db or so with resistors alone.<br>
+I only managed 2db.<br>
+I thought my filter had terminations of about 1.5k.<br>
+Turned out to be 600ohms.<br>
+<br>
+I&#x27;ll do further testing after I&#x27;ve got termination transformers wound.<br>
+Thanks Harold.<br>
+regards tom .</div>
+                    <div class="thread-nav"><a href="472.html">&larr; Previous: Re: USB Interface pin usage</a><a href="474.html">Next: Re: Usb Pin Usage (2) &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

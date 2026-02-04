@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: found something - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/01/index.html">January</a> <span>/</span> Message #5484
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: found something</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> david529007</div>
+                            <div><strong>Date:</strong> January 08, 2010 at 02:13</div>
+                            <div><strong>Message:</strong> #5484</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Paul<br>
+Many thanks<br>
+As Paul pointed out - garbage in garbage out. If you scan your own load should it give 50+j0? Well, what do you want it to show? It is nice to see a straight line but totally misleading - the one thing your load is not is 50+j0, so any VNA worth its salt ought to show you what your load actually is.<br>
+myVNA also includes a network simulation package. I have updated the file with an extra section to show the results but you can try it yourself.<br>
+Let everything warm up then do a reflection mode calibration and a scan. If you set Cld and Lld to zero you will get a nice straight line - showing you a lie. Now set the values to 0.23pF and 0.15nH. The line will curve. You do not need to rescan or recalibrate. This you can see in the uploaded file.<br>
+Now set up a network simulation of 50 ohms in series with 0.15nH (note that the value is entered as uH) in parallel with 0.23pF and put a zero ohm short at the end. Display the simulation results. This is the last plot in the file - it should overlay the scanned data.<br>
+So what is the VNA showing now? Well, my 50 ohm load is not 50 ohms. DO I want it to show a nice straight line when I scan it? No. I want it to show me what my load actually is.<br>
+Now the tricky part - what are the residual values for my load? I have no clue. I&#x27;m using the approximate values for it. I have taken my loads into work and scanned them against an Aglent cal standard but not yet processed them to correct for the reference plane.<br>
+Dave<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, Paul Kiciak <br>
+<br>
+ wrote: &gt; &gt; Hi Dave, &gt;<br>
+<div class="quote"><br>
+&gt; I repeated the T1-6T bridge test at ADC speed = 5 and got &gt; Rs=50 +/- 0.001 and Xs=0 +0.001/-0.008 ohms with Rld=50, &gt; Lld=0, and Cld=0 using v0.49 myVNA. I used ADC speed=5 to &gt; expedite the test. (plus HS @ Fund. with 8 phase samples.) &gt;<br>
+&gt; Still haven&#x27;t saved any cal files. Might have re-started &gt; myVNA but not sure about that. So guess I don&#x27;t understand &gt; the first result with negative sloping Xs and why that was &gt; different from my latest essentially flat Xs result. &gt;<br>
+&gt; I also repeated this T1-6T bridge test using V0.50 myVNA &gt; still at ADC speed = 5 to expedite the test. Got &gt; Rs=50 +0.0004/-0.0018 ohms and Xs=0 +0.004/-0.0015 ohms, &gt; so that looks good too. &gt;<br>
+&gt; --<br>
+&gt; 73,<br>
+&gt; Paul, N2PK &gt;<br>
+&gt; See the N2PK VNA at: &gt; <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a> &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5483.html">&larr; Previous: Re: found something</a><a href="5485.html">Next: Cal Standard Strays (was: found something) &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5440.html">
+                    <div class="message-subject">found something</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jan 04, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5442.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5444.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5448.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5449.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 05, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5472.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5473.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Glen</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5474.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5475.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5476.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5477.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5478.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5479.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5480.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5481.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5482.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5483.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 07, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5484.html">
+                    <div class="message-subject">Re: found something</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Jan 08, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5485.html">
+                    <div class="message-subject">Cal Standard Strays (was: found something)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 08, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

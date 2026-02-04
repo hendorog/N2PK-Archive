@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Power Supply G4AXX version - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/12/index.html">December</a> <span>/</span> Message #1226
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Power Supply G4AXX version</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Mark Marsden</div>
+                            <div><strong>Date:</strong> December 19, 2005 at 05:53</div>
+                            <div><strong>Message:</strong> #1226</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Mark<br>
+You have good eyesight! Yes the LO splitter I used is a Mini Circuits<br>
+TSC-2-1.<br>
+Below is a copy of measuremets I made to test the harmonic distortion<br>
+of two splitters down to 55kHz, the TSC-2-1 and the PSC-2-1.<br>
+73, Mark G4AXX<br>
+ Hi<br>
+ I made up two 9-pole filters to get the 2nd harmonic of a signal<br>
+generator (R&amp;S CMT) down below the noise floor of a R&amp;S FSIQ spectrum<br>
+analyser.<br>
+I made measurements at 55kHz to suit the stopband<br>
+attenuation performance of the filters, at 30kHz the harmonic from the<br>
+generator is not adequately filtered.<br>
+The filter was built using switch-mode power supply inductors and<br>
+leaded ceramic caps.<br>
+<br>
+The test setup was as follows: CMT (55kHz, +9dBm) -&gt; Filter 1 -&gt; 6dB attenuator -&gt; Filter 2 -&gt;<br>
+(Splitter) -&gt; FSIQ<br>
+The level out of Filter 2 was 0dBm indicating a 1 dB loss in each of<br>
+the filters. No 2nd harmonic was visible above the -86dBm noise floor<br>
+of the spectrum analyser at 110kHz<br>
+Each splitter was measured, on both ports, with the unmeasured port<br>
+terminated in 50 Ohm. Both splitters introduced a measurable 2nd harmonic, the results are:<br>
+PSC-2-1, Port 1 fundamental -3.96dBm, 2nd harmonic -65.7 dBm<br>
+Port 2 fundamental -3.96dBm, 2nd harmonic -66.5 dBm<br>
+<br>
+TSC-2-1,<br>
+Port 1 fundamental -3.96dBm, 2nd harmonic -72.8 dBm Port 2 fundamental -3.96dBm, 2nd harmonic -71.2 dBm<br>
+ So they both seem to work better than the -55dB VNA spec in the 50- 60kHz range.<br>
+73 Mark G4AXX<br>
+ --- In N2PK-VNA@yahoogroups.com, &quot;Mark Mansfield&quot; <br>
+wrote:<br>
+<div class="quote"><br>
+&gt; &gt; &gt;Hi Bob, &gt; &gt; &gt; &gt;You need to look at Mark&#x27;s website<br>
+&gt; &gt; &gt; &gt;<a href="http://www.granta.digital-crocus.com/VNA.php3." target="_blank" rel="noopener">http://www.granta.digital-crocus.com/VNA.php3.</a> &gt;<br>
+&gt; I took a look at Mark&#x27;s website and boy did he do a good job of<br>
+</div><br>
+ laying out<br>
+<div class="quote"><br>
+&gt; his VNA nicely! My hat&#x27;s off to you Mark as it looks great. &gt;<br>
+&gt; I have a question for you Mark about it since it&#x27;s a dual detector<br>
+</div><br>
+ layout<br>
+<div class="quote"><br>
+&gt; (and I&#x27;m adding a second detector to mine), did you use a Mini<br>
+</div><br>
+ Circuits<br>
+<div class="quote"><br>
+&gt; MSC-2-1 or TSC-2-1 for the LO splitter to feed the two detectors?<br>
+</div><br>
+ Looking at<br>
+<div class="quote"><br>
+&gt; the pictures, that&#x27;s what it looks like you might have used best I<br>
+</div><br>
+ can tell<br>
+<div class="quote"><br>
+&gt; from the pictures and possibly located it physically just to the<br>
+</div><br>
+ right of<br>
+<div class="quote"><br>
+&gt; the output side of the Anti-Alias Filter area of L182 on the main<br>
+</div><br>
+ board.<br>
+<div class="quote"><br>
+&gt; Looks likes there&#x27;s room on the board in that area for one of these<br>
+</div><br>
+ smaller<br>
+<div class="quote"><br>
+&gt; splitters. If you could confirm this, that would be great, or if you<br>
+</div><br>
+ used a<br>
+<div class="quote"><br>
+&gt; different splitter, I&#x27;m very curious what you might have used. I&#x27;m<br>
+</div><br>
+ about to<br>
+<div class="quote"><br>
+&gt; put in a order for Mini Circuits and I&#x27;m going to order some kind of &gt; splitter for sure and would like to use something like you have<br>
+</div><br>
+ going there<br>
+<div class="quote"><br>
+&gt; in your design.<br>
+&gt;<br>
+&gt; Is there anything special to watch out for if I lay out my unit<br>
+</div><br>
+ similar to<br>
+<div class="quote"><br>
+&gt; what you have done with yours? Is there anything you would have done &gt; differently or possibly added any shielding someplace where it might<br>
+</div><br>
+ be<br>
+<div class="quote"><br>
+&gt; needed or improve performance? &gt;<br>
+&gt; I&#x27;m going with a straight linear regulated power supply for my VNA,<br>
+</div><br>
+ just to<br>
+<div class="quote"><br>
+&gt; stay away from any switching frequencies from a power supply. I plan<br>
+</div><br>
+ on a<br>
+<div class="quote"><br>
+&gt; heatsink on the back of my unit to mount the regulators and keep as<br>
+</div><br>
+ much of<br>
+<div class="quote"><br>
+&gt; the heat out of the box itself as possible. &gt;<br>
+&gt; Again, great job on the VNA build, very professional looking and it<br>
+</div><br>
+ really<br>
+<div class="quote"><br>
+&gt; caught my eye. &gt;<br>
+&gt; This is not to say a lot of the other guy&#x27;s VNA&#x27;s are not very<br>
+</div><br>
+ professional<br>
+<div class="quote"><br>
+&gt; looking as well :-) &gt;<br>
+&gt; Happy Holidays to all! &gt; Mark &gt; kc0ohj &gt; Parker CO USA &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="1225.html">&larr; Previous: Re: Power Supply G4AXX version</a><a href="1227.html">Next: Re: Power Supply G4AXX version &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1213.html">
+                    <div class="message-subject">Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Stasiak</span> - Dec 16, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1216.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Dec 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1218.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Henderson</span> - Dec 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1219.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Dec 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1220.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Pete G0TLE</span> - Dec 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1221.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Mansfield</span> - Dec 17, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1222.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Bob Henderson</span> - Dec 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1225.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Richard Stasiak</span> - Dec 18, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1226.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Dec 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1227.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1228.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Mansfield</span> - Dec 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1229.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Dec 19, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1230.html">
+                    <div class="message-subject">Re: Power Supply G4AXX version</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Dec 19, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

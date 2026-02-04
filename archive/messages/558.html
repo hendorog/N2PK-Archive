@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Measurements of Filters &amp; LNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2005/index.html">2005</a> <span>/</span> <a href="../2005/06/index.html">June</a> <span>/</span> Message #558
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Measurements of Filters &amp; LNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Harold E. Johnson</div>
+                            <div><strong>Date:</strong> June 06, 2005 at 03:56</div>
+                            <div><strong>Message:</strong> #558</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I have been using my VNA to measure<br>
+the the filters and LNA in a remote HF Field Day filter box, see <a href="http://www.granta.digital-crocus.com/SRRFB.php3" target="_blank" rel="noopener">http://www.granta.digital-crocus.com/SRRFB.php3</a><br>
+<br>
+ The filters measure OK but when I<br>
+<br>
+switch in the LNA, (gain is 13dB), the VNA response drops into the noise.<br>
+<br>
+The detector is not overloading, checked by inserting switchable<br>
+<br>
+attenuators, before and after, the LNA.  Also the LNA is not<br>
+<br>
+oscillating, checked with a spectrum analyser. <br>
+ The LNA is working fine, it<br>
+<br>
+checks out perfectly with a spectrum analyser and tracking generator<br>
+<br>
+(Advantest R3361A), and on the air. But the VNA can&#x27;t measure it. I<br>
+<br>
+tested it with Exeter and VNA4Win with the same results. What&#x27;s wrong, am I<br>
+<br>
+missing something? How do you chaps measure gain and group delay of<br>
+<br>
+amplifiers?<br>
+ Best 73, Mark G4AXX <br>
+  <br>
+ REALLY great website Mark. I used to do some contesting, and<br>
+<br>
+recognize an enthusiast whenI see one! WRT your experiences with the VNA, I<br>
+<br>
+would hazard the guess that you DO have either an oscillation in your LNA or<br>
+<br>
+are overdriving it. I use an low noise amplifier with regularity with the VNA<br>
+<br>
+to measure skirt selectivity of a filter to well below the normal noise floor<br>
+<br>
+of the VNA. In my case, a 2 dB NF 32 dB gain MMIC amplifier, and I just make<br>
+<br>
+an initial run on the filter without the amplifier, then add the amp post<br>
+<br>
+filter and make sure the I measure from somewhere below the -32 dBm response<br>
+<br>
+of the filter to keep from overloading the VNA detector. That 3.758 MHz filter<br>
+<br>
+on Paul&#x27;s website is mine and I can measure the -135 dB blowby of the filter<br>
+<br>
+in that manner. (THAT&#x27;S a LOT of dynamic range!)<br>
+  <br>
+ I can&#x27;t quite make out the transistors in your LNA, but they<br>
+<br>
+look a lot like MRF 581&#x27;s and if so, they have a lot of gain well above a GHz.<br>
+<br>
+Can&#x27;t imagine the VNA detector having a response up there, but with a<br>
+<br>
+parasitic, all bets are off. How high in frequency did you go with your<br>
+<br>
+Spectrum Analyzer?<br>
+  <br>
+ The source output is something above +4 dBm, I&#x27;d suggest a 20<br>
+<br>
+dB attenuator at the source output, then calibrate with that in place, then<br>
+<br>
+add the LNA and make your DUT run. If it&#x27;s still acting up, you DO have a<br>
+<br>
+unique problem.<br>
+  <br>
+ Regards<br>
+ W4ZCB</div>
+                    <div class="thread-nav"><a href="557.html">&larr; Previous: Measurements of Filters &amp; LNA</a><a href="559.html">Next: Re: Measurements of Filters &amp; LNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="557.html">
+                    <div class="message-subject">Measurements of Filters &amp; LNA</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Jun 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="558.html">
+                    <div class="message-subject">Re: Measurements of Filters &amp; LNA</div>
+                    <div class="message-meta">
+                        <span class="author">Harold E. Johnson</span> - Jun 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="559.html">
+                    <div class="message-subject">Re: Measurements of Filters &amp; LNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 06, 2005
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="560.html">
+                    <div class="message-subject">Re: Measurements of Filters &amp; LNA</div>
+                    <div class="message-meta">
+                        <span class="author">Mark Marsden</span> - Jun 06, 2005
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

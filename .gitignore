@@ -1,0 +1,14 @@
+# Large source files
+messages-8-20-2004-thru-10-22-2019.txt
+N2PK messages.zip
+
+# Claude Code config
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db

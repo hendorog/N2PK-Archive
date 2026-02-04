@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Crystal Filters Question - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/05/index.html">May</a> <span>/</span> Message #3532
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Crystal Filters Question</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Thomas L. McLean</div>
+                            <div><strong>Date:</strong> May 28, 2008 at 10:07</div>
+                            <div><strong>Message:</strong> #3532</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Wes:   I am local, that is, in Scappoose.   I am interested in connecting with some of the<br>
+Portland area &quot;FRO Experimenters&quot;.  Any Ideas?   I have very much enjoyed your and Rick Campbell&#x27;s<br>
+writing and design work.  You have brought many hours of enjoyment as this<br>
+old Mich. Tech. Grad stretch his head around things that were a stretch in<br>
+my college days.   Thanks to both of you and please keep it<br>
+up.   Tom McLean aa7gq<br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+Wes Hayward<br>
+<br>
+ To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Friday, May 23, 2008 3:58 PM<br>
+ Subject: [N2PK-VNA] Re: Crystal Filters<br>
+<br>
+Question<br>
+<br>
+ Hi Tom, Paul, and group,In virtually all of the crystal filters<br>
+<br>
+that I&#x27;ve built, I have built the filters from a group of like crystals.<br>
+<br>
+That is, the crystals were from a single batch from one manufacturer. In a<br>
+<br>
+few cases, there were several manufacturing lots, but those crystals were<br>
+<br>
+from a high quality house with tight process control. So for our purposes<br>
+<br>
+they may as well be a single lot.When I have gone through a lot of<br>
+<br>
+100 microprocessor crystals with measurements of motional inductance using<br>
+<br>
+the oscillator based methods of G3UUR, I have obtained a maximum spread in<br>
+<br>
+Lm of the order of 5 to 10 %. Similar results have been obtained with<br>
+<br>
+groups from quality manufacturers. I have never tried to select a tighter<br>
+<br>
+spread of Lm values. The filter synthesis approach I&#x27;ve used is<br>
+<br>
+essentially that from Zverev. I start with an average value for Lm. This<br>
+<br>
+is usually the result of a sampling of a few crystals from a batch. So<br>
+<br>
+long as the spread is not excessive, I have not gone further. I then use<br>
+<br>
+Lm to calculate Cm. From the normalized k values and the filter<br>
+<br>
+bandwidth, you can then obtain the coupling capacitors. Similarly, the<br>
+<br>
+normalized end section q values provide the desired end terminations.<br>
+<br>
+Higher end terminations can be accommodated by adding shunt capacitors at<br>
+<br>
+the ends, which produce an impedance transformation.When I get a<br>
+<br>
+batch of crystals, I measure the frequency of each rock in an oscillator.<br>
+<br>
+Actually, it is done twice in a G3UUResk scheme. The data goes into a<br>
+<br>
+spread sheet. A sort according to oscillation frequency is then done. A<br>
+<br>
+group that is tightly bunched is then picked to actually build a filter.<br>
+<br>
+So long as the bunching is within 10% of the eventual filter bandwidth, it<br>
+<br>
+all seems to work. So if building a SSB filter with a BW of 2200 Hz, the<br>
+<br>
+filter seems to work fine with crystals matched within 220 Hz. More often<br>
+<br>
+than not, I end up with a much tighter group, which is pretty easy to find<br>
+<br>
+if you start with a group of 100 crystals.Having assembled a basic<br>
+<br>
+circuit, the final part of the design is to tune the filter. That means<br>
+<br>
+that each mesh in the design must be resonant at the same frequency. The<br>
+<br>
+resonant frequency of each mesh is calculated on the basis of the crystal<br>
+<br>
+measurements (Lm) as well as the coupling and end matching capacitors. C0<br>
+<br>
+is included, of course. If a value of Lm happens to be on the high side<br>
+<br>
+with respect to the average Lm value, the corresponding Cm will be low.<br>
+<br>
+This does not matter a lot. What is important is that all meshes end<br>
+<br>
+up at the same frequency.You can get the meshes to the same frequency<br>
+<br>
+by inserting series capacitance with a crystal or by picking a crystal<br>
+<br>
+from your collection that has a suitable offset. Mostly I&#x27;ve used series<br>
+<br>
+capacitors.I used a computer program for all of these chores. In<br>
+<br>
+that program, I take the crystal parallel C into account by using a<br>
+<br>
+reactance slope scheme. Essentially, the parallel C makes the resonator<br>
+<br>
+act as if it had a higher motional C than the actual Lm. The effective Lm<br>
+<br>
+is evaluated not at the crystal resonant frequency, but a filter<br>
+<br>
+bandwidth higher. Generally, you can ignore C0 when making CW filters,<br>
+<br>
+but it becomes more important with wider bandwidths. But all of this is in<br>
+<br>
+the literature.I just recently got a VNA up and running. As you might<br>
+<br>
+expect, one of the first things I evaluated was a crystal filter. The<br>
+<br>
+first one was a SSB filter at 10.7 MHz. It was a commercial filter from<br>
+<br>
+the junk box. It worked fine, although it took some tweaking of the<br>
+<br>
+matching networks at the ends. Even when using wideband transformers,<br>
+<br>
+it was useful to put a trimmer capacitor across the windings on the<br>
+<br>
+filter. This first filter had something pushing a dB of ripple, but it was<br>
+<br>
+completely suitable for building a receiver or transceiver. I have no idea<br>
+<br>
+what the filter was designed to do, so I could not do any sort of a<br>
+<br>
+comparison of design against measurement. The filter had 8<br>
+<br>
+crystals.Next I built a Butterworth SSB BW filter. The first one was a<br>
+<br>
+6 crystal job at 10 MHz, as I recall. It was designed using the data<br>
+<br>
+that was in the spread sheet, with the data having been obtained at an<br>
+<br>
+earlier time. The filter was designed for a BW of 2400 Hz and the final<br>
+<br>
+result was right on. The shape appeared to be free of ripple when looking<br>
+<br>
+at a measurement plot over an 80 dB range. It had the expected Butterworth<br>
+<br>
+shape. The bandwidth was within 50 Hz of the design value, again as I<br>
+<br>
+recall.There is one minor transgression in the process that I should<br>
+<br>
+mention. After obtaining a design on paper, I grabbed capacitors from<br>
+<br>
+the junk box that were close to the desired values. In a couple of cases I<br>
+<br>
+had to parallel two caps to get the desired value, and even then the<br>
+<br>
+capacitors were off. I put the values actually to be used into the<br>
+<br>
+simulator and that produced a final plot that was used in the crucial<br>
+<br>
+measured versus simulation experiment. The filter with the &quot;practical&quot;<br>
+<br>
+components had a couple of ripples in it, with the same things observed in<br>
+<br>
+both simulation and measurement. The simulations are usually done with a<br>
+<br>
+program I wrote in a Pascal variation, but I get exactly the same results<br>
+<br>
+with SPICE or with a microwave simulator. The crystal model is the usual<br>
+<br>
+four element circuit. The ESR was the result of crystal Q measurements.<br>
+<br>
+Most of the loss in the measured filter resulted from the lousy Q of the<br>
+<br>
+-43 type ferrite transformers used at the ends. Having obtained<br>
+<br>
+good results with a Butterworth filter, I then built a N=8 Chebyshev. The<br>
+<br>
+results were very similar. While there was greater ripple in the filter<br>
+<br>
+that was built than in the simulated circuits, the ripples were low and<br>
+<br>
+should not be an issue with SSB rigs.CW filters are generally much<br>
+<br>
+easier to build. But this is all in the literature.There are a<br>
+<br>
+couple of subtle things that may not be in the literature that are worthy<br>
+<br>
+of mention. First, it may be important to shield the ferrite transformers<br>
+<br>
+used at the ends, even when wound on high loss toroid cores such as the<br>
+<br>
+ubiquitous FT-37-43. Each transformer looks like a single turn inductor<br>
+<br>
+with regard to the field that is presented to the outside world, away from<br>
+<br>
+the core rather than within it. This has no impact on the basic shape, but<br>
+<br>
+can compromise the stopband attenuation. Those of us using the N2PK VNA<br>
+<br>
+can see the sins that are 60 to 80 dB down, and if the new methods that<br>
+<br>
+Paul has been experimenting with are employed, we can see even further<br>
+<br>
+down. Other methods also show these sins. The same arguments apply if you<br>
+<br>
+use classic impedance matching networks such as an L or pi.A<br>
+<br>
+second detail that might be worth mentioning is that the transitional<br>
+<br>
+filters that are used for CW filters that sound especially good are<br>
+<br>
+surprisingly tolerant of component variation. I like a Gaussian-to- 6<br>
+<br>
+dB shape. Another friend prefers the equal phase ripple shapes. But they<br>
+<br>
+are easier to build than we might guess. Now, with regard to this<br>
+<br>
+Hayward guy... We know he is an old koot who enjoys filters. But the word<br>
+<br>
+is that he does indeed answer letters or emails. You might try dropping<br>
+<br>
+him a line if you have a question about what he has done. Write directly<br>
+<br>
+to him rather than just assuming that he might catch something in a Yahoo<br>
+<br>
+Group. He does not always keep up on the groups, but that allows him to<br>
+<br>
+answer his email and to do an occasional experiment. Hope this<br>
+<br>
+helps.73, w7zoi--- In N2PK-VNA@yahoogroup s.com,<br>
+<br>
+&quot;w0lwa&quot;  wrote:&gt;&gt; &gt; First,<br>
+<br>
+thanks to Paul for Xtal2. For measuring crystal parameters,&gt; it changes<br>
+<br>
+a very very lengthy tedious job into merely&gt; a lengthy tedious<br>
+<br>
+job.&gt; -- Thanks --&gt; &gt; Now my question. I&#x27;ve been<br>
+<br>
+simulating filters using the model&gt; for crystals. These filters are<br>
+<br>
+capacitively coupled lower sideband&gt; filters. I selected crystals by<br>
+<br>
+matching Fs.&gt; &gt; Is it better to match Lm? Then put capacitors in<br>
+<br>
+series&gt; with crystals to match X_C? Since the Lm have<br>
+<br>
+variations,&gt; is it best to tune all crystals to the same series<br>
+<br>
+resonance?&gt; &gt; Hayward is less than clear on how he<br>
+<br>
+matches.&gt; &gt; So far my models give reasonable filters but they<br>
+<br>
+are different from&gt; the approximation I choose.&gt; &gt; I was<br>
+<br>
+about to build simulations and decided that asking would&gt; be quicker.<br>
+<br>
+Dishal&#x27;s article on &quot;Sideband Crystal Ladder Filters&quot;&gt; leads me to<br>
+<br>
+believe it might be better to match Lm. He says,&gt; &quot;All crystals have<br>
+<br>
+the same motional reactance X_x.&quot; p. 1215&gt; &gt; Incidentallly, I<br>
+<br>
+wrote an exact symbolic model in Maple then&gt; substituted values. (This<br>
+<br>
+requires 40 digits of accuracy to&gt; avoid round-off noise.) This<br>
+<br>
+compares very favorably with&gt; with Amateur Radio Designer. Mostly I use<br>
+<br>
+ARD since it&gt; is quicker. However, there appear to be&gt;<br>
+<br>
+approximation errors in the logarithm in ARD since it gives &gt; insertion<br>
+<br>
+losses a few db less. There is no round-off noise&gt; so ARD is<br>
+<br>
+sufficiently numerically accurate.&gt; &gt; &gt; thanks&gt;<br>
+<br>
+tom&gt; .&gt;</div>
+                    <div class="thread-nav"><a href="3531.html">&larr; Previous: Group Buy #2 started</a><a href="3533.html">Next: Group Buy #1 order cancelled, VNA kit available &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3479.html">
+                    <div class="message-subject">Crystal Filters Question</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - May 14, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3480.html">
+                    <div class="message-subject">Re: Crystal Filters Question</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - May 15, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3482.html">
+                    <div class="message-subject">Re: Crystal Filters Question</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - May 15, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3506.html">
+                    <div class="message-subject">Re: Crystal Filters Question</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Hayward</span> - May 23, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3530.html">
+                    <div class="message-subject">Re: Crystal Filters Question</div>
+                    <div class="message-meta">
+                        <span class="author">w0lwa</span> - May 27, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3532.html">
+                    <div class="message-subject">Re: Crystal Filters Question</div>
+                    <div class="message-meta">
+                        <span class="author">Thomas L. McLean</span> - May 28, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

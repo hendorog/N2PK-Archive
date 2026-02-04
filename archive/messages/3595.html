@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: New N2PK-VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/06/index.html">June</a> <span>/</span> Message #3595
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: New N2PK-VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> mikecol2</div>
+                            <div><strong>Date:</strong> June 16, 2008 at 11:59</div>
+                            <div><strong>Message:</strong> #3595</div>
+                        </div>
+                    </div>
+                    <div class="message-body"><div class="quote"><br>
+&gt; I have a couple of questions: &gt; - I am about to finalize soldering so: How to power-up this VNA ? I &gt; was thinking to use Exeter from W8WWV ...<br>
+</div><br>
+I thought, I must do any &gt; alignment, such as making a calibration file - but I actually don&#x27;t &gt; know , what to do exactly when powering up for the first time... &gt; Can someone assist me, please &gt;<br>
+<div class="quote"><br>
+&gt; - I heard something of a powersupply board from a ham from OM-land &gt; (Slovakia. Is is a PCB layout of N2PK&#x27;s original suggestion for the &gt; power supply ? At this moment I am using batteries as suggested by &gt; W8WWV, but would like a powersupply option as well.. &gt; Is there any website, where I can get more information, probably buy a &gt; kit or so ?!<br>
+</div><br>
+ Hi Ulli,<br>
+I am also new to the group and just finished my build.<br>
+I would do a final check on the orientation of the electrolytic caps and the ICs.<br>
+A final check of the soldering and attention to the transformer soldering (this is where I had a bad connection).<br>
+Ideally you would want to power up with current limited power sources.<br>
+I started with the DDS area and connected +5V limited to around 250mA.<br>
+I would verify that you can change the freq of the two DDS chips.<br>
+I used Paul&#x27;s VFO SW but you can use Exeter too.<br>
+It would be best to verify the output levels using a spectrum analyzer, oscilloscope or other.<br>
+The LO should be around -3dBm and the RF should be +2dBm or so.<br>
+You can also verify voltages from the notes on Paul&#x27;s schematics.<br>
+You can then try the +12V with a current limited supply set to around 100mA or so.<br>
+I would check the +5V Det, -10V, and -5V power generation.<br>
+You can also verify the detector biasing voltages from the schematic notes.<br>
+I used Paul&#x27;s ADC SW to check the A/D converter operation.<br>
+If all appear fine, you can then use one of the SW tools to do a transmission calibration.<br>
+Most of the tools will prompt you through the steps.<br>
+After that you can do reflection measurements if you have a bridge built.<br>
+Contact Miro, OM3LZ to see if he has any more PS boards/ small Kits available.<br>
+The power supply notes / design is available in the files section.<br>
+Enjoy and hope all goes well for you, 73,<br>
+Mike Collins<br>
+ KF4BQ</div>
+                    <div class="thread-nav"><a href="3594.html">&larr; Previous: New N2PK-VNA</a><a href="3596.html">Next: Re: New N2PK-VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="3543.html">
+                    <div class="message-subject">New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">hecker_e</span> - Jun 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3544.html">
+                    <div class="message-subject">Re: New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3594.html">
+                    <div class="message-subject">New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">newvna</span> - Jun 16, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="3595.html">
+                    <div class="message-subject">Re: New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">mikecol2</span> - Jun 16, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3596.html">
+                    <div class="message-subject">Re: New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Geoff Moore</span> - Jun 16, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3597.html">
+                    <div class="message-subject">Re: New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 16, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3598.html">
+                    <div class="message-subject">New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">newvna</span> - Jun 17, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="3599.html">
+                    <div class="message-subject">Re: New N2PK-VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Wes Stewart</span> - Jun 17, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

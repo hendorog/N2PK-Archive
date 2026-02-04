@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New VNA software - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/03/index.html">March</a> <span>/</span> Message #2402
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>New VNA software</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Ivan Makarov</div>
+                            <div><strong>Date:</strong> March 03, 2007 at 22:24</div>
+                            <div><strong>Message:</strong> #2402</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Attachments :Hi All,<br>
+just heads up that I may soon be releasing a beta version of a new program for the N2PK VNA. It is a rather an unusual application that utilizes the v4.1 dual detector VNA as the Vector Voltmeter (VVM) . Two detectors serve as 2 independent channels which are able to measure the voltage/power, and the software produces the difference displaying the gain/loss between two and their phase difference.<br>
+The software does not require reconfiguring the VNA hardware. The frequency range stays same ( 0.05...50MHz) The parameters measured so far at 10MHz are:<br>
+- power measurement dynamic range:<br>
+<br>
+ @ 200Hz bandwidth :<br>
+105dB<br>
+<br>
+ @ 3.4kHz bandwidth:<br>
+ 80dB<br>
+-power measurement resolution:<br>
+<br>
+ 0.01dBm best case<br>
+<br>
+ 0.1dBm<br>
+ at the bottom of the dynamic range<br>
+- phase difference measurement dynamic range:<br>
+<br>
+ @ 200Hz bandwidth:<br>
+ 80dB<br>
+<br>
+ @ 3.4kHz bandwidth<br>
+ 60dB<br>
+- phase difference resolution:<br>
+<br>
+ 0.01 degree best case<br>
+<br>
+ 1.00 degree at the bottom of the dynamic range<br>
+Please refer to the attached screenshot where a test session was captured. A second VNA was used as the signal source, and one of its outputs was run through an attenuator. The screenshot shows a DOS session (to the left) running Paul&#x27;s VFO program, and the phase offset was set to 337.50 degrees, and the VVM program which was measuring both channels power and their vector difference. In &quot;ADC1-ADC2&quot; section you can see practically the perfect match of the phase difference to the VFO program. There was a 55dB difference in input signals.<br>
+The software will only work with the USB board (by Dave Roberts), since it heavily relies on the firmware routines to minimize delays. The program also has a sweep generator screen ( not shown ) which provides precise timing when sweeping ( all credits should go to Dave here ), and generates the strob signal.<br>
+Best regards, Ivan VE3iVM</div>
+                    <div class="thread-nav"><a href="2401.html">&larr; Previous: Re: PCB edge-mount SMA plugs</a><a href="2403.html">Next: Re: New VNA software &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2402.html">
+                    <div class="message-subject">New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 03, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2403.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">kc0ukk</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2404.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2405.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">kc0ukk</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2406.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2407.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2408.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2409.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 04, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2412.html">
+                    <div class="message-subject">Re: New VNA software</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 06, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNA power-up - DC offset problem - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/07/index.html">July</a> <span>/</span> Message #3704
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>VNA power-up - DC offset problem</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> newvna</div>
+                            <div><strong>Date:</strong> July 05, 2008 at 12:20</div>
+                            <div><strong>Message:</strong> #3704</div>
+                        </div>
+                    </div>
+                    <div class="message-body">After a lot of work and evaluation I found several problems and resolved it.<br>
+But I still have a strange DC offset problem:<br>
+1.)<br>
+- LO DDS out to LO Det. in (on board bridges) - RF DDS = 7Mhz, LO DDS = 7Mhz, both at 0 degree<br>
+- RF det. with a wire connected to LO Det. in, the ADC reading at the PC is -1,22V It should be very close to 0V , I think Why do I see this mistake ?<br>
+2.)<br>
+- Lo out to Lo det. input - RF DDS out = 7Mhz = LO DDS out - RF DDS to RF det input - RF DDS out = 0Degrees<br>
+<br>
+ then<br>
+a) LO DDS out = 0 degrees<br>
+--&gt; ADC = -0.88V<br>
+<br>
+b.)<br>
+<br>
+ 90degrees<br>
+--&gt; ADC = -1.24V<br>
+<br>
+c.)<br>
+<br>
+more than 90 Deg<br>
+--&gt; ADC = neg. overflow no reading<br>
+I tested all detector DC voltages and DDS voltages as mentioned by N2PK in his build info under the condition mentioned. All ok !<br>
+What causes this DC offset. I see readings, but the voltages are all too low !<br>
+Is there someone of the experts who can help me with that ?<br>
+Thank you Ivan for giving me a very good idea how to measure MO QRG without a QRG-counter !<br>
+Ulli, ON5KQ</div>
+                    <div class="thread-nav"><a href="3703.html">&larr; Previous: Re: Where to place connectors and which types?</a><a href="3705.html">Next: Re: HSUSB Interface &rarr;</a></div>
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

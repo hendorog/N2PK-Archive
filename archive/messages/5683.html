@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: RF IV - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2010/index.html">2010</a> <span>/</span> <a href="../2010/04/index.html">April</a> <span>/</span> Message #5683
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: RF IV</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> david529007</div>
+                            <div><strong>Date:</strong> April 21, 2010 at 00:11</div>
+                            <div><strong>Message:</strong> #5683</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Paul proposed a new mode - Reference Mode - so I&#x27;d been coding and testing that. It shares much of the code with RFIV mode and required significant change. Having done that it was then possible to experiment with extending the rfiv code so that it also worked with transmission as well as reflection which then opens up the availability of all calibration &amp; correction modes. However I&#x27;m still debugging this last part - found a couple of what I hope are the final parts last night but either there is another bug in there yet or (quite possibly) you don&#x27;t get as good a result in transmission with the rfiv head. Need to sort this out.<br>
+Also there are always bug fixes going on - for example there was a little bug buried in the 5 / 10 term correction which I needed to resolve - whilst 10 term was correct 5 term correction gave a slightly wrong result.<br>
+Finally there are some new bits of functionality<br>
+Dave<br>
+<br>
+--- In N2PK-VNA@yahoogroups.com, &quot;Andrey&quot;  wrote: &gt; &gt;<br>
+<div class="quote"><br>
+&gt; Hi Dave, &gt;<br>
+&gt; Just wondering ... what necessitated the rewrite? &gt;<br>
+&gt; 73 &gt; de Andrey, AE1S &gt;<br>
+ &gt; --- In N2PK-VNA@yahoogroups.com, &quot;david529007&quot;  wrote: &gt; &gt; &gt; &gt; Ok &gt; &gt;<br>
+&gt; &gt; Note that the next version of the software has a complete rewrite of the rfiv code.... &gt; &gt; ... just as soon as I can get it working :-( &gt; &gt;<br>
+&gt; &gt; Dave &gt; &gt;<br>
+&gt; &gt;<br>
+&gt; &gt; --- In N2PK-VNA@yahoogroups.com, Gary Lins  wrote: &gt; &gt; &gt; &gt; &gt; &gt; Finally got around to reading the manual (last resort) that was the<br>
+&gt; &gt; &gt; problem.<br>
+</div><br>
+Nice square wave on sw0 now.<br>
+Worked for a while till I broke<br>
+<div class="quote"><br>
+&gt; &gt; &gt; a lead on the transformer.<br>
+</div><br>
+Think I am on the road now.<br>
+Thanks Gary &gt; &gt; &gt;<br>
+<div class="quote"><br>
+&gt; &gt; &gt; On 4/20/2010 1:55 AM, david529007 wrote: &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Have you configured it to do so in the software? &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; --- In N2PK-VNA@yahoogroups.com ,<br>
+&gt; &gt; &gt; &gt; Gary Lins  wrote: &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Should the SW0 line have a signal on it? &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; On 4/13/2010 11:20 PM, Paul Playford wrote: &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; I just went through this myself. &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; It will connect to the SW0 line if you have a v5.1 VNA. &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; de Paul, W8AEF &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; ZF2JI/ZF2TA FO8DX/FO8PLA 8Q7AA ZX0A VU7RG TX5D &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; -------------------------------------------------- &gt; &gt; &gt; &gt; &gt; &gt; From: &quot;Gary&quot; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Sent: Tuesday, April 13, 2010 7:51 PM &gt; &gt; &gt; &gt; &gt; &gt; To: <br>
+&gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Subject: [N2PK-VNA] RF IV &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; Just finished building the rf iv board and am wondering what to<br>
+&gt; &gt; &gt; &gt; do with &gt; &gt; &gt; &gt; &gt; &gt; &gt; the control line? &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; -- &gt; &gt; &gt; &gt; &gt; Gary Lins &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt; &gt;<br>
+&gt; &gt; &gt;<br>
+&gt; &gt; &gt; --<br>
+&gt; &gt; &gt; Gary Lins &gt; &gt; &gt; &gt; &gt; &gt;<br>
+</div></div>
+                    <div class="thread-nav"><a href="5682.html">&larr; Previous: Re: RF IV</a><a href="5684.html">Next: S-parameter test set &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5671.html">
+                    <div class="message-subject">RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">Gary</span> - Apr 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5672.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Playford</span> - Apr 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5673.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Apr 13, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5678.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Apr 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5679.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Apr 19, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5680.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">Gary Lins</span> - Apr 20, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5681.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Apr 20, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5682.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">Andrey</span> - Apr 20, 2010
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5683.html">
+                    <div class="message-subject">Re: RF IV</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Apr 21, 2010
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

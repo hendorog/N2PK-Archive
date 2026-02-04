@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF-IV Board....Test Set Switch pin No. - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/09/index.html">September</a> <span>/</span> Message #4971
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>RF-IV Board....Test Set Switch pin No.</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> R Wall</div>
+                            <div><strong>Date:</strong> September 11, 2009 at 16:03</div>
+                            <div><strong>Message:</strong> #4971</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi all,   A document called...... &quot;Planned N2PK VNA Parallel<br>
+Port Assignments - 08/20/04&quot;...... shows DB25 pin 1 (strobe) as the Test Set<br>
+Switch signal. Ivan indicates (as in his email below) to use DB25 pin 13 as the<br>
+Test Set Switch when using a parallel interface. Dave&#x27;s USB Interface<br>
+documentation indicates to wire pin 9 of the 40 pin connector to DB25 pin<br>
+1.   I would like to be able to use my N2PK VNA on<br>
+either the LPT parallel port on my desktop computer or Dave&#x27;s USB Interface<br>
+on my laptop computer.   Wouldn&#x27;t it be a good idea to standardise and<br>
+use the same DB25 pin for the Test Set Switch signal?   Regards,   Roderick Wall, vk3yc.    <br>
+<br>
+ ----- Original Message -----<br>
+<br>
+From:<br>
+<br>
+Ivan Makarov<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Sent: Saturday, August 22, 2009 1:50<br>
+<br>
+PM<br>
+ Subject: Re: [N2PK-VNA] RF-IV sensor<br>
+<br>
+boards<br>
+  <br>
+<br>
+ I will probably will be throwing bits of information about the RF-IV board<br>
+<br>
+build, until I put together a WEB page.Here is the first one. The<br>
+<br>
+Peregrine switch ICs supplied with the kit are 5V tolerant ones, and can<br>
+<br>
+safely be used with TTL drive level. Either parallel port or USB chip will<br>
+<br>
+work with the board.I guess here is the second one.For those who<br>
+<br>
+has a parallel port only VNA, pin 13 of the DB-25 is the RF-IV control<br>
+<br>
+line.For USB-only boards v5.x the control line is pin 7 of J702.For<br>
+<br>
+the standalone G8KBB USB controller it is pin 9 of the 40-pin on-board<br>
+<br>
+connector.I am not sure about any other standalone USB controller<br>
+<br>
+builds, other than G8KBB ones.Note on the USB controllers and v5/x<br>
+<br>
+boards it comes out directly from the USB chip and is not buffered, so if<br>
+<br>
+your RF IV board wil be external to the VNA box, you may want to buffer it<br>
+<br>
+with a transistor powered from ether 5V or 3.3V or at least a 1kOhm<br>
+<br>
+current limiting resistor.Software support:Windows-based:<br>
+<br>
+myVNADOS-based: Paul N2PK&#x27;s DOS-based programsI am not sure if RF-IV<br>
+<br>
+was implemented in any other<br>
+<br>
+software.Regards,IvanVE3iVM----- Original Message<br>
+<br>
+----- From: &quot;Ivan Makarov&quot; To: Sent:<br>
+<br>
+Friday, August 21, 2009 10:03 PMSubject: [N2PK-VNA] RF-IV sensor<br>
+<br>
+boards&gt; Hi All,&gt;&gt; RF-IV sensor boards kits are now<br>
+<br>
+available&gt; <a href="http://www.makarov." target="_blank" rel="noopener">http://www.makarov.</a> ca/vna_payment. htm&gt;&gt;<br>
+<br>
+Paul N2PK&#x27;s RF-IV sensor design document can be downloaded from Paul&#x27;s<br>
+<br>
+WEB&gt; site&gt; <a href="http://www.n2pk." target="_blank" rel="noopener">http://www.n2pk.</a> com/VNA/RFIV_ Single_%20Detect or_Switch_ %20and_%20Sensor s_V1c.pdf&gt;&gt;<br>
+<br>
+Agilent/HP employs the method in its analyzers and LCP meters. Some<br>
+<br>
+more&gt; links on the subject:&gt; <a href="http://cp.literatur" target="_blank" rel="noopener">http://cp.literatur</a> e.agilent. com/litweb/ pdf/5950- 3000.pdf&gt;<br>
+<br>
+<a href="http://cp.literatur" target="_blank" rel="noopener">http://cp.literatur</a> e.agilent. com/litweb/ pdf/5966- 2046E.pdf&gt;<br>
+<br>
+<a href="http://cp.literatur" target="_blank" rel="noopener">http://cp.literatur</a> e.agilent. com/litweb/ pdf/5988- 0728EN.pdf&gt;&gt;<br>
+<br>
+<a href="http://palgong." target="_blank" rel="noopener">http://palgong.</a> kyungpook. ac.kr/~ysyoon/ Pdf/LCR.pdf&gt;&gt;<br>
+<br>
+The sensor can be used for generic impedance measurements in place of &gt;<br>
+<br>
+T1-6T&gt; bridge with a better calibration stability and measurement<br>
+<br>
+accuracy. The&gt; advantage of the method is linear sensitivity, not like<br>
+<br>
+with a reflection&gt; bridge - refer to the above papers for explanation.<br>
+<br>
+The method may prove&gt; suitable for measurements of coils and caps Q.<br>
+<br>
+Though I personally did not&gt; experiment with crystals, the sensor will<br>
+<br>
+probably do the job there as &gt; well.&gt;&gt; Regards,&gt;<br>
+<br>
+Ivan&gt; VE3iVM&gt;<br>
+<br>
+No virus found in this incoming message.Checked by AVG -<br>
+<br>
+www.avg.com Version: 8.5.392 / Virus Database: 270.13.64/2318 - Release<br>
+<br>
+Date: 08/21/09 18:06:00</div>
+                    <div class="thread-nav"><a href="4970.html">&larr; Previous: Re: Question about transistors</a><a href="4972.html">Next: Re: VNA SW for Linux? &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4971.html">
+                    <div class="message-subject">RF-IV Board....Test Set Switch pin No.</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Sep 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4973.html">
+                    <div class="message-subject">Re: RF-IV Board....Test Set Switch pin No.</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4974.html">
+                    <div class="message-subject">Re: RF-IV Board....Test Set Switch pin No.</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Sep 11, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4975.html">
+                    <div class="message-subject">Re: RF-IV Board....Test Set Switch pin No.</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 11, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCL SCP-2-1 Power Splitter as Bridge - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/11/index.html">November</a> <span>/</span> Message #2211
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>MCL SCP-2-1 Power Splitter as Bridge</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> November 14, 2006 at 09:28</div>
+                            <div><strong>Message:</strong> #2211</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi All,<br>
+In light of the recent &quot;T1-6T bridge hack&quot; thread, I was going to try an MCL T1-1T transformer in place of the T1-6T. However, a review of some data I had suggested that it wasn&#x27;t worth the effort.<br>
+Instead I&#x27;ll show here some directivity and (Short-Open) data for an MCL SCP-2-1 2-way power splitter when used as a bridge with the DUT attached to the SUM port.<br>
+The datasheet for the MCL SCP-2-1 power splitter is here:<br>
+<br>
+These data were collected using my beta HF S-Parameter Test Set<br>
+and beta &quot;TwoPort&quot; program that uses 12-term error correction which effectively eliminates VNA source and load match errors.<br>
+ MHz    Directivity.dB  (Short-Open).dB -----   --------------  --------------- 00.05        9.14            -0.75    <br>
+00.10       14.35            -0.35 00.20       19.74            -0.10 00.50       25.25            -0.01 00.70       26.44            -0.01 01.00       27.17            -0.01 01.00       27.52            -0.04 05.00       27.46            -0.10 07.00       27.49            -0.12 10.00       27.51            -0.14 20.00       27.56            -0.17 30.00       27.50            -0.18 40.00       27.34            -0.17 50.00       27.11            -0.14 60.00       26.87            -0.10<br>
+As you can see, the directivity is nearly flat from 1 to 60 MHz and the (Short-Open) data is also quite flat over the same range.<br>
+The MCL datasheet suggests its directivity should be greater than<br>
+21 dB thru 400 MHz. Without testing it tho, it&#x27;s hard to say what the (Short-Open) data will be thru 400 MHz.<br>
+For non-VNA applications, some of you might want to consider<br>
+this power splitter as a bridge. It appears that it should<br>
+work better than the T1-6T bridge hack over a wider frequency<br>
+range.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2210.html">&larr; Previous: Re: T1-6T bridge hack</a><a href="2212.html">Next: Re: MCL SCP-2-1 Power Splitter as Bridge &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2211.html">
+                    <div class="message-subject">MCL SCP-2-1 Power Splitter as Bridge</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 14, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2212.html">
+                    <div class="message-subject">Re: MCL SCP-2-1 Power Splitter as Bridge</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Nov 14, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

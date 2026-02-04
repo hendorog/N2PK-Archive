@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Crystal measurements - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2009/index.html">2009</a> <span>/</span> <a href="../2009/12/index.html">December</a> <span>/</span> Message #5354
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Crystal measurements</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Steve</div>
+                            <div><strong>Date:</strong> December 25, 2009 at 09:49</div>
+                            <div><strong>Message:</strong> #5354</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Roderick,<br>
+I did load the data into a spreadsheet. Collected data for both 45<br>
+degree and 3dB methods. Haven&#x27;t had time yet to look at the data to any<br>
+meaningful degree, that&#x27;s the next step.<br>
+Steve K8JQ<br>
+R Wall wrote:<br>
+<div class="quote"><br>
+&gt; &gt; &gt; Hi Steve, &gt;<br>
+ &gt; And when you have your crystals listed in the log file. Load the log<br>
+&gt; file into Microsoft Excel or OpenOffice Cal and sort the parameters there. &gt;<br>
+ &gt; Roderick Wall, vk3yc. &gt;<br>
+ &gt;<br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+ ----- Original Message ----- &gt;<br>
+<br>
+ *From:* david529007  &gt;<br>
+<br>
+ *To:* N2PK-VNA@yahoogroups.com  &gt;<br>
+<br>
+ *Sent:* Wednesday, December 23, 2009 4:58 AM &gt;<br>
+<br>
+ *Subject:* [N2PK-VNA] Re: Crystal measurements &gt; &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+ correct &gt; &gt;<br>
+<br>
+ --- In N2PK-VNA@yahoogroups.com , &gt;<br>
+<br>
+ Steve  wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Thanks Dave. I am using myVNA. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; I don&#x27;t see a &quot;freq step delay&quot; setting in myVNA&#x27;s hardware &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; configuration. Is &quot;freq step delay&quot; the same thing as &quot;ADC step &gt;<br>
+</div><br>
+<br>
+ delay&quot;? &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Steve K8JQ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; david529007 wrote: &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Depends what program you are using. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; If using myVNA then set ADC speed to 8, steps to 200 and get &gt;<br>
+</div><br>
+<br>
+ the series and parallel resonances to something about 1/3 and 2/3 &gt;<br>
+<br>
+ of the screen. This is not particularly critical - as long as they &gt;<br>
+<br>
+ are both on screen and not too compressed together. &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; For transmission mode, use a suitable jig and calibrate with a &gt;<br>
+</div><br>
+<br>
+ shorting link in place of the crystal. For reflection mode connect &gt;<br>
+<br>
+ the crystal at the bridge output from centre to ground. If the &gt;<br>
+<br>
+ crystals are sensitive to drive level, the transmission jig should &gt;<br>
+<br>
+ sort it out automatically, otherwise attenuate the RF drive into &gt;<br>
+<br>
+ the bridge and calibrate accordingly. &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Set average to 1, sweep start delay to 5000, freq step delay &gt;<br>
+</div><br>
+<br>
+ to 1000, phase step delay to 250. &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Then do a scan; if reasonably &quot;noise free&quot; in regard of the &gt;<br>
+</div><br>
+<br>
+ parallel resonance then fine, but it does not matter too much as &gt;<br>
+<br>
+ the only measurement made at parallel resonance is the frequency &gt;<br>
+<br>
+ for calculation of C0. &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Now select &quot;equivalent circuit&quot; and click the &quot;refine&quot; button. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; If you have a number of crystals to scan, set up a log file, &gt;<br>
+</div><br>
+<br>
+ then for each crystal, click &quot;single scan&quot; then &quot;refine&quot; then &quot;log &gt;<br>
+<br>
+ results&quot;. If doing hundreds of crystals, set the scan wide enough &gt;<br>
+<br>
+ so they are always on screen and tick the autorefine option under &gt;<br>
+<br>
+ display; then for each crystal all you need to do is click &quot;single &gt;<br>
+<br>
+ scan&quot; and &quot;log results&quot; &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Use either the 45 degree of 3dB methods but not the 6 term model. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Dave &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; --- In N2PK-VNA@yahoogroups.com &gt;<br>
+</div><br>
+<br>
+ , Steve  wrote: &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; What is the thinking about bandwidth to sweep and number of &gt;<br>
+</div><br>
+<br>
+ steps to &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; characterize crystals? &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; For some crystals I&#x27;m looking at in the 10MHz range, it &gt;<br>
+</div><br>
+<br>
+ appears that a &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; 40KHz sweep will capture both the series resonant and &gt;<br>
+</div><br>
+<br>
+ parallel resonant &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; frequencies with some buffer above and below. Does that sweep &gt;<br>
+</div><br>
+<br>
+ width &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; sound right? How many steps do I need? &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; Are any other VNA hardware settings especially important or &gt;<br>
+</div><br>
+<br>
+ critical for &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; these measurements? &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; Thanks. &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; Steve K8JQ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; -- &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; Read The Patriot Post &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; hppt://PatriotPost.US/Subscribe/ &gt;<br>
+</div><br>
+<br>
+  Vertitas vos Liberabit &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;&gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; ------------------------------------ &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; Yahoo! Groups Links &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; -- &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; Read The Patriot Post &gt;<br>
+</div><br>
+<br>
+<div class="quote"><br>
+ &gt; hppt://PatriotPost.US/Subscribe/ &gt;<br>
+</div><br>
+<br>
+  Vertitas vos Liberabit &gt;<br>
+<br>
+<div class="quote"><br>
+ &gt; &gt; &gt;<br>
+</div><br>
+<br>
+ ------------------------------------------------------------------------ &gt; &gt;<br>
+<br>
+ No virus found in this incoming message. &gt;<br>
+<br>
+ Checked by AVG - www.avg.com &gt;<br>
+<br>
+ Version: 9.0.717 / Virus Database: 270.14.116/2580 - Release Date: &gt;<br>
+<br>
+ 12/22/09 06:13:00 &gt; &gt; &gt; &gt;<br>
+<br>
+--<br>
+Read The Patriot Post hppt://PatriotPost.US/Subscribe/ Vertitas vos Liberabit</div>
+                    <div class="thread-nav"><a href="5353.html">&larr; Previous: Re: Crystal measurements</a><a href="5355.html">Next: Re: VNWA Program Now With USB &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="5349.html">
+                    <div class="message-subject">Crystal measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Dec 21, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5350.html">
+                    <div class="message-subject">Re: Crystal measurements</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Dec 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5351.html">
+                    <div class="message-subject">Re: Crystal measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Dec 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5352.html">
+                    <div class="message-subject">Re: Crystal measurements</div>
+                    <div class="message-meta">
+                        <span class="author">david529007</span> - Dec 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="5353.html">
+                    <div class="message-subject">Re: Crystal measurements</div>
+                    <div class="message-meta">
+                        <span class="author">R Wall</span> - Dec 22, 2009
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="5354.html">
+                    <div class="message-subject">Re: Crystal measurements</div>
+                    <div class="message-meta">
+                        <span class="author">Steve</span> - Dec 25, 2009
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

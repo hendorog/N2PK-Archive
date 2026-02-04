@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: How Detector works (basically/detailed) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2016/index.html">2016</a> <span>/</span> <a href="../2016/02/index.html">February</a> <span>/</span> Message #8976
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: How Detector works (basically/detailed)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> dadhills</div>
+                            <div><strong>Date:</strong> February 15, 2016 at 11:22</div>
+                            <div><strong>Message:</strong> #8976</div>
+                        </div>
+                    </div>
+                    <div class="message-body">It is deceptively simple, actually.<br>
+<br>
+The 1496 is a multiplier. <br>
+<br>
+ Assume RF-IN = A*Sin(x) and LO-IN = B*Sin(y). <br>
+<br>
+ Where x = [2*pi*freq*t] and y = [(2*pi*freq*t)+phase] are the<br>
+<br>
+ angular frequency and phase of RF-IN and LO-IN, And A and B are the<br>
+<br>
+ respective magnitudes.<br>
+<br>
+Then the 1496 output = [A*Sin(x) * B*Sin(y)] * [GAIN of 1496].<br>
+<br>
+or, 1496 output = [GAIN of 1496] * [AB/2] * [Cos (x-y) - Cos (x+y)]<br>
+<br>
+If the frequency and phase of RF-IN and LO-IN are the same, that is<br>
+<br>
+ phase = 0, then:<br>
+<br>
+1496 output = [GAIN of 1496] * [AB/2] * {Cos (0) - Cos<br>
+<br>
+ [4*pi*(freq)*t]}<br>
+<br>
+Since Cos(0) = 1, you have a DC signal proportional to the magnitude<br>
+<br>
+ of RF-IN and LO-IN and an AC signal, &quot;Cos[4*pi*(freq)*t]&quot;, at 2x the<br>
+<br>
+ frequency of RF-IN and LO-IN which is subsequently filtered out.<br>
+<br>
+ If the frequency of RF-IN and LO-IN are the same, but the LO-IN<br>
+<br>
+ phase = -90 degrees, then:<br>
+<br>
+1496 output = [GAIN of 1496] * [AB/2] * {Cos (x-y-90) - Cos<br>
+<br>
+ [4*pi*(freq)*t-90]} or,<br>
+<br>
+1496 output = [GAIN of 1496] * [AB/2] * {Sin (x-y) + Sin<br>
+<br>
+ [4*pi*(freq)*t]}<br>
+<br>
+Now you have a DC signal proportional to the Sin(x-y) =<br>
+<br>
+ phase difference and magnitude [AB/2] of<br>
+<br>
+ RF-IN and LO-IN, and an AC signal,  &quot;Sin [4*pi*(freq)*t]&quot;, at 2x the<br>
+<br>
+ frequency of RF-IN and LO-IN which is subsequently filtered out.<br>
+<br>
+ Summarizing:<br>
+<br>
+Multiply two sine wave signals at the same frequency and phase<br>
+<br>
+ and the result is a DC term proportional to the Magnitude<br>
+<br>
+ of the two signals.  (You filtered out the AC at twice the input<br>
+<br>
+ frequency.)<br>
+<br>
+Add 90 degrees phase to one of the signals (Change from sine to<br>
+<br>
+ cosine) and:<br>
+<br>
+Multiply a sine and cosine wave signals at the same frequency <br>
+<br>
+ and the result is a DC term proportional to the Phase<br>
+<br>
+ and Magnitude of the two signals.  (Again you filtered out<br>
+<br>
+ the AC at twice the input frequency.)<br>
+<br>
+ Subtract the Magnitude obtained in the first step from the Phase<br>
+<br>
+ and Magnitude, and you have the phase.<br>
+<br>
+And that is the basics of it.<br>
+<br>
+Think of the 1496 as an amplifier whose gain can be switched from<br>
+<br>
+ &quot;A&quot; to &quot;-A&quot; from the LO port.  So when LO polarity is (+) the gain<br>
+<br>
+ is &quot;A&quot; an the RF port signal appears at the output as A*RF.  When LO<br>
+<br>
+ polarity is (-) the gain is &quot;-A&quot; and the RF port signal appears at<br>
+<br>
+ the output as -A*RF.  When the RF and LO ports are the same<br>
+<br>
+ frequency and phase, the output looks like (is actually) a full-wave<br>
+<br>
+ rectified version of the RF input.  Thus the DC term and 2x<br>
+<br>
+ frequency of the RF signal.<br>
+<br>
+ Dave<br>
+<br>
+On 2/15/2016 8:19 AM,<br>
+<br>
+ wortwitz@... [N2PK-VNA] wrote:<br>
+<br>
+ <br>
+<br>
+ <br>
+<br>
+Hi guys,<br>
+<br>
+ i&#x27;m new to this group and joined because I&#x27;ve some fundamental questions to the vna schematic (<a href="http://www.dict.cc/englisch-deutsch/schematic.html)." target="_blank" rel="noopener">http://www.dict.cc/englisch-deutsch/schematic.html).</a> <br>
+<br>
+ To be honest working with the<br>
+<br>
+ n2pk vna makes fun and is very interesting,... but I really<br>
+<br>
+ have some problems in understanding the function of the<br>
+<br>
+ MC1496. For the most part I understand that MC1496 has a<br>
+<br>
+ detector function/ is just a Gilbertcell. Magnitude<br>
+<br>
+ and Phase of a DUT can be measured!? But what exactly  is MC1496 doing<br>
+<br>
+ with RF-IN, LO-IN inside? Or asked differently... what&#x27;s<br>
+<br>
+ going on inside the &quot;Black Box&quot;.<br>
+<br>
+ Note: I made some<br>
+<br>
+ measurements with an oscilloscope, checked both outputs of<br>
+<br>
+ MC1496. There I got some kind of DC-Voltage (mVs) but I don&#x27;t<br>
+<br>
+ finde some coherence which can explain a difference in<br>
+<br>
+ magnitude and/ or Phase. Both output signals are kinda the<br>
+<br>
+ same. <br>
+<br>
+ The next step will be that I<br>
+<br>
+ check both outputs with a special DUT, changing phase of the<br>
+<br>
+ RF more and more. Maybe then I can see some changes or<br>
+<br>
+ different output Signals at MC1496?<br>
+<br>
+ In the<br>
+<br>
+ meantime... Can someone explain how MC1496 is detecting both<br>
+<br>
+ things? I mean,.. really detailed (maybe giving me an example/<br>
+<br>
+ some tipps on how to find out by myself). I really want to<br>
+<br>
+ understand how the main part (Detector/ Mixer) of the VNA is<br>
+<br>
+ working. <br>
+<br>
+ And hey,<br>
+<br>
+ sorry for beeing still a beginner..</div>
+                    <div class="thread-nav"><a href="8975.html">&larr; Previous: How Detector works (basically/detailed)</a><a href="8977.html">Next: Re: Unused VNA kit + all components for sale &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8975.html">
+                    <div class="message-subject">How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">wortwitz</span> - Feb 15, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8976.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">dadhills</span> - Feb 15, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8978.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Mathews</span> - Feb 15, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8979.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">dadhills</span> - Feb 15, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8980.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">wortwitz</span> - Feb 16, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8981.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">dadhills</span> - Feb 16, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8982.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Feb 17, 2016
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8985.html">
+                    <div class="message-subject">Re: How Detector works (basically/detailed)</div>
+                    <div class="message-meta">
+                        <span class="author">wortwitz</span> - Feb 19, 2016
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

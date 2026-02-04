@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2014/index.html">2014</a> <span>/</span> <a href="../2014/09/index.html">September</a> <span>/</span> Message #8409
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> radioaustralia123</div>
+                            <div><strong>Date:</strong> September 25, 2014 at 14:00</div>
+                            <div><strong>Message:</strong> #8409</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Maybe this link can help???<a href="http://www.kkn.net/dayton2008/W8WWV08.pdfRoderick" target="_blank" rel="noopener">http://www.kkn.net/dayton2008/W8WWV08.pdfRoderick</a> Wall, vk3yc.From: left@... [N2PK-VNA]Sent: ‎Friday‎, ‎September‎ ‎26‎, ‎2014 ‎5‎:‎33‎ ‎AMTo: N2PK-VNA@yahoogroups.com  <br>
+<br>
+I believe I have seen an article either on the Inet or in QEX where the author measured actual currents (ratio) via RF current transformers. A snap-in ferrite with a few turns of wire terminated to 50 Ohm and placed on each feeding coax would probably do the trick. It is to be observed the voltage from the transformers into the VNA inputs should be less than 1V p-p to not overload or damage the VNA.<br>
+Ivan VE3iVM<br>
+--------------------------------------------<br>
+On Thu, 9/25/14, Roger D Johnson n1rj@... [N2PK-VNA]  wrote:<br>
+There is a problem lurking here! While these methods can<br>
+be used to<br>
+<br>
+verify proper operation<br>
+<br>
+of the phasing box, the outputs to an antenna array can<br>
+be quite<br>
+<br>
+different! The problem is that<br>
+<br>
+the array elements will almost never present a 50 Ohm<br>
+non-reactive<br>
+<br>
+load to the phasing box.<br>
+<br>
+This will result in differing currents and phase angles<br>
+in the array<br>
+<br>
+elements.<br>
+<br>
+ The 5th edition of Low Band DXing covers this in chapter<br>
+11.<br>
+<br>
+73, Roger<br>
+<br>
+On 9/25/2014 1:27 PM, Robert Bajuk rbajuk@...<br>
+[N2PK-VNA]<br>
+<br>
+wrote:<br>
+<br>
+ TNX a lot Paul and Ivan,<br>
+<br>
+I have tried both methods, method suggested by<br>
+Paul and<br>
+<br>
+VVM... It looks I will need to adjust transformer<br>
+a bit,<br>
+<br>
+measured phase of 106 deg (should be 90 deg) on<br>
+center<br>
+<br>
+elements and 164 deg on front element (should be<br>
+180).<br>
+<br>
+Again - N2PK is the best tool I have ever<br>
+used<br>
+<br>
+73 Robert<br>
+<br>
+2014-09-25<br>
+3:33 GMT+02:00 &#x27;Ivan<br>
+<br>
+Makarov&#x27; left@...<br>
+[N2PK-VNA]<br>
+<br>
+:<br>
+<br>
+ <br>
+<br>
+Can also use Vector Voltmeter mode<br>
+for this. Set<br>
+<br>
+a frequency of interest,<br>
+<br>
+connect 0 degree channel to ADC1, this<br>
+will be the<br>
+<br>
+reference. Connect other<br>
+<br>
+channels one by one to ADC2, read<br>
+phase shift from<br>
+<br>
+the display.<br>
+<br>
+ Ivan<br>
+<br>
+VE3iVM<br>
+<br>
+-----Original Message-----<br>
+<br>
+From: N2PK-VNA@yahoogroups.com<br>
+<br>
+[mailto:N2PK-VNA@yahoogroups.com]<br>
+<br>
+Sent: Wednesday, September 24, 2014<br>
+3:44 PM<br>
+<br>
+To: N2PK-VNA@yahoogroups.com<br>
+<br>
+Subject: [Bulk] Re: [N2PK-VNA] 4<br>
+Square hybrid<br>
+<br>
+coupler measurement<br>
+<br>
+Hi Robert,<br>
+<br>
+Yes, you can use your VNA to test<br>
+each channel<br>
+<br>
+of a phased array. I have do<br>
+<br>
+e so myself for a 4-square array.<br>
+<br>
+There are different options but I<br>
+would suggest<br>
+<br>
+using the front element<br>
+<br>
+element for the thru VNA calibration<br>
+and then<br>
+<br>
+test the other three elements<br>
+<br>
+relative to that.<br>
+<br>
+If this is a TX 4-square, the<br>
+you&#x27;ll probably<br>
+<br>
+have to terminate each unused<br>
+<br>
+input with some end use impedance,<br>
+such as<br>
+<br>
+50 ohms. Normally Hi-Z RX arrays<br>
+have weakly<br>
+<br>
+coupled elements so<br>
+<br>
+terminations are not important.<br>
+<br>
+For TX arrays, refer to design info<br>
+for<br>
+<br>
+appropriation element<br>
+terminations.<br>
+<br>
+73,<br>
+<br>
+Paul N2PK<br>
+<br>
+ ------------------------------------<br>
+<br>
+Posted by: Paul Kiciak <br>
+<br>
+ ------------------------------------<br>
+<br>
+ ------------------------------------<br>
+<br>
+Yahoo Groups Links</div>
+                    <div class="thread-nav"><a href="8408.html">&larr; Previous: Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler </a><a href="8410.html">Next: Re: VNA parts for sale &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="8401.html">
+                    <div class="message-subject">4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Bajuk</span> - Sep 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8402.html">
+                    <div class="message-subject">Re: 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Sep 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8403.html">
+                    <div class="message-subject">Re: 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Sep 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8404.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Sep 24, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8405.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Bajuk</span> - Sep 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8406.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Robert Bajuk</span> - Sep 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8407.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">Roger D Johnson</span> - Sep 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="8408.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">ve3ivm</span> - Sep 25, 2014
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="8409.html">
+                    <div class="message-subject">Re: [Bulk] Re: [N2PK-VNA] 4 Square hybrid coupler measurement</div>
+                    <div class="message-meta">
+                        <span class="author">radioaustralia123</span> - Sep 25, 2014
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

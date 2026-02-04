@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Attenuator for the N2PK VNA - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2012/index.html">2012</a> <span>/</span> <a href="../2012/03/index.html">March</a> <span>/</span> Message #7315
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Attenuator for the N2PK VNA</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Tom Bruhns</div>
+                            <div><strong>Date:</strong> March 11, 2012 at 21:43</div>
+                            <div><strong>Message:</strong> #7315</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Thanks, Paul.  Well, those values are well above what I measured,<br>
+<br>
+ I&#x27;m quite sure.  I wonder if it has to do with the RF level at which<br>
+<br>
+ I tested them:  the actual mechanism may be higher order than third,<br>
+<br>
+ for most of what I was measuring, and I may have measured them at<br>
+<br>
+ the high level that I wanted to be able to handle gracefully. <br>
+<br>
+ (Think:  out-of-band 1kW transmitter 50 meters away...hams might<br>
+<br>
+ recognize this as typical field-day conditions.)  I&#x27;ll see if I can<br>
+<br>
+ find my measurement info, but it may be a few days before I&#x27;m near<br>
+<br>
+ it again.<br>
+<br>
+I&#x27;m surprised that your lowest IP3 number is for the highest<br>
+<br>
+ frequency.  It&#x27;s at high frequencies that the MESFET and UltraCMOS<br>
+<br>
+ switches are at their best.  I would have guessed that at 28MHz,<br>
+<br>
+ you&#x27;re getting into the low end of the preferred frequency range of<br>
+<br>
+ those parts.  The gate-channel capacitance causes the gate to follow<br>
+<br>
+ the channel up and down; the gate is fed through a very high<br>
+<br>
+ resistance from the switching logic.  That works best at high<br>
+<br>
+ frequencies--frequencies well above 1/switching-time of the switch. <br>
+<br>
+ When you get down to low frequencies, the gate stays close to the<br>
+<br>
+ voltage fed from the switching logic.  Now if you put in RF at a low<br>
+<br>
+ level, so the peak RF voltage is well below  (the logic feed voltage<br>
+<br>
+ minus the FET gate threshold voltage), then the channel will stay at<br>
+<br>
+ low resistance over the whole RF cycle.  I likely was using +20dBm<br>
+<br>
+ to do my testing, and that&#x27;s 3.16 volts peak, which would surely be<br>
+<br>
+ turning the channel off during part of the cycle (at low<br>
+<br>
+ frequencies, anyway), causing much larger distortion values.  At<br>
+<br>
+ high frequencies (hundreds of MHz, up well into GHz), the logic sets<br>
+<br>
+ the DC level on the FET gate (relative to logic ground), but the<br>
+<br>
+ gate-channel capacitance causes the gate to move up and down with<br>
+<br>
+ the channel, and can follow that +30dBm input (10V peak) just fine,<br>
+<br>
+ keeping the channel low resistance all the time (when the switch is<br>
+<br>
+ on).  At least that&#x27;s my understanding of how those guys work, to be<br>
+<br>
+ able to handle such high power when the power supply and logic<br>
+<br>
+ voltages are much lower than the peak RF voltage.<br>
+<br>
+I certainly agree that I wouldn&#x27;t be too worried about low level<br>
+<br>
+ distortion in VNA work, but again, I see an attenuator as a general<br>
+<br>
+ purpose lab tool, and I&#x27;d want its distortion to be well below that<br>
+<br>
+ of things I was testing using other tools than a VNA.  And how fast<br>
+<br>
+ do you need the switching to be, really?  The Omron G6K RF relays<br>
+<br>
+ switch in a millisecond and a half, and you can find RF relays that<br>
+<br>
+ will switch considerably more than ten times that fast, if you<br>
+<br>
+ really need to.<br>
+<br>
+Cheers,<br>
+<br>
+ Tom<br>
+<br>
+On 3/11/2012 7:08 PM, Paul Kiciak wrote:<br>
+<br>
+ <br>
+<br>
+ Hi Tom,<br>
+<br>
+Here is the data I actually measured for a single PE4220:<br>
+<br>
+Freq IIP3<br>
+<br>
+ ---- -------<br>
+<br>
+ 1.8 +50 dBm<br>
+<br>
+ 3.5 +52<br>
+<br>
+ 7.0 +52<br>
+<br>
+ 14.0 +50<br>
+<br>
+ 21.0 +50<br>
+<br>
+ 28.0 +46<br>
+<br>
+These were probably also quite close to the limits of my<br>
+<br>
+ instrumentation at the time.<br>
+<br>
+I also conjectured (crudely) as to the likely degradation<br>
+<br>
+ with six cascaded switches but never had the hardware or<br>
+<br>
+ made a measurement to verify.<br>
+<br>
+Your instrumentation objectives with respect to IP3 are<br>
+<br>
+ impressive to say the least! However they and the harmonic<br>
+<br>
+ distortion levels they might imply probably also far<br>
+<br>
+ exceed the needs of most VNA users here. For general VNA<br>
+<br>
+ use, other parameters such as switching speed for<br>
+<br>
+ attenuators<br>
+<br>
+ and test sets need to be considered that suggest<br>
+<br>
+ solid-state<br>
+<br>
+ options over mechanical relays.<br>
+<br>
+73,<br>
+<br>
+ Paul</div>
+                    <div class="thread-nav"><a href="7314.html">&larr; Previous: Re: Attenuator for the N2PK VNA</a><a href="7316.html">Next: Re: Attenuator for the N2PK VNA &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="7304.html">
+                    <div class="message-subject">Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7305.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7306.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7307.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">harry wang</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7308.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7309.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 10, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7310.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7311.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7312.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7313.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7314.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="7315.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7316.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7317.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7318.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Tom Bruhns</span> - Mar 11, 2012
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="7351.html">
+                    <div class="message-subject">Re: Attenuator for the N2PK VNA</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Apr 02, 2012
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

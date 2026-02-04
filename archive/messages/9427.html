@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problem installing myVNA 0.95 - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2018/index.html">2018</a> <span>/</span> <a href="../2018/07/index.html">July</a> <span>/</span> Message #9427
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Problem installing myVNA 0.95</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> roberthend2000</div>
+                            <div><strong>Date:</strong> July 10, 2018 at 02:22</div>
+                            <div><strong>Message:</strong> #9427</div>
+                        </div>
+                    </div>
+                    <div class="message-body">I have a VNA built using Ivan&#x27;s boards which has given me years of excellent service via my W7 laptop under myVNA v0.63.A recent upgrade of my workshop machine to a W7 system encouraged me to install the latest 0.95 along with the latest signed drivers.  These were downloaded from Dave G8KBB&#x27;s website.I followed the instructions to install new signed drivers in the note supplied alonside usb configure.exe in the myVNA folder.Step<br>
+5 of these instructions warns that usb configure.exe should be v2.2 or<br>
+higher but the supplied version is v2.13  (I assumed there may be a typo<br>
+since v2.13 came as part of v0.95 download, so I proceeded but maybe that was a bad idea?)Steps 6&amp;7 seemed to progress according to plan.Step 8 invites selection of the N2PK option from the Write EEPROM drop down list but this list offers four such options:USB V1 (FX2 or FX2LP)USB V1 (FX2LP) 500mAV5 (FX2LP)V5 (FX2LP) 500mAI selected the 1st item above and this wrote C0 47 05 04 10 01 00 00 to the EEPROM confirmed with a read operation.Step<br>
+9 did not see the &quot;Found New Harware Wizard&quot; reappear but a look at<br>
+device manager revealed the presence of the installed G8KBB VNA driver.<br>
+(G8KBB N2PK USB i/f v0.22)  Opening the General tab sees &quot;this device is<br>
+working properly&quot; displayedStep 10 The &quot;Has not passed Windows Logo Testing&quot; message did not appear nor did any other message.Step 11  USB Configure.exe was re-run. There was no &quot;Compressed Files warning&quot;. Step 12 &quot;Check VNA interface&quot; yielded the following:USB Interface string ID index = 1 CypressUSB Interface string ID index = 2 N2PK VNAThe above was followed by lines dealing with &quot;End points&quot;The final line confirmed &quot;N2PK VNA Interface Found.Step<br>
+13 Clicking &quot;Read VNA Interface&quot; - still with no VNA connected triggered the<br>
+following response: 00 40 00 00 00 and NOT the suggested 00 00<br>
+X0 C0 00My Ivan version N2PK VNA does not<br>
+work with the installed 0.95 but neither does it now work with the older<br>
+version on my Laptop.  I guess this must be due to the foregoing<br>
+activity under control of usb configure.exe.I have reinstalled the signed drivers to no avail.  Outcome is consistent in that in starting a sweep with myVNA 0.95 it responds with &quot;Sorry, that interface type is not supported.  Hardware config settings have been confirmed correct.  I am not sure how to best proceed from this point.Advice would be very much appreciated.Kind regardsBob, 5B4AGN</div>
+                    <div class="thread-nav"><a href="9426.html">&larr; Previous: Re: myVNA Calibration button problem</a><a href="9428.html">Next: Re: Problem installing myVNA 0.95 &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="9427.html">
+                    <div class="message-subject">Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 10, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9428.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 10, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9429.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 10, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9430.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 10, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9431.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9432.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9433.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9434.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9435.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9436.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9437.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9438.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9439.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9440.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">Marc OLANIE</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="9441.html">
+                    <div class="message-subject">Re: Problem installing myVNA 0.95</div>
+                    <div class="message-meta">
+                        <span class="author">roberthend2000</span> - Jul 11, 2018
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

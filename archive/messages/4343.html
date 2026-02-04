@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: An ADC has reported a time out error at one or more points - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/12/index.html">December</a> <span>/</span> Message #4343
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: An ADC has reported a time out error at one or more points</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> llanero.li</div>
+                            <div><strong>Date:</strong> December 17, 2008 at 07:29</div>
+                            <div><strong>Message:</strong> #4343</div>
+                        </div>
+                    </div>
+                    <div class="message-body">--- In N2PK-VNA@yahoogroups.com, &quot;g8kbb&quot;  wrote:<br>
+<div class="quote"><br>
+&gt; &gt; &quot;I can see the ADC output in vertical bar graph&quot; &gt;<br>
+&gt; That is not the ADC output - it shows whether the ADC line is high or<br>
+&gt; low, so all you know is that the software thinks it is high. Maybe I<br>
+&gt; should change the control - you are the second person to mistake its<br>
+&gt; operation. &gt;<br>
+&gt; Dave &gt;<br>
+</div><br>
+<br>
+Thanks David and Paul,<br>
+I find the root case today. I did some modification with the original<br>
+design and layout the pcb myselves. There is an inverter made by 2N3904<br>
+between ADC(LTC2440/LTC2410) out and the parallel port, I use a buffer (made by 74ACT1284) instead of it. The vertical bar graph shows the<br>
+High and Low, but MyVNA can not recognise the signal. This cause the<br>
+MyVNA report &quot;An ADC...&quot;. Sorry for puzzling others.<br>
+ Another questions. Forgive me.(*^__^*)<br>
+<br>
+I am ordering some 148.8MHz TCXO for master oscillator of the VNA. The<br>
+phase noise is about -120DB(1KHz), the oscillator I use now is only - 90DB(1KHz). I wonder if the TCXO performance fit the VNA?<br>
+Now, my own VNA works OK. Thanks all people&#x27;s devotions.<br>
+Thanks all again.</div>
+                    <div class="thread-nav"><a href="4342.html">&larr; Previous: New N2PK VNA  completed</a><a href="4344.html">Next: Re: An ADC has reported a time out error at one or &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4329.html">
+                    <div class="message-subject">An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">llanero.li</span> - Dec 14, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4330.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Dec 14, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4331.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">kerrypwr</span> - Dec 14, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4336.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">llanero.li</span> - Dec 15, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4337.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 15, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4338.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Dec 16, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4343.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">llanero.li</span> - Dec 17, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4344.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 17, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4345.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Dec 17, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4346.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 17, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4347.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">llanero.li</span> - Dec 17, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4348.html">
+                    <div class="message-subject">Re: An ADC has reported a time out error at one or more points</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Dec 17, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

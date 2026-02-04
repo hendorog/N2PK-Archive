@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Checkout N2PK VNA basic functionality - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2007/index.html">2007</a> <span>/</span> <a href="../2007/01/index.html">January</a> <span>/</span> Message #2343
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Checkout N2PK VNA basic functionality</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> January 20, 2007 at 11:53</div>
+                            <div><strong>Message:</strong> #2343</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Matt,<br>
+Congratulations completing your VNA build.<br>
+You&#x27;re right about my software not working via USB.<br>
+Have you done the DC checks on the VNA schematics in Part 2? If not, start there.<br>
+If you have a scope, you can verify the pk-pk levels at J170 (1 Vpp into 50 ohms) and each of Ivan&#x27;s LO outputs (0.5 Vpp) into 50 ohms) at 1-10 MHz.<br>
+With no RF input to either detector but WITH LO inputs, the ADC magnitude reading should be 10 mV or less. The angle should also be close to either +45 deg or -135 degrees - i.e. equal real and imaginary ADC readings.<br>
+Then connect the RF DDS to each detector RF input and see and ADC magnitude reading of about 1 V DC @ about 0 deg.<br>
+Connect the T1-6T bridge between the RF DDS and either detector RF input and see an ADC readings as follows: a) Open cal std - 0.25VDC @ 0 deg, b) Short cal std - 0.25VDC @ 180 deg, c) 50 ohm load - &lt;10 mVDC at any angle.<br>
+You should be able to make all these readings while sitting at any calibration prompt and changing detector connections as indicated above - with Exeter anyway, I don&#x27;t remember if VNA4win displays ADC data at cal prompts.<br>
+I should qualify the (approx.) readings above - these are what my software would report - on occasion I have noted unexpected differences in Exeter but never pursued these with Greg. Perhaps Exeter&#x27;s DDS initialization results in different DDS phasing than mine.<br>
+Lastly, try testing some reflection and transmission DUTs where you have a pretty idea what the expected results should be. This may be an iterative process while you are learning more about networks and the VNA.<br>
+Have fun!<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="2342.html">&larr; Previous: Checkout N2PK VNA basic functionality</a><a href="2344.html">Next: Re: Checkout N2PK VNA basic functionality &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="2342.html">
+                    <div class="message-subject">Checkout N2PK VNA basic functionality</div>
+                    <div class="message-meta">
+                        <span class="author">kc0ukk</span> - Jan 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="2343.html">
+                    <div class="message-subject">Re: Checkout N2PK VNA basic functionality</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jan 20, 2007
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="2344.html">
+                    <div class="message-subject">Re: Checkout N2PK VNA basic functionality</div>
+                    <div class="message-meta">
+                        <span class="author">kc0ukk</span> - Jan 20, 2007
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

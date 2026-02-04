@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: VNA as a Spectrum Analyzer (SA) - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2006/index.html">2006</a> <span>/</span> <a href="../2006/06/index.html">June</a> <span>/</span> Message #1925
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: VNA as a Spectrum Analyzer (SA)</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Paul Kiciak</div>
+                            <div><strong>Date:</strong> June 01, 2006 at 02:47</div>
+                            <div><strong>Message:</strong> #1925</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Ivan,<br>
+<div class="quote"><br>
+ &gt; Also an idea could be received re the potential dynamic &gt; range of such SA.<br>
+</div><br>
+I think this is best approached experimentally with perhaps two different measures and as a function of ADC conversion rate.<br>
+The two measures I would suggest are 1) the spread between maximum signal input and the noise floor and 2) the apparent spectral width of a CW input signal defined by the frequency range over which the ADC filter sidelobes are above the noise floor.<br>
+ From your two plots, apparently the noise-limited dynamic range is about 90 dB at the 3520 Hz conversion rate and about 100 dB at the 880 Hz conversion rate.<br>
+Using the LTC2440 ADC filter plot, equations, and an assumed -100 dBc noise floor, the apparent ADC filter-limited spectral width for a maximum level CW signal would be about<br>
+BWa ~= 64*Fadc<br>
+where Fadc=3520, 1760, 880, ..., 6.9 Hz<br>
+This apparent bandwidth, of course, assumes your existing data processing. As I say, windowing options seem dubious to me.<br>
+It would be interesting to see some plots either over a wider frequency range for the 880 or 3520 rate or use a slower rate over the previously used 50 or 100 kHz range to see if there are any surprise pop-ups.<br>
+--<br>
+73,<br>
+Paul, N2PK<br>
+See the N2PK VNA at: <a href="http://n2pk.com" target="_blank" rel="noopener">http://n2pk.com</a></div>
+                    <div class="thread-nav"><a href="1924.html">&larr; Previous: Re: VNA as a Spectrum Analyzer (SA)</a><a href="1926.html">Next: Re: MC1496 source &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="1557.html">
+                    <div class="message-subject">VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1558.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1559.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 18, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1560.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 19, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1563.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Mar 20, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1921.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1923.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="1924.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="1925.html">
+                    <div class="message-subject">Re: VNA as a Spectrum Analyzer (SA)</div>
+                    <div class="message-meta">
+                        <span class="author">Paul Kiciak</span> - Jun 01, 2006
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>

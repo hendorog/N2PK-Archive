@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re: Using VNA for STAR BPF testing - N2PK-VNA Archive</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html">N2PK-VNA</a></h1>
+            <p>N2PK Vector Network Analyzer Discussion Group</p>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Archive</a> <span>/</span> <a href="../2008/index.html">2008</a> <span>/</span> <a href="../2008/11/index.html">November</a> <span>/</span> Message #4205
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search messages...">
+            </div>
+            <div id="search-results" class="search-results card"></div>
+
+            <div id="main-content">
+                <div class="card">
+                    <div class="message-header">
+                        <h2>Re: Using VNA for STAR BPF testing</h2>
+                        <div class="message-info">
+                            <div><strong>From:</strong> Roderick Wall</div>
+                            <div><strong>Date:</strong> November 20, 2008 at 18:09</div>
+                            <div><strong>Message:</strong> #4205</div>
+                        </div>
+                    </div>
+                    <div class="message-body">Hi Dudley and Dave,<br>
+ <br>
+I’m also building a Pic’a’Star and that’s why I built my N2PK VNA. So we have something common there.<br>
+ <br>
+Question;<br>
+Isn’t it better to place the Bridge between the DDS RF out and Detector 2 (not detector 1) and place the DUT between the bridge output and Detector 1 (not detector 2). The reason being is that Detector 2 is further away from the DDS circuits and receives less noise which makes it better for reflection measurements. I think Ivan indicated this in one of his messages when we were discussing detector shielding.<br>
+ <br>
+You would also need to make sure that the selection of the ADCs is correct under “VNA Hardware” in myVNA.<br>
+ <br>
+Think the default setting is: Transmission uses ADC 1. Reflection uses ADC 2.<br>
+ <br>
+BTW, I also placed my Pic’a’Star roofing filter as the DUT and did a scan on the bandwidth attenuation.<br>
+  <br>
+Do I have this correct?<br>
+ <br>
+Roderick Wall, vk3yc.<br>
+ <br>
+ <br>
+ <br>
+-----Original Message----- From: N2PK-VNA@yahoogroups.com [mailto:N2PK-VNA@yahoogroups.com] On Behalf Of g8kbb Sent: Friday, November 21, 2008 8:49 AM To: N2PK-VNA@yahoogroups.com Subject: [N2PK-VNA] Re: Using VNA for STAR BPF testing<br>
+ <br>
+<br>
+Hi Dudley<br>
+Dunno what the implications of being a STAR filter is but assuming<br>
+that it is a standard Band Pass Filter, proceed as follows. Note this<br>
+assumes you have a dual detector VNA but not an S parameter test<br>
+system....<br>
+1. Connect bridge to RF out and detector 1 input. Connect other<br>
+bridge port to DUT. Connect output of DUT to DET2 input.<br>
+2. Calibrate by removing DUT and doing OSLT calibration at the bridge<br>
+output / det2 input<br>
+3. reconnect BPF as DUT and scan it<br>
+Unless there is gain in the system, an attenuator is not needed.<br>
+If you use myVNA it will show you examples of the connectivity for<br>
+each calibration step<br>
+Dave<br>
+Dave<br>
+--- In N2PK-VNA@yahoogroup s.com, &quot;dudley_atkinson&quot;  wrote:<br>
+<div class="quote"><br>
+&gt; &gt; I&#x27;m wanting to use my VNA to test my STAR BPF, and would appreciate<br>
+&gt; some advice for best way to hook it up. I think I should be able<br>
+</div><br>
+ to<br>
+<div class="quote"><br>
+ &gt; connect the VNA output to the front-end side of the BPF cap, and<br>
+</div><br>
+ the<br>
+<div class="quote"><br>
+ &gt; detector at the BPF receive side.<br>
+&gt;<br>
+&gt; Do I need an attenuating resistor on the VNA output? Any other<br>
+&gt; thoughts? &gt;<br>
+&gt; Thanks,<br>
+&gt; Dudley, NO5L &gt;<br>
+</div><br>
+<br>
+	 	<br>
+<br>
+ No virus found in this incoming message. Checked by AVG - <a href="http://www.avg.com" target="_blank" rel="noopener">http://www.avg.com</a> Version: 8.0.175 / Virus Database: 270.9.8/1801 - Release Date: 11/20/2008 9:11 AM</div>
+                    <div class="thread-nav"><a href="4204.html">&larr; Previous: Re: Using VNA for STAR BPF testing</a><a href="4206.html">Next: Re: Using VNA for STAR BPF testing &rarr;</a></div>
+                </div>
+
+                <div class="card"><div class="card-header"><h3>Thread</h3></div><ul class="message-list">
+            <li class="message-item">
+                <a href="4203.html">
+                    <div class="message-subject">Using VNA for STAR BPF testing</div>
+                    <div class="message-meta">
+                        <span class="author">dudley_atkinson</span> - Nov 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4204.html">
+                    <div class="message-subject">Re: Using VNA for STAR BPF testing</div>
+                    <div class="message-meta">
+                        <span class="author">g8kbb</span> - Nov 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item" style="background: var(--hover-bg);">
+                <a href="4205.html">
+                    <div class="message-subject">Re: Using VNA for STAR BPF testing</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Nov 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4206.html">
+                    <div class="message-subject">Re: Using VNA for STAR BPF testing</div>
+                    <div class="message-meta">
+                        <span class="author">Ivan Makarov</span> - Nov 20, 2008
+                    </div>
+                </a>
+            </li>
+            <li class="message-item">
+                <a href="4207.html">
+                    <div class="message-subject">Re: Using VNA for STAR BPF testing</div>
+                    <div class="message-meta">
+                        <span class="author">Roderick Wall</span> - Nov 20, 2008
+                    </div>
+                </a>
+            </li></ul></div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            N2PK-VNA Message Archive | Generated from Yahoo Groups export
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+</html>
